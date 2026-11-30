@@ -4,13 +4,11 @@
  "symbol": "021240.KS",
  "market": "KOSPI",
  "note": "정수기·매트리스 렌털(비렉스)",
- "generatedAt": "2026-11-28T02:25:25+09:00",
+ "generatedAt": "2026-12-01T05:09:48+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-11-27", 89100.0, 90700.0, 88800.0, 89900.0, 299075],
-   ["2025-11-28", 89900.0, 89900.0, 85800.0, 86000.0, 234659],
    ["2025-12-01", 86500.0, 87400.0, 85300.0, 86200.0, 165541],
    ["2025-12-02", 87200.0, 88900.0, 86300.0, 88900.0, 185275],
    ["2025-12-03", 88100.0, 88900.0, 85900.0, 86400.0, 205811],
@@ -252,10 +250,11 @@
    ["2026-11-23", 103100.0, 106000.0, 97200.0, 97600.0, 208989],
    ["2026-11-24", 95100.0, 100600.0, 94300.0, 100400.0, 156721],
    ["2026-11-25", 100400.0, 102900.0, 100000.0, 102100.0, 138982],
-   ["2026-11-26", 100400.0, 102200.0, 99100.0, 99700.0, 103238]
+   ["2026-11-26", 100400.0, 102200.0, 99100.0, 99700.0, 103238],
+   ["2026-11-27", 100400.0, 100400.0, 96900.0, 98100.0, 144283]
   ],
   "1wk": [
-   ["2021-11-28", 72600.0, 74300.0, 67500.0, 73800.0, 1139307],
+   ["2021-11-28", 70300.0, 74300.0, 67500.0, 73800.0, 1002472],
    ["2021-12-05", 74700.0, 79500.0, 72900.0, 76500.0, 895661],
    ["2021-12-12", 76500.0, 77800.0, 74500.0, 76100.0, 641828],
    ["2021-12-19", 74900.0, 78700.0, 74500.0, 77400.0, 550476],
@@ -515,8 +514,8 @@
    ["2026-11-01", 104100.0, 110000.0, 101500.0, 107600.0, 853410],
    ["2026-11-08", 110000.0, 110000.0, 96100.0, 102500.0, 974594],
    ["2026-11-15", 101500.0, 109400.0, 101400.0, 105200.0, 706119],
-   ["2026-11-22", 103100.0, 106000.0, 94300.0, 99700.0, 607930],
-   ["2026-11-27", 100400.0, 100400.0, 96900.0, 98100.0, 163480]
+   ["2026-11-22", 103100.0, 106000.0, 94300.0, 98100.0, 752213],
+   ["2026-11-30", 0.0, 0.0, 0.0, 99200.0, 0]
   ],
   "1mo": [
    ["2016-11-30", 85000.0, 92800.0, 84300.0, 88300.0, 2757380],
@@ -638,8 +637,8 @@
    ["2026-07-31", 89000.0, 101700.0, 88800.0, 96900.0, 3438719],
    ["2026-08-31", 96000.0, 109200.0, 93500.0, 99400.0, 4054815],
    ["2026-09-30", 99600.0, 111800.0, 98200.0, 104000.0, 3635124],
-   ["2026-10-31", 104100.0, 110000.0, 94300.0, 99700.0, 3142053],
-   ["2026-11-27", 100400.0, 100400.0, 96900.0, 98100.0, 163480]
+   ["2026-10-31", 104100.0, 110000.0, 94300.0, 98100.0, 3286336],
+   ["2026-11-30", 0.0, 0.0, 0.0, 99200.0, 0]
   ]
  },
  "candleFormat": [
@@ -680,16 +679,15 @@
   }
  ],
  "quote": {
-  "now": 98100.0,
-  "prev": 98999.9092,
-  "change": -899.9092,
-  "changePct": -0.909,
-  "changePctMeta": -0.909,
-  "changePctSeries": -1.6048,
-  "asOf": "2026-11-27 06:30"
+  "now": 99200.0,
+  "prev": 98100.2957,
+  "change": 1099.7043,
+  "changePct": 1.121,
+  "changePctMeta": 1.121,
+  "changePctSeries": 1.1213,
+  "asOf": "2026-11-30 06:30"
  },
  "source": "Yahoo Finance",
- "quoteWarning": "전일대비가 두 방식에서 다릅니다 (meta -0.91% vs 시계열 -1.60%)",
  "profile": {
   "identity": {
    "longName": "COWAY Co., Ltd.",
@@ -705,47 +703,35 @@
    "ceo": "Mr. Jang-Won  Seo (CEO, President & Director)"
   },
   "summaryBar": {
-   "dayLow": 96900.0,
-   "dayHigh": 100400.0,
-   "week52Low": 68800.0,
+   "dayLow": 0.0,
+   "dayHigh": 0.0,
+   "week52Low": 0.0,
    "week52High": 111800.0,
-   "marketCap": 6879646318592.0,
-   "volume": 163480,
-   "avgVolume": 184665,
-   "avgVolume10": 140842
+   "marketCap": 6956787957760.0,
+   "volume": 0,
+   "avgVolume": 184301,
+   "avgVolume10": 145833
   },
   "valuation": {
-   "forwardPE": 8.806797,
-   "psr": 1.256918,
-   "dividendYield": 0.0337,
-   "dividendRate": 3357.0,
+   "forwardPE": 8.905548,
+   "psr": 1.271012,
+   "dividendYield": 0.0414,
+   "dividendRate": 4057.0,
    "payoutRatio": 0.3819,
    "beta": 0.578,
    "roe": 0.17364,
    "operatingMargin": 0.17295,
    "revenue": 5473425686528.0,
    "revenueGrowth": 0.137,
-   "change52w": 0.159302,
-   "ma50": 103036.0
+   "change52w": 0.138051,
+   "ma50": 102850.0
   },
   "holding": {
-   "heldInstitutions": 0.50719,
+   "heldInstitutions": 0.50738,
    "heldInsiders": 0.27681
   }
  },
  "news": [
-  {
-   "title": "대한민국 대표 가치투자포털",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GNmtZRG9VUTNxa3k2MkJWVEdwVjItLVN2WUFGTm9IajViOU9QZDJFUmQ2SFlkZGxRaTl2MHBNX3p3bmlDbDA4?oc=5",
-   "media": "아이투자",
-   "published": "Fri, 27 Nov 2026 02:33:19 GMT"
-  },
-  {
-   "title": "코웨이 주가 상승 중",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQblRkZHpjNU5keHhDaEVjMmxaLVVVZDB3MVpWdkJWOFFCOE1xak9jNGM5Z214YjlrVkxBWm9ILWhoalNfUGtMSjdpOXZ5ZWRvaFowZUEtSnc2cklBdUIyRzJsWUVwNGlHUlBycG05WmxmVzhn?oc=5",
-   "media": "아시아뉴스통신",
-   "published": "Fri, 27 Nov 2026 00:19:33 GMT"
-  },
   {
    "title": "[금융트렌드] 코웨이 주가는 견고한 우상향? 주가 흐름·변동 요인 분석",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwNHFINkNEY2NpV2RUeGI4amEzOE1WLU5Nb2V1ZkdERmFYTkhEa2p6RU4yQ2RZUXp6aFhXVkJKaElzcVRsY0h3SThQdFZGU214M2hSQS16aFZSQ2I2cExrT1poeTV6eG_SAWtBVV95cUxPdEQ2a0xXNXJVbWYwREJwamtEVHVBazNWTGx0aHNkVEt0cVpaakR1SlVQU09nYWdzaDhtWWc0dFhmcXY3U3ZPVUpVT3ZJOHBzTF9tQ280RndlMm9yeHpkVlJjTjg4VV9keUdLbw?oc=5",
@@ -757,6 +743,18 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZU1oMTVWb29pTll5cEpOYjQ2SnJQOG9RMVhXNEx6bDVDY2tLRzdUYTdYZ2pNaEFUWVFQOUpYRXRacGFuVHpUZnlTUVJvTDR5MkNfOGtFNmhhY3VhdXhva0ZMSzRXNnpsTFJadmNEVlA?oc=5",
    "media": "연합인포맥스",
    "published": "Thu, 20 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "코웨이 주가 뛰자 넷마블 '지분 확대 셈법' 꼬였다",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PcVpfbHBacTNqcGpLOHE2VFhaM2ZnSlcyZTJPV2tHWS1SS01Bdm05X1FVMXBSNmtmbWtxLUdFNnd3Y3Q5RlhvRHdzTGlEYlE?oc=5",
+   "media": "딜사이트",
+   "published": "Tue, 13 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "title": "넷마블, 코웨이 주가 상승에도 40여차례 매수…최대주주 '굳히기'",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTNi1BY0RCWnA5bEZVUXhCejJLQlZxaTRIVDdNcmluRmZlVDBPRUZRVU5TOU5selExMVN6eG5WQkRySFd4Umc?oc=5",
+   "media": "Daum",
+   "published": "Sun, 06 Sep 2026 07:00:00 GMT"
   }
  ]
 }
