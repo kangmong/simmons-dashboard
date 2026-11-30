@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "hero": {
     "title": "일일 국제원자재가격 (KOIMA)",
     "subtitle": "주요 글로벌 {item} 가격의 최근 흐름과 변동 요인을 분석하여, 향후 방향성과 구매 의사결정에 필요한 인사이트를 제공합니다.",
@@ -234,6 +234,39 @@
       "detail": "글렌코어의 1~9월 코발트 생산량이 콩고민주공화국 수출 쿼터 영향으로 52% 급감했다.",
       "source": "뉴스 (뉴스 자동 수집)",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WNy1IbFdOX1ZhcGxzaFR3ZFpvVEhqdVc1NkFpbUJsMWNfRXpjTWlyZGJkVUZxU0pkem9OUk9OR1N4MFJhbTBmaDJaNENBYVhyaTZwUU5TcHJ3QnprdEtOa3BpT01OMVV6YXhHOEx0d1UzRjhMbExN?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-11-23",
+      "cats": [
+        "petchem"
+      ],
+      "label": "KPC FOB 입찰 물량 확대",
+      "detail": "쿠웨이트 석유공사(KPC)가 FOB 입찰에서 더 많은 화물을 제안했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdVFMVEwzNEpVSklrc29iTDF3S0RtbGZCQzFqR2xLTEF5Z2tFWWpScHVrNE1XQU84NTRGYm1IQ3BsSnZDZ2haMUpleEthek01NF9xOVZ1QThFVjN3LV8tVDRMY1FmWHRQVFpobTJSeFVWLVB3aHZWU19xYmNSXzg2MzBYMHlMWlpFQ29xN2NvMXNHVUl0SkVucUp1U2pHd0dCRERhdmJNYVRwSllBVzdDbkxUX3BsZ0NFVGpOMlpMdXp6QUxtNUItQQ?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-11-09",
+      "cats": [
+        "nonferrous"
+      ],
+      "label": "중국 구리 재고 24% 급감",
+      "detail": "중국 구리 재고가 24% 급감하고 양산항 프리미엄이 217.50달러로 사상 최고치를 기록했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqd3lxUnNoNTJqTGRITFVFeURucnZUcEc1QkVTXzMtQVZtUFRxRkhJeGpHNjg3RzFYQ2FmY0NKdzJ1WVFB?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-11-24",
+      "cats": [
+        "rare"
+      ],
+      "label": "민주콩고 코발트 수출 중단",
+      "detail": "세계 최대 코발트 생산국 민주콩고가 가격 하락 방어 및 공급과잉 대응을 위해 코발트 수출을 중단했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SQ0dpR2NHdF82UzZKQWRNSUlPV1I3YmtYNjJkSkVQb1dlazdnRGVEbTZzUVFKSDRjNURmdkRWQ0wwYnRuRkJuMzBEUEhRQzFES1VoN3IwdXRpZmPSAWBBVV95cUxQX2ZFX2E3S2ZKWDR3XzZZdEdMeWZEN2xNZ2RZckJFZ0xTdHFKdm4wemlRMmVrSmI0VlBjeVVjS0Q0RlRzNkp1WU14WGFSRTZhczFSTTVLVzZWdldjbE9jb2s?oc=5",
       "auto": true
     }
   ],
