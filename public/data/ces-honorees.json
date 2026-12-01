@@ -13128,6 +13128,17 @@
     "image": "https://www.ces.tech/media/y35anmbw/v2_2027_sdverse-aipowereddigitalmarketplace-sdverse-screenshot.png"
    },
    {
+    "company": "PRIONE Co.,Ltd",
+    "product": "Seanergy Battery: Seawater Battery Energy Storage System",
+    "cats": [
+     "Energy Transition & Sustainability"
+    ],
+    "best": false,
+    "text": "Seanergy Battery: Seawater Battery Energy Storage System Energy Transition & Sustainability",
+    "url": "https://www.ces.tech/ces-innovation-awards/2027/seanergy-battery-seawater-battery-energy-storage-system/",
+    "image": "https://www.ces.tech/media/vjhd2uww/v2_2027_seanergybattery-seawaterbatteryenergystoragesystem-image-1.jpg"
+   },
+   {
     "company": "ZWO",
     "product": "Seestar S50 Pro",
     "cats": [
@@ -14269,5 +14280,5 @@
    "url": "https://www.ces.tech/ces-innovation-awards/2027/ses-sleep-environment-health-system-sleepoasis-m9/"
   }
  },
- "checkedAt": "2026-11-24"
+ "checkedAt": "2026-12-01"
 }

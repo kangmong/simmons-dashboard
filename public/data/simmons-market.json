@@ -232,6 +232,14 @@
         },
         "updates": [
           {
+            "date": "2026-11-25",
+            "kind": "수상",
+            "text": "세라젬이 AI 기반 헬스케어로 CES 혁신상 9관왕을 차지했습니다.",
+            "label": "세라젬, AI 기반 헬스케어로 CES 혁신상 9관왕, 시니어 소파·펫테크…미래 주거 선보여 - 한국경제",
+            "source": "",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhSFEzUWR5UVVnYUNGY0twbWlLeEdkdHE0Rm1lNVNJM19VMkhkSnBYM2tNSkJSZUxxMU9Td0pWbU9GeTJqV0YwcktKWjdndUIybElQVXJfdFZkZw?oc=5"
+          },
+          {
             "date": "2026-11-11",
             "kind": "수상",
             "text": "세라젬이 CES 혁신상 9개를 석권하며 AI 헬스케어 기술력을 인정받았다.",
@@ -254,14 +262,6 @@
             "label": "세라젬, 데이터·AI 기업 데이터브릭스와 맞손…'AI 웰니스 홈' 가속 - 지디넷코리아",
             "source": "",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YWTdMek95ZW5mUnljdW50aXlkNkwwWTUyRVFZeUN2Z09SM2dmbS1mdXpyOFlvUkVPSFNZc1VnMy1Ud1dfNUhieDRibHBvVTQ3Z0o3bjRn?oc=5"
-          },
-          {
-            "date": "2026-10-13",
-            "kind": "출시",
-            "text": "세라젬 '파우제 M4'가 리뉴얼 출시 후 판매량이 10배 증가했다.",
-            "label": "세라젬 '파우제 M4', 리뉴얼 출시 후 인기몰이…판매량 10배↑ - 위키리크스한국",
-            "source": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvZ1g2aDNCdnFYVTZXSndvMHo2ZEhfRnpJS2hhcFpQSU1RWWhWcFQwSUNDMFV4UlI2X2J3WDZvcktCa2FhSjRFaVpJNkJSRlh4dy1QVExyU1RzQnpuRm5MeWJOcDFxcm1HU1NieDFzLUE?oc=5"
           }
         ]
       },
@@ -484,6 +484,14 @@
         },
         "updates": [
           {
+            "date": "2026-11-25",
+            "kind": "출시",
+            "text": "코웨이, 최대 3400W 화력 프라임 인덕션 출시",
+            "label": "코웨이, 최대 3400W 화력 '프라임 인덕션' 출시 - 전자신문",
+            "source": "",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LVGpzbThIOEN3MTB0UVVRVGEyT1gyRERxNmZBMC1yZXB6QTIwbnAwLWlWcnU1OUFhb3duWnhfTnlscktjQ1F1WVV2dU9kQQ?oc=5"
+          },
+          {
             "date": "2026-11-20",
             "kind": "제휴",
             "text": "코웨이가 교보문고와 마케팅 제휴를 맺고 고객에게 전자책 구독 혜택을 제공한다.",
@@ -506,14 +514,6 @@
             "label": "코웨이, 3분기 영업이익 7.3% 늘어…매출 1조 4,261억 원 - 연합뉴스TV",
             "source": "",
             "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyNGdXdWlzMldLWmtzZHgteU5UcnlpU0xVMjJtYXktOU9HcEJPQzdtLVV2MDZWajN4X0ozcS1LWS14dXdtNnVGZVhBZElqMFhMUkxRa1RXa0RWaEFGOUQ5NTFaWnBEUWM?oc=5"
-          },
-          {
-            "date": "2026-11-05",
-            "kind": "수상",
-            "text": "코웨이가 한국서비스품질지수 1위에 올랐다.",
-            "label": "코웨이, 한국서비스품질지수 1위 - 디일렉",
-            "source": "",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbl9hamh2YXJBYUk1UExyendrVEZ5a2dCNzJFUFJybnNZcDJ0YXE0QU9zQ2xraWhrRzF3eWJjZHBwYXE4NGM4LXM2aEk2VzZkcklEWG02dmpYS3Jqc3dCeUdObjRIQQ?oc=5"
           }
         ]
       }
@@ -663,7 +663,7 @@
           "detail": "2025~2027년은 CES 공식 수상자 목록에서 자동 집계(수상 부문 수 기준)"
         }
       ],
-      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-11-24",
+      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-12-01",
       "confLabels": {
         "exact": "연도 확인",
         "partial": "일부만 확인",
