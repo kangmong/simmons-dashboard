@@ -4,12 +4,11 @@
  "symbol": "016800.KS",
  "market": "KOSPI",
  "note": "가구. 시디즈·일룸 계열",
- "generatedAt": "2026-12-01T05:09:53+09:00",
+ "generatedAt": "2026-12-02T13:19:45+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-01", 45350.0, 45900.0, 44650.0, 45050.0, 3045],
    ["2025-12-02", 45050.0, 47000.0, 45000.0, 45400.0, 3309],
    ["2025-12-03", 45350.0, 47400.0, 45350.0, 46500.0, 2156],
    ["2025-12-04", 46500.0, 47000.0, 46050.0, 46250.0, 1638],
@@ -251,10 +250,13 @@
    ["2026-11-24", 24400.0, 24500.0, 23800.0, 24050.0, 351],
    ["2026-11-25", 24050.0, 24600.0, 23700.0, 24050.0, 951],
    ["2026-11-26", 23650.0, 24050.0, 23600.0, 24000.0, 212],
-   ["2026-11-27", 23800.0, 24450.0, 23350.0, 24450.0, 341]
+   ["2026-11-27", 23800.0, 24450.0, 23350.0, 24450.0, 341],
+   ["2026-11-30", 24750.0, 24750.0, 23650.0, 23750.0, 495],
+   ["2026-12-01", 23800.0, 24450.0, 23600.0, 23600.0, 375],
+   ["2026-12-02", 24300.0, 24300.0, 23500.0, 24200.0, 1408]
   ],
   "1wk": [
-   ["2021-11-28", 36300.0, 38300.0, 35700.0, 38050.0, 8632],
+   ["2021-11-28", 37000.0, 38300.0, 36800.0, 38050.0, 3459],
    ["2021-12-05", 37500.0, 40000.0, 35750.0, 35750.0, 21011],
    ["2021-12-12", 35950.0, 36450.0, 35500.0, 36100.0, 7744],
    ["2021-12-19", 36150.0, 37800.0, 35600.0, 36200.0, 4720],
@@ -515,10 +517,10 @@
    ["2026-11-08", 23800.0, 24800.0, 23600.0, 24200.0, 2713],
    ["2026-11-15", 24800.0, 25200.0, 23550.0, 24300.0, 4878],
    ["2026-11-22", 24550.0, 24600.0, 23350.0, 24450.0, 3297],
-   ["2026-11-30", 0.0, 0.0, 0.0, 23750.0, 0]
+   ["2026-11-29", 24750.0, 24750.0, 23600.0, 23600.0, 870],
+   ["2026-12-02", 24300.0, 24300.0, 23500.0, 24200.0, 1408]
   ],
   "1mo": [
-   ["2016-11-30", 33100.0, 33750.0, 32350.0, 33000.0, 18734],
    ["2016-12-31", 32750.0, 33000.0, 31750.0, 32250.0, 30446],
    ["2017-01-31", 32300.0, 32500.0, 30850.0, 31400.0, 18686],
    ["2017-02-28", 31400.0, 32400.0, 30000.0, 31850.0, 35281],
@@ -637,8 +639,9 @@
    ["2026-07-31", 25000.0, 28600.0, 25000.0, 28000.0, 18460],
    ["2026-08-31", 27800.0, 28300.0, 23650.0, 24100.0, 15871],
    ["2026-09-30", 24350.0, 28700.0, 22350.0, 23850.0, 18180],
-   ["2026-10-31", 24200.0, 25200.0, 23350.0, 24450.0, 14857],
-   ["2026-11-30", 0.0, 0.0, 0.0, 23750.0, 0]
+   ["2026-10-31", 24200.0, 25200.0, 23350.0, 23750.0, 15352],
+   ["2026-11-30", 23800.0, 24450.0, 23600.0, 23600.0, 375],
+   ["2026-12-02", 24300.0, 24300.0, 23500.0, 24200.0, 1408]
   ]
  },
  "candleFormat": [
@@ -679,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 23750.0,
-  "prev": 24450.0036,
-  "change": -700.0036,
-  "changePct": -2.863,
-  "changePctMeta": -2.863,
-  "changePctSeries": -2.863,
-  "asOf": "2026-11-30 06:30"
+  "now": 24200.0,
+  "prev": 23600.0858,
+  "change": 599.9142,
+  "changePct": 2.542,
+  "changePctMeta": 2.542,
+  "changePctSeries": 2.5424,
+  "asOf": "2026-12-02 03:00"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -703,18 +706,18 @@
    "ceo": "Mr. Jong-Tae  Lee (Chief Executive Officer, President and Representative Director)"
   },
   "summaryBar": {
-   "dayLow": 0.0,
-   "dayHigh": 0.0,
-   "week52Low": 0.0,
+   "dayLow": 23500.0,
+   "dayHigh": 24300.0,
+   "week52Low": 22350.0,
    "week52High": 50800.0,
-   "marketCap": 212537606144.0,
-   "volume": 0,
-   "avgVolume": 814,
-   "avgVolume10": 817
+   "marketCap": 216564645888.0,
+   "volume": 1408,
+   "avgVolume": 813,
+   "avgVolume10": 616
   },
   "valuation": {
-   "psr": 0.567646,
-   "dividendYield": 0.0409,
+   "psr": 0.578401,
+   "dividendYield": 0.0421,
    "dividendRate": 1000.0,
    "payoutRatio": 0.3487,
    "beta": 0.293,
@@ -722,11 +725,11 @@
    "operatingMargin": 0.00288,
    "revenue": 374419259392.0,
    "revenueGrowth": 0.213,
-   "change52w": -0.45727,
-   "ma50": 24278.0
+   "change52w": -0.480176,
+   "ma50": 24178.0
   },
   "holding": {
-   "heldInstitutions": 0.16503,
+   "heldInstitutions": 0.16496,
    "heldInsiders": 0.54573
   }
  },
@@ -738,22 +741,22 @@
    "published": "Wed, 22 Jul 2026 07:00:00 GMT"
   },
   {
-   "title": "[The Numbers] 퍼시스, 영업이익 40%·순이익 30% '급감'…107억 배당금 손동창 회장·국세청 탈세 추적·오너일가 지배구조 빅픽처 '꼼수' 의혹",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iWEJxQ2FzYXd6N3NtOXlwU3RsLU9SNzRhdnBXZTdDZjBQemZieXNPcnJtX0J2Zmw1NkZ4X3hoMGRKaUJoVk9BOFBiX0RPUVJYZVZQcFNOVTFBSVg0LTJj?oc=5",
-   "media": "뉴스스페이스",
-   "published": "Fri, 25 Apr 2025 07:00:00 GMT"
+   "title": "적자 속 퍼시스가 택한 '오피스 구독'…단기 부담 불가피",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iNXNMTHZkQTZzcHFzVDdGS3NjZUtlVjRZSzBEQkJQMjVRXzVxdTNnWXBRNDlRSWY0SHlDM3VWXzRVb1hERFFJX19qMy1JQzVFSUZ3WVJFS2JON2lveVhScQ?oc=5",
+   "media": "뉴스토마토",
+   "published": "Wed, 29 Jul 2026 07:00:00 GMT"
   },
   {
-   "title": "퍼시스 주가 곤두박질…2세 승계 속도 낼까",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLVlV5UWNFa29QQjVNTlM5aERYc3EwMm9fRzRkQ05zUHdxS1RnTkZKOGp2ejg2M0ZUSjk1d2RwUUNKT1hlbWdUMVpHVWhZalpHSmk1b2pQQW9GUW5C?oc=5",
-   "media": "뉴스1",
-   "published": "Mon, 29 Aug 2022 07:00:00 GMT"
+   "title": "퍼시스 016800 주간 리포트 | 리틀빗",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuSDdMYVcyeUFFVXdtSjJUdjAzUmpXYUl3dmtoNC0xQkt6aGNOY3hMTllqdDNXVG4yVzNVWmFIUHh0eVlVT2dNVkJDamR2MEtabHdvRlNGQUc5UC1FdlhWZE54a1NMZVppa2JTa2lfUU1Jdw?oc=5",
+   "media": "데일리바이트(DAILY BYTE)",
+   "published": "Sun, 21 Jun 2026 07:32:09 GMT"
   },
   {
-   "title": "퍼시스, 프리미엄 멀티 모션데스크 'M703' 출시",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wUDQ5a29Od0F4Y2ROUVJncW9PMkRiRFdUWWs5azRJZUdaQlZGNFlYV1lkMlhjWlFwZzVpWnh5QzMwU0twQV95WGhWcHY1WUcxMTdtSnZ5eHFhNVhL?oc=5",
-   "media": "뉴스핌",
-   "published": "Fri, 13 Dec 2024 08:00:00 GMT"
+   "title": "퍼시스 2만3750원 마감…전일보다 2.86% 하락",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GTDVNVXVXalJ0ejl6U3lUdmdMSWFxVkhwSGJ4eHIzVVVCeENTdEhJNWdWUXhUcExUTzV3RmM1cHdDQWM4V2lqRjRIMXlILUJsQ2NhWWhVcnJwd2tEVDN4eEtXeUs4dUhG?oc=5",
+   "media": "비건뉴스",
+   "published": "Mon, 30 Nov 2026 22:20:27 GMT"
   }
  ]
 }

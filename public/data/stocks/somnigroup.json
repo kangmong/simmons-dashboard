@@ -4,12 +4,11 @@
  "symbol": "SGI",
  "market": "NYSE",
  "note": "Tempur·Sealy·Mattress Firm 보유",
- "generatedAt": "2026-12-01T05:10:23+09:00",
+ "generatedAt": "2026-12-02T13:20:15+09:00",
  "currency": "USD",
  "exchange": "NYQ",
  "candles": {
   "1d": [
-   ["2025-12-01", 88.7, 93.23, 88.27, 93.19, 2239000],
    ["2025-12-02", 93.43, 94.42, 92.31, 92.67, 1839000],
    ["2025-12-03", 92.66, 93.27, 90.25, 90.81, 1679300],
    ["2025-12-04", 90.47, 91.28, 89.84, 90.22, 1234300],
@@ -259,10 +258,11 @@
    ["2026-11-24", 60.16, 61.86, 59.49, 61.78, 2474800],
    ["2026-11-25", 61.22, 64.16, 60.32, 63.56, 2662200],
    ["2026-11-27", 64.0, 65.22, 63.9, 64.85, 1784500],
-   ["2026-11-30", 64.99, 64.99, 63.24, 63.32, 1394275]
+   ["2026-11-30", 64.99, 64.99, 63.21, 63.28, 3433600],
+   ["2026-12-01", 62.66, 64.14, 61.61, 62.61, 2638600]
   ],
   "1wk": [
-   ["2021-11-29", 42.06, 45.3, 41.58, 43.67, 10883700],
+   ["2021-11-29", 43.41, 45.3, 43.25, 43.67, 7925800],
    ["2021-12-06", 43.7, 46.7, 43.38, 44.83, 8653800],
    ["2021-12-13", 45.26, 47.53, 44.28, 45.66, 14778900],
    ["2021-12-20", 45.11, 47.12, 43.78, 46.3, 11774500],
@@ -523,7 +523,8 @@
    ["2026-11-09", 62.95, 67.89, 60.4, 60.76, 20594600],
    ["2026-11-16", 60.93, 62.48, 57.5, 57.82, 20965200],
    ["2026-11-23", 59.33, 65.22, 58.92, 64.85, 9309200],
-   ["2026-11-30", 64.99, 64.99, 63.24, 63.32, 1394275]
+   ["2026-11-30", 64.99, 64.99, 61.61, 62.61, 6072200],
+   ["2026-12-01", 62.66, 64.14, 61.61, 62.61, 2638625]
   ],
   "1mo": [
    ["2016-12-01", 15.845, 17.39, 15.23, 17.07, 63276400],
@@ -645,8 +646,8 @@
    ["2026-08-01", 67.02, 70.54, 61.67, 64.75, 76313300],
    ["2026-09-01", 63.88, 70.94, 60.99, 62.11, 71152000],
    ["2026-10-01", 62.0, 66.2, 60.08, 63.56, 55222700],
-   ["2026-11-01", 64.51, 70.62, 57.5, 64.85, 72837900],
-   ["2026-11-30", 64.99, 64.99, 63.24, 63.32, 1394295]
+   ["2026-11-01", 64.51, 70.62, 57.5, 63.28, 76271500],
+   ["2026-12-01", 62.66, 64.14, 61.61, 62.61, 2638600]
   ]
  },
  "candleFormat": [
@@ -687,13 +688,13 @@
   }
  ],
  "quote": {
-  "now": 63.32,
-  "prev": 64.8498,
-  "change": -1.5298,
-  "changePct": -2.359,
-  "changePctMeta": -2.359,
-  "changePctSeries": -2.3593,
-  "asOf": "2026-11-30 20:10"
+  "now": 62.61,
+  "prev": 63.2801,
+  "change": -0.6701,
+  "changePct": -1.059,
+  "changePctMeta": -1.059,
+  "changePctSeries": -1.0588,
+  "asOf": "2026-12-01 21:00"
  },
  "source": "Yahoo Finance",
  "aka": "구 Tempur Sealy International (티커 TPX → 2025-02-18 SGI 로 변경)",
@@ -713,23 +714,23 @@
    "ceo": "Mr. Scott L. Thompson (Chairman of the Board, CEO & President), Mr. H. Clifford Buster III (Chief Executive Officer of Tempur Sealy North America)"
   },
   "summaryBar": {
-   "dayLow": 63.24,
-   "dayHigh": 64.99,
+   "dayLow": 61.61,
+   "dayHigh": 64.14,
    "week52Low": 57.5,
    "week52High": 98.56,
-   "marketCap": 14579426304.0,
-   "volume": 1394371,
-   "avgVolume": 3231400,
-   "avgVolume10": 3325920
+   "marketCap": 14415948800.0,
+   "volume": 2638625,
+   "avgVolume": 3193483,
+   "avgVolume10": 3370800
   },
   "valuation": {
-   "trailingPE": 25.532257,
-   "forwardPE": 17.989607,
-   "pbr": 3.146179,
+   "trailingPE": 25.245968,
+   "forwardPE": 17.787891,
+   "pbr": 3.110901,
    "eps": 2.48,
    "bps": 20.126,
-   "psr": 1.858625,
-   "dividendYield": 0.0105,
+   "psr": 1.837784,
+   "dividendYield": 0.0109,
    "dividendRate": 0.68,
    "payoutRatio": 0.2716,
    "beta": 1.292,
@@ -737,11 +738,11 @@
    "operatingMargin": 0.13907,
    "revenue": 7844199936.0,
    "revenueGrowth": 0.108,
-   "change52w": -0.30411,
-   "ma50": 62.9956
+   "change52w": -0.317147,
+   "ma50": 62.994
   },
   "holding": {
-   "heldInstitutions": 1.07895,
+   "heldInstitutions": 1.07908,
    "heldInsiders": 0.03097
   }
  },
@@ -755,6 +756,12 @@
   {
    "title": "Somnigroup, 연간 이익 전망 하향…개장 전 주가 8% 하락",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJTkxiWXZ5VjFzWUxTZ0NYYTZiUDQwdlpRdEJXTmtnUGRXMlUzTVlEQ2o0Z1RLQkxJUGxqQWxVTGw5WF9qbm5wSThlUU5YSUpMdU5sOWszbzBQanEwdmRSdzRTMHNuYzNCWjJZ?oc=5",
+   "media": "Investing.com 한국어",
+   "published": "Mon, 09 Nov 2026 08:00:00 GMT"
+  },
+  {
+   "title": "Somnigroup International Q3 실적, 수익 에상치보다 저조",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWm54TWdyTlU5UkYzVzZmX0pXa3lNUUYxVWVFaXhzaWRKSU4wYnk5clhEMFI4dVlyUkFNNEF2bW03X2RuNTVTd1IwTDV3WXB0dDhKOWpkYzdrN1pTWFRnR2tJTno?oc=5",
    "media": "Investing.com 한국어",
    "published": "Mon, 09 Nov 2026 08:00:00 GMT"
   },
