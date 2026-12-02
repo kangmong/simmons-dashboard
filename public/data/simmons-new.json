@@ -1,6 +1,6 @@
 {
  "source": "시몬스 공식몰 메인 NEW (simmons.co.kr)",
- "checkedAt": "2026-12-01 20:36",
+ "checkedAt": "2026-12-03 03:03",
  "items": [
   {
    "name": "루티안",
@@ -48,15 +48,6 @@
    "link": "https://simmons.co.kr/product-detail?productNo=136453083"
   },
   {
-   "name": "매트리스 퀼티드 커버",
-   "original": "230,000원 부터",
-   "discount": "10%",
-   "price": "207,000원 부터",
-   "isNew": true,
-   "image": "https://shopby-images.cdn-nhncommerce.com/Mall-No-sJ2P/20260914/104647.906165790/%EB%A7%A4%ED%8A%B8%EB%A6%AC%EC%8A%A4%20%ED%80%BC%ED%8B%B0%EB%93%9C%20(2).jpg?500x500",
-   "link": "https://simmons.co.kr/product-detail?productNo=136454026"
-  },
-  {
    "name": "베이직 필로우 커버",
    "original": "40,000원 부터",
    "discount": "10%",
@@ -82,6 +73,15 @@
    "isNew": true,
    "image": "https://shopby-images.cdn-nhncommerce.com/Mall-No-sJ2P/20260914/105851.654766863/%EB%8F%84%EC%85%80%20(2).jpg?500x500",
    "link": "https://simmons.co.kr/product-detail?productNo=136453894"
+  },
+  {
+   "name": "멘젤",
+   "original": "460,000원 부터",
+   "discount": "10%",
+   "price": "414,000원 부터",
+   "isNew": true,
+   "image": "https://shopby-images.cdn-nhncommerce.com/Mall-No-sJ2P/20260914/105900.630570442/%EB%A9%98%EC%A0%A4%20(2).jpg?500x500",
+   "link": "https://simmons.co.kr/product-detail?productNo=136453596"
   }
  ]
 }
