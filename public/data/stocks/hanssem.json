@@ -4,12 +4,11 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-02T13:19:55+09:00",
+ "generatedAt": "2026-12-03T17:56:35+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-02", 46200.0, 46500.0, 45600.0, 46300.0, 32601],
    ["2025-12-03", 46200.0, 46950.0, 46200.0, 46950.0, 31376],
    ["2025-12-04", 46950.0, 46950.0, 45900.0, 46350.0, 21448],
    ["2025-12-05", 46350.0, 46950.0, 46350.0, 46850.0, 23305],
@@ -253,10 +252,11 @@
    ["2026-11-27", 29900.0, 31000.0, 29900.0, 30400.0, 20127],
    ["2026-11-30", 30200.0, 31000.0, 30200.0, 30300.0, 16275],
    ["2026-12-01", 30250.0, 30950.0, 30250.0, 30550.0, 18192],
-   ["2026-12-02", 30300.0, 30550.0, 29400.0, 29450.0, 31057]
+   ["2026-12-02", 30300.0, 30550.0, 29400.0, 29450.0, 41846],
+   ["2026-12-03", 29500.0, 30100.0, 29150.0, 29900.0, 23171]
   ],
   "1wk": [
-   ["2021-11-28", 88100.0, 92000.0, 87000.0, 90400.0, 253480],
+   ["2021-11-28", 87000.0, 92000.0, 87000.0, 90400.0, 132999],
    ["2021-12-05", 90300.0, 96200.0, 90000.0, 93600.0, 606261],
    ["2021-12-12", 94000.0, 106000.0, 89800.0, 103000.0, 1123407],
    ["2021-12-19", 103500.0, 106000.0, 94900.0, 97700.0, 970203],
@@ -517,8 +517,8 @@
    ["2026-11-08", 40000.0, 41100.0, 36400.0, 36650.0, 216733],
    ["2026-11-15", 36500.0, 38500.0, 30750.0, 31450.0, 165892],
    ["2026-11-22", 31200.0, 32000.0, 29300.0, 30400.0, 102607],
-   ["2026-11-29", 30200.0, 31000.0, 30200.0, 30550.0, 34467],
-   ["2026-12-02", 30300.0, 30550.0, 29400.0, 29400.0, 31064]
+   ["2026-11-29", 30200.0, 31000.0, 29400.0, 29450.0, 76313],
+   ["2026-12-03", 29500.0, 30100.0, 29150.0, 29900.0, 23171]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -640,8 +640,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 30950.0, 30250.0, 30550.0, 18192],
-   ["2026-12-02", 30300.0, 30550.0, 29400.0, 29400.0, 31064]
+   ["2026-11-30", 30250.0, 30950.0, 29400.0, 29450.0, 60038],
+   ["2026-12-03", 29500.0, 30100.0, 29150.0, 29900.0, 23171]
   ]
  },
  "candleFormat": [
@@ -682,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 29450.0,
-  "prev": 30550.1094,
-  "change": -1100.1094,
-  "changePct": -3.601,
-  "changePctMeta": -3.601,
-  "changePctSeries": -3.6007,
-  "asOf": "2026-12-02 03:59"
+  "now": 29900.0,
+  "prev": 29450.0039,
+  "change": 449.9961,
+  "changePct": 1.528,
+  "changePctMeta": 1.528,
+  "changePctSeries": 1.528,
+  "asOf": "2026-12-03 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,19 +706,19 @@
    "ceo": "Eugene  Kim (Chief Executive Officer)"
   },
   "summaryBar": {
-   "dayLow": 29400.0,
-   "dayHigh": 30550.0,
+   "dayLow": 29150.0,
+   "dayHigh": 30100.0,
    "week52Low": 28300.0,
    "week52High": 54800.0,
-   "marketCap": 482933866496.0,
-   "volume": 31064,
-   "avgVolume": 32551,
-   "avgVolume10": 24488
+   "marketCap": 491147034624.0,
+   "volume": 23171,
+   "avgVolume": 32825,
+   "avgVolume10": 26137
   },
   "valuation": {
-   "forwardPE": 19.397764,
-   "psr": 0.306717,
-   "dividendYield": 0.1964,
+   "forwardPE": 19.72766,
+   "psr": 0.311933,
+   "dividendYield": 0.2037,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
    "beta": 0.79,
@@ -726,8 +726,8 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.340173,
-   "ma50": 37727.0
+   "change52w": -0.372737,
+   "ma50": 37531.0
   },
   "holding": {
    "heldInstitutions": 0.15559,
@@ -736,10 +736,10 @@
  },
  "news": [
   {
-   "title": "한샘, 동반성장지수 가구업계 최초 7년 연속 '우수'",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92QUY1VWdkMnBCQnJRNWNnb0NuWmZKY2hqRzVKTHF1cERXUF84b1h2SGRodWd5bWg3LVBHSEV3QVB5UGZZb0pxbjFwNDBhTERnZWZWa0kzTjBPUXBu?oc=5",
+   "title": "한샘, 올해 마지막 '살면서 고치는' 인테리어 행사",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByaTdBOUFqcmstblhaT3ZydmFpUEh1UnZQQ0dJMWtBYmF6bTU5VktXQ3VFWUQ0SlRsbWNKMnlwRkRnTGlLZXlIOFBNa1Q1QTZlUXRlLVNJV1BTbmtu?oc=5",
    "media": "뉴스핌",
-   "published": "Wed, 02 Dec 2026 01:37:00 GMT"
+   "published": "Thu, 03 Dec 2026 01:41:00 GMT"
   },
   {
    "title": "[애널리스트 뷰] 한샘 주가에 얽힌 자사주 셈법",
@@ -748,16 +748,16 @@
    "published": "Tue, 18 Aug 2026 07:00:00 GMT"
   },
   {
-   "title": "인테리어 선두주자 한샘, '제2 홈플러스' 비운 맞을 수도",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yOThwVEh1T1hBZTNWUG04SUtMcmhqeWR5VUhMYVZJTkV2NjVXNVE5MFh4UjFXS3JqZ3d5aVhwRHFUc1BFV0p2Rzg4aHIzck8zdENoYkdyaUZMNEpZZ3hmNk5NMUdLUjTSAWtBVV95cUxPOTFxamhQb0pQN3E4Q3M4a3VfbEFMMVNLQ2J2eEkybzZBR1dITXNZN3RQYkFaX3JJd21haTJJR25vcDVzcGNMM0oyTy1iNDh4ejRCU1RqNHlDbXA5c29qNktITThDbnJ3MnN0MA?oc=5",
-   "media": "논객닷컴",
-   "published": "Thu, 26 Nov 2026 07:47:35 GMT"
+   "title": "한샘, 동반성장지수 가구업계 최초 7년 연속 '우수'",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92QUY1VWdkMnBCQnJRNWNnb0NuWmZKY2hqRzVKTHF1cERXUF84b1h2SGRodWd5bWg3LVBHSEV3QVB5UGZZb0pxbjFwNDBhTERnZWZWa0kzTjBPUXBu?oc=5",
+   "media": "뉴스핌",
+   "published": "Wed, 02 Dec 2026 01:37:00 GMT"
   },
   {
-   "title": "[M&A추적] '사모펀드 IMM의 무덤' 되어가는 한샘....제2의 홈플러스?",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzTWNUcWJtZGlFSjJlMzFLU1FsZURXUi12b2pHb1E5eHRpQkppWkhjOUxVSElXM0RiOXJybTRRRXh3LUZMd2FlZ2ozWjBkU20xN0ZNbDRGbmkzbDlfM0FZSWRiSjNKVnZuT3c?oc=5",
-   "media": "https://www.moneystorm.kr/",
-   "published": "Thu, 26 Nov 2026 00:41:23 GMT"
+   "title": "LS증권 \"한샘 목표주가 하향, 주택 거래 둔화로 당분간 실적 회복 어려워\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03ZmNfVE52VUpPdFRHNkF4V1VjWXozTDJ2clFhNU1lOEZnNGpTQ2EzMm9HYzk1QTFHQUc0V05iWi11MHN4VDNPdVVwLVVid0p0OXBVYjQ0MVhtWXdVa3k1SkgzcTVnR3RhNEhTZUJ3aHZRMGs?oc=5",
+   "media": "비즈니스포스트",
+   "published": "Wed, 11 Nov 2026 08:00:00 GMT"
   }
  ]
 }

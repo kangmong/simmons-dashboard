@@ -4,12 +4,11 @@
  "symbol": "011090.KS",
  "market": "KOSPI",
  "note": "주방·가구",
- "generatedAt": "2026-12-02T13:20:05+09:00",
+ "generatedAt": "2026-12-03T17:56:45+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-02", 2435.0, 2465.0, 2415.0, 2465.0, 33814],
    ["2025-12-03", 2465.0, 2710.0, 2455.0, 2590.0, 225958],
    ["2025-12-04", 2680.0, 3365.0, 2645.0, 3365.0, 2458688],
    ["2025-12-05", 3405.0, 4170.0, 3255.0, 3350.0, 5704404],
@@ -253,10 +252,11 @@
    ["2026-11-27", 1627.0, 1660.0, 1521.0, 1610.0, 37864],
    ["2026-11-30", 1611.0, 1650.0, 1554.0, 1649.0, 57621],
    ["2026-12-01", 1675.0, 1755.0, 1611.0, 1611.0, 54759],
-   ["2026-12-02", 1625.0, 1783.0, 1625.0, 1639.0, 38030]
+   ["2026-12-02", 1625.0, 1783.0, 1552.0, 1583.0, 55512],
+   ["2026-12-03", 1593.0, 1600.0, 1538.0, 1548.0, 41221]
   ],
   "1wk": [
-   ["2021-11-28", 12450.0, 13125.0, 12125.0, 12625.0, 338272],
+   ["2021-11-28", 12900.0, 13125.0, 12575.0, 12625.0, 174350],
    ["2021-12-05", 12400.0, 14325.0, 12400.0, 13550.0, 1809727],
    ["2021-12-12", 13725.0, 14125.0, 12600.0, 13000.0, 959251],
    ["2021-12-19", 13075.0, 13600.0, 12325.0, 13000.0, 1071912],
@@ -517,8 +517,8 @@
    ["2026-11-08", 1620.0, 1820.0, 1570.0, 1798.0, 697807],
    ["2026-11-15", 1798.0, 1800.0, 1576.0, 1616.0, 398614],
    ["2026-11-22", 1616.0, 1695.0, 1499.0, 1610.0, 366065],
-   ["2026-11-29", 1611.0, 1755.0, 1554.0, 1611.0, 112380],
-   ["2026-12-02", 1625.0, 1783.0, 1625.0, 1639.0, 38030]
+   ["2026-11-29", 1611.0, 1783.0, 1552.0, 1583.0, 167892],
+   ["2026-12-03", 1593.0, 1600.0, 1538.0, 1548.0, 41221]
   ],
   "1mo": [
    ["2016-12-31", 11700.0, 12750.0, 10675.0, 11300.0, 790862],
@@ -640,8 +640,8 @@
    ["2026-08-31", 1500.0, 1944.0, 1117.0, 1425.0, 7842156],
    ["2026-09-30", 1420.0, 1990.0, 1255.0, 1725.0, 2576478],
    ["2026-10-31", 1720.0, 1820.0, 1497.0, 1649.0, 1766242],
-   ["2026-11-30", 1675.0, 1755.0, 1611.0, 1611.0, 54759],
-   ["2026-12-02", 1625.0, 1783.0, 1625.0, 1639.0, 38030]
+   ["2026-11-30", 1675.0, 1783.0, 1552.0, 1583.0, 110271],
+   ["2026-12-03", 1593.0, 1600.0, 1538.0, 1548.0, 41221]
   ]
  },
  "candleFormat": [
@@ -682,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 1639.0,
-  "prev": 1611.0008,
-  "change": 27.9992,
-  "changePct": 1.738,
-  "changePctMeta": 1.738,
-  "changePctSeries": 1.7381,
-  "asOf": "2026-12-02 03:59"
+  "now": 1548.0,
+  "prev": 1583.0001,
+  "change": -35.0001,
+  "changePct": -2.211,
+  "changePctMeta": -2.211,
+  "changePctSeries": -2.211,
+  "asOf": "2026-12-03 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -707,17 +707,17 @@
    "ceo": "Mr. Jin-Gyu  Park (Chairman & CEO)"
   },
   "summaryBar": {
-   "dayLow": 1625.0,
-   "dayHigh": 1783.0,
+   "dayLow": 1538.0,
+   "dayHigh": 1600.0,
    "week52Low": 908.0,
    "week52High": 4170.0,
-   "marketCap": 19433711616.0,
-   "volume": 38030,
-   "avgVolume": 200649,
-   "avgVolume10": 67160
+   "marketCap": 18354718720.0,
+   "volume": 41221,
+   "avgVolume": 184343,
+   "avgVolume10": 64329
   },
   "valuation": {
-   "psr": 0.106293,
+   "psr": 0.100391,
    "dividendYield": 0.0,
    "payoutRatio": 0.0,
    "beta": 0.233,
@@ -725,8 +725,8 @@
    "operatingMargin": -0.05504,
    "revenue": 182832300032.0,
    "revenueGrowth": -0.124,
-   "change52w": -0.34645,
-   "ma50": 1637.96
+   "change52w": -0.388803,
+   "ma50": 1635.96
   },
   "holding": {
    "heldInstitutions": 0.00031,
@@ -753,10 +753,10 @@
    "published": "Fri, 12 Jun 2026 07:00:00 GMT"
   },
   {
-   "title": "상폐 위기 에넥스, 경영권 매각 '새 주인에 운명 맡겼다'",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15dnJpdk12dEhNdDNlMlZoUzhLOG41TTI4OXRiNzV5a2FmckNITVoyQ1AxWnlhTW4zbjRkR0ZiZ3FNMWVwOGotQ2toSnpyWmdKZ3Y0WHAwRnlTMTlaR0ZJNkt6a3R6Q2kycVY4?oc=5",
-   "media": "대한데일리",
-   "published": "Thu, 30 Jul 2026 07:00:00 GMT"
+   "title": "[특징주] 에넥스, 시총 미달 관리종목 지정 우려에…25% 급락",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGFvMlV5anlOSXR6am54QmpUUUVINXhhZlhIVmRBU3lNSEJVQkRDNWtrY2Z1eGlpajh5Y2dpSWhMOFVYanpzZ0p4a0VDcUF0d2VSSlFMWEdfeldDUUM0SUo4dGxPS3NUaEVXWjdMTkRqNHZUVFJCYVdFZmUxcGREa3owS2RvNmNa0gGcAUFVX3lxTE5EeGJFdU5hdDh2WEd5N0R2T3NnYVdFSU9nOEs1Vld1OFVEUzRhdW51MnRLUXhnQ09NdWhOaFl0QUFlb19oeVVtamlqNW9QLXJmQjFwaWw4SnlLcFFSS3hrR0VZOFJPQnQ1UE9YbTZwbUxCbFBTSHFLSWFQcTEtbWt1MjFvaEQwaDV1MXNERV9DOGpiZkk5QTBwbDFYZg?oc=5",
+   "media": "Chosunbiz",
+   "published": "Mon, 31 Aug 2026 07:00:00 GMT"
   }
  ]
 }
