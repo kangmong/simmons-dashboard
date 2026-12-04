@@ -4,12 +4,11 @@
  "symbol": "013890.KS",
  "market": "KOSPI",
  "note": "매트리스 수출. 현대백화점그룹 편입",
- "generatedAt": "2026-12-03T17:56:30+09:00",
+ "generatedAt": "2026-12-05T00:52:02+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-03", 12080.0, 12320.0, 11910.0, 12170.0, 47673],
    ["2025-12-04", 12180.0, 12200.0, 11840.0, 11880.0, 37233],
    ["2025-12-05", 11880.0, 12200.0, 11840.0, 12120.0, 41764],
    ["2025-12-08", 12120.0, 12300.0, 11890.0, 12040.0, 49603],
@@ -253,10 +252,9 @@
    ["2026-11-30", 6550.0, 6580.0, 6400.0, 6400.0, 17089],
    ["2026-12-01", 6400.0, 6480.0, 6340.0, 6400.0, 6842],
    ["2026-12-02", 6400.0, 6420.0, 6290.0, 6420.0, 7605],
-   ["2026-12-03", 6360.0, 6420.0, 6300.0, 6420.0, 8150]
+   ["2026-12-03", 6360.0, 6420.0, 6300.0, 6420.0, 8272]
   ],
   "1wk": [
-   ["2021-11-28", 58001.5039, 60105.1836, 57325.3203, 60105.1836, 63671],
    ["2021-12-05", 59353.8711, 62359.1289, 57926.3711, 60480.8398, 378875],
    ["2021-12-12", 60480.8398, 61307.2891, 58452.293, 58527.4219, 309743],
    ["2021-12-19", 58602.5547, 59053.3438, 55447.0312, 57099.9258, 435057],
@@ -517,8 +515,8 @@
    ["2026-11-08", 6400.0, 6640.0, 6140.0, 6290.0, 65978],
    ["2026-11-15", 6300.0, 6590.0, 6150.0, 6450.0, 67337],
    ["2026-11-22", 6450.0, 6640.0, 6260.0, 6550.0, 56204],
-   ["2026-11-29", 6550.0, 6580.0, 6290.0, 6420.0, 31536],
-   ["2026-12-03", 6360.0, 6420.0, 6300.0, 6420.0, 8150]
+   ["2026-11-29", 6550.0, 6580.0, 6290.0, 6420.0, 39808],
+   ["2026-12-04", 6420.0, 6460.0, 6250.0, 6370.0, 7735]
   ],
   "1mo": [
    ["2019-11-30", 61744.418, 63998.3594, 55255.7891, 63383.6484, 2003243],
@@ -605,8 +603,8 @@
    ["2026-08-31", 7390.0, 7850.0, 6850.0, 6900.0, 328082],
    ["2026-09-30", 6930.0, 6950.0, 5840.0, 5920.0, 427589],
    ["2026-10-31", 5840.0, 6750.0, 5740.0, 6400.0, 346759],
-   ["2026-11-30", 6400.0, 6480.0, 6290.0, 6420.0, 14447],
-   ["2026-12-03", 6360.0, 6420.0, 6300.0, 6420.0, 8150]
+   ["2026-11-30", 6400.0, 6480.0, 6290.0, 6420.0, 22719],
+   ["2026-12-04", 6420.0, 6460.0, 6250.0, 6370.0, 7735]
   ]
  },
  "candleFormat": [
@@ -647,13 +645,13 @@
   }
  ],
  "quote": {
-  "now": 6420.0,
-  "prev": 6420.0,
-  "change": 0.0,
-  "changePct": 0.0,
-  "changePctMeta": 0.0,
-  "changePctSeries": 0.0,
-  "asOf": "2026-12-03 06:30"
+  "now": 6370.0,
+  "prev": 6420.0119,
+  "change": -50.0119,
+  "changePct": -0.779,
+  "changePctMeta": -0.779,
+  "changePctSeries": -0.7788,
+  "asOf": "2026-12-04 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -668,31 +666,31 @@
    "city": "Seongnam-si",
    "country": "South Korea",
    "shares": 21925813,
-   "ceo": "Mr. Baek-Jae  Jeong (CEO & Director)"
+   "ceo": "Mr. Baek-Jae  Jeong (Chairman of the Board & CEO)"
   },
   "summaryBar": {
-   "dayLow": 6300.0,
-   "dayHigh": 6420.0,
+   "dayLow": 6250.0,
+   "dayHigh": 6460.0,
    "week52Low": 5740.0,
    "week52High": 13480.0,
-   "marketCap": 140763709440.0,
-   "volume": 8150,
-   "avgVolume": 17565,
-   "avgVolume10": 10778
+   "marketCap": 139667423232.0,
+   "volume": 7735,
+   "avgVolume": 17743,
+   "avgVolume10": 10571
   },
   "valuation": {
-   "forwardPE": 20.0,
-   "psr": 0.199842,
+   "forwardPE": 19.844236,
+   "psr": 0.198285,
    "dividendYield": 0.014,
    "dividendRate": 90.0,
    "payoutRatio": 0.0583,
-   "beta": 0.664,
+   "beta": 0.658,
    "roe": -0.20848,
    "operatingMargin": -0.1318,
    "revenue": 704376143872.0,
    "revenueGrowth": -0.068,
-   "change52w": -0.472473,
-   "ma50": 6499.8
+   "change52w": -0.470297,
+   "ma50": 6478.0
   },
   "holding": {
    "heldInstitutions": 0.04454,
@@ -700,6 +698,12 @@
   }
  },
  "news": [
+  {
+   "title": "현대백화점 | 지누스 적자 축소에도 백화점 소비 둔화, 2027년 이익 회복의 조건",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGdqOVd6X09xUkpES1ZLN3UtcmhPZG1lV3FfUkU4VndMbjVXM0h0TXRkSEhXX3RVaV94eDBxSUJCXzFhM25OeFBrbjBrUEVERWlzR0hrTHRMWFRxZDBQc2V2TUZNTF9MM3ZQOHFQbi1aYVRPeEo5bnI5dk5TMG1ZZ1NwVGx3ZzZ5?oc=5",
+   "media": "네이버 프리미엄콘텐츠",
+   "published": "Fri, 04 Dec 2026 06:18:00 GMT"
+  },
   {
    "title": "[장중수급포착] 지누스, 외국인 5일 연속 순매수행진... 주가 +3.31%",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UN1V1RFV4cTZCR29ka0Q2NXR2d2QzNk9hQ2hNWWhGZTFjblBlTk9oQUZIUnJVa2dnZmtiOEp1cEJabFQ4RnNrVnZKWHZqNVJkZFpPU1lxMWwxYTZD?oc=5",
@@ -711,12 +715,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oSzZVbkt0UGlvYlVKandubFNtVndOTmhzSXd4eVVKc0RTOXF6aWxXWTAxX2ZsZlkzbUZRMGVmakZiRTVweG1uNFh6UkxyejFycDhZdTFaWjBOeFljUXA5clozRmJubTVZTjBBTHVrT3U?oc=5",
    "media": "연합인포맥스",
    "published": "Tue, 04 Aug 2026 07:00:00 GMT"
-  },
-  {
-   "title": "유진투자 \"현대백화점 목표주가 하향, 지누스 적자 부담 완화가 재평가 관건\"",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LT3l5QVF1MmZRUnNKdjRBQW4wZENRTE5TckZqNVE2MjQxX2IwWXIwQ3ZMdVowWlMxZ2hzenAxTmRzZm1DamxoWWEzRjloNGJkWkFVTFpRYXhqUGJYa1k5QnBlRzJfUm1oYVFMOUZZcVl6TWc?oc=5",
-   "media": "비즈니스포스트",
-   "published": "Tue, 20 Oct 2026 07:00:00 GMT"
   },
   {
    "title": "[코스피 현미경 분석] 현대백화점, 지누스 본격 턴어라운드로 주가 다시 뛸까",

@@ -4,12 +4,11 @@
  "symbol": "002240.KS",
  "market": "KOSPI",
  "note": "경강선(Hard Drawn Steel Wire) 생산 — 침대 스프링용 강선 포함",
- "generatedAt": "2026-12-03T17:56:49+09:00",
+ "generatedAt": "2026-12-05T00:52:21+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-03", 18870.0, 18980.0, 18660.0, 18860.0, 15758],
    ["2025-12-04", 18970.0, 19070.0, 18750.0, 19060.0, 24563],
    ["2025-12-05", 19040.0, 19200.0, 18810.0, 19140.0, 21582],
    ["2025-12-08", 19060.0, 19600.0, 19000.0, 19400.0, 42359],
@@ -253,10 +252,9 @@
    ["2026-11-30", 13800.0, 13990.0, 13700.0, 13820.0, 14118],
    ["2026-12-01", 13840.0, 14050.0, 13660.0, 13920.0, 8726],
    ["2026-12-02", 14050.0, 17600.0, 13900.0, 16160.0, 1134414],
-   ["2026-12-03", 15330.0, 15340.0, 15010.0, 15140.0, 140241]
+   ["2026-12-03", 15330.0, 15340.0, 15010.0, 15140.0, 151982]
   ],
   "1wk": [
-   ["2021-11-28", 16823.0078, 16993.3672, 16524.8789, 16780.418, 32947],
    ["2021-12-05", 16780.418, 18058.1133, 16354.5186, 17674.8047, 336976],
    ["2021-12-12", 17802.5742, 17845.1641, 17121.1367, 17376.6758, 185519],
    ["2021-12-19", 17419.2656, 17887.7539, 16397.1074, 16652.6484, 288257],
@@ -517,8 +515,8 @@
    ["2026-11-08", 14460.0, 15350.0, 14410.0, 14820.0, 97989],
    ["2026-11-15", 14860.0, 14860.0, 13940.0, 13940.0, 66006],
    ["2026-11-22", 13930.0, 14000.0, 13050.0, 13770.0, 77140],
-   ["2026-11-29", 13800.0, 17600.0, 13660.0, 16160.0, 1157258],
-   ["2026-12-03", 15330.0, 15340.0, 15010.0, 15140.0, 140241]
+   ["2026-11-29", 13800.0, 17600.0, 13660.0, 15140.0, 1309240],
+   ["2026-12-04", 17480.0, 17560.0, 16280.0, 17110.0, 466265]
   ],
   "1mo": [
    ["2016-12-31", 26763.3926, 29129.7695, 26496.7578, 26863.3809, 266551],
@@ -640,8 +638,8 @@
    ["2026-08-31", 17510.0, 17720.0, 16490.0, 16550.0, 463322],
    ["2026-09-30", 19170.0, 19380.0, 14180.0, 14310.0, 956094],
    ["2026-10-31", 14210.0, 15350.0, 13050.0, 13820.0, 386198],
-   ["2026-11-30", 13840.0, 17600.0, 13660.0, 16160.0, 1143140],
-   ["2026-12-03", 15330.0, 15340.0, 15010.0, 15140.0, 140241]
+   ["2026-11-30", 13840.0, 17600.0, 13660.0, 15140.0, 1295122],
+   ["2026-12-04", 17480.0, 17560.0, 16280.0, 17110.0, 466265]
   ]
  },
  "candleFormat": [
@@ -682,13 +680,13 @@
   }
  ],
  "quote": {
-  "now": 15140.0,
-  "prev": 16160.0205,
-  "change": -1020.0205,
-  "changePct": -6.312,
-  "changePctMeta": -6.312,
-  "changePctSeries": -6.3119,
-  "asOf": "2026-12-03 06:30"
+  "now": 17110.0,
+  "prev": 15139.9851,
+  "change": 1970.0149,
+  "changePct": 13.012,
+  "changePctMeta": 13.012,
+  "changePctSeries": 13.0119,
+  "asOf": "2026-12-04 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -705,27 +703,27 @@
    "shares": 26983910
   },
   "summaryBar": {
-   "dayLow": 15010.0,
-   "dayHigh": 15340.0,
+   "dayLow": 16280.0,
+   "dayHigh": 17560.0,
    "week52Low": 13050.0,
    "week52High": 28300.0,
-   "marketCap": 408536383488.0,
-   "volume": 140241,
-   "avgVolume": 47922,
-   "avgVolume10": 125325
+   "marketCap": 461694697472.0,
+   "volume": 466265,
+   "avgVolume": 50827,
+   "avgVolume10": 139778
   },
   "valuation": {
-   "psr": 0.223602,
-   "dividendYield": 0.0217,
+   "psr": 0.252697,
+   "dividendYield": 0.0231,
    "dividendRate": 350.0,
    "payoutRatio": 4.4872,
-   "beta": 0.882,
+   "beta": 0.804,
    "roe": -0.00488,
    "operatingMargin": 0.00507,
    "revenue": 1827066740736.0,
    "revenueGrowth": 0.046,
-   "change52w": -0.14316,
-   "ma50": 15251.8
+   "change52w": -0.208986,
+   "ma50": 15218.4
   },
   "holding": {
    "heldInstitutions": 0.00879,
@@ -740,22 +738,22 @@
    "published": "Wed, 02 Dec 2026 10:22:51 GMT"
   },
   {
-   "title": "고려제강 주가 19%대 급등…장중 1만6650원 거래",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYdkxmMjVDOHdKSUtrOVNKb01YaE9sSjNLUXBvX1hOeUJBX3p0b1paTk9zLXkzS3FUM2daYXoxSm1pUU1icHZsZldxa3ZhbmFFTXgwd016YVdHMmpseU5TSnJ3T3UzRXBK?oc=5",
-   "media": "CBC뉴스",
-   "published": "Wed, 02 Dec 2026 06:04:49 GMT"
-  },
-  {
-   "title": "[마감분석] 고려제강, 뚜렷한 공시 없이 16%대 급등 마감 : 기업주식정보",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PdW9raFBKZXpCdUpGSFB1TmVUMHVFblFvekVxRW9HUzB1NGIza1JXeHl5dFRJOUtfUzFkMUpFcGp4SXlJV1MtaXc5OA?oc=5",
-   "media": "재경일보",
-   "published": "Wed, 02 Dec 2026 06:49:09 GMT"
-  },
-  {
    "title": "홍영철 고려제강 회장, 보유주식 97만2000주 증여 계획…지분 13.24%→9.64%",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MN3VQbktXXzRVZE9QRzljLWI5V1RmckJ2ZmdoVWZvZXl1YXZqYk5UeTJjdGE3TGMzTjFnUWR1Tkk3WmJ0bVREUUd2eC1hbW9kMTRlN2IzMWtuWFBmYVJLV3R2Qm1aY3E2Z2VEVg?oc=5",
    "media": "페로타임즈",
    "published": "Fri, 20 Nov 2026 05:47:24 GMT"
+  },
+  {
+   "title": "[특징주] 고려제강, 테마 매수세 유입에 급등...국내 최대 특수선재 2차 가공업체 부각",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mZnAxcE1TVGs2MkhSUzE5VWJhNUxuTkduRmhQVDBhR3Q2VVBGREM5ellCbzBoN1p5eWlNdmZjOEdELThJRGdWa1RzYnBZZFRfVWNGdV83TXdMR2dyU1VCa21wcjd6eE5wVHRSdg?oc=5",
+   "media": "와이드경제",
+   "published": "Wed, 02 Dec 2026 06:26:14 GMT"
+  },
+  {
+   "title": "[마감분석] 고려제강, 뚜렷한 공시 없이 16%대 급등 마감",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qNXU3MWNKbTVuTGtTaUhzSVFKUnVwMEhyUmxtWUpaN29uYjhDNTNucjgtUG1tQTExRzR4LVhoU3FFdFNna2Eta0pQOW90Y1B5VTBN?oc=5",
+   "media": "شبكة تواصل الإخبارية",
+   "published": "Wed, 02 Dec 2026 06:49:58 GMT"
   }
  ]
 }
