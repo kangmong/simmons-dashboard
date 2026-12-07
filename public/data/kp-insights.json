@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "hero": {
     "title": "일일 국제원자재가격 (KOIMA)",
     "subtitle": "주요 글로벌 {item} 가격의 최근 흐름과 변동 요인을 분석하여, 향후 방향성과 구매 의사결정에 필요한 인사이트를 제공합니다.",
@@ -267,6 +267,28 @@
       "detail": "세계 최대 코발트 생산국 민주콩고가 가격 하락 방어 및 공급과잉 대응을 위해 코발트 수출을 중단했다.",
       "source": "뉴스 (뉴스 자동 수집)",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SQ0dpR2NHdF82UzZKQWRNSUlPV1I3YmtYNjJkSkVQb1dlazdnRGVEbTZzUVFKSDRjNURmdkRWQ0wwYnRuRkJuMzBEUEhRQzFES1VoN3IwdXRpZmPSAWBBVV95cUxQX2ZFX2E3S2ZKWDR3XzZZdEdMeWZEN2xNZ2RZckJFZ0xTdHFKdm4wemlRMmVrSmI0VlBjeVVjS0Q0RlRzNkp1WU14WGFSRTZhczFSTTVLVzZWdldjbE9jb2s?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-11-30",
+      "cats": [
+        "petchem"
+      ],
+      "label": "12월 LPG 수입가격 톤당 10달러 인상",
+      "detail": "12월 LPG 수입가격이 프로판과 부탄 톤당 10달러 인상되어 5개월 연속 인상을 기록했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tbDF1QlJFcHJmOHFPd0wyTGd5RFJsVkZHSU1PN0xZbFBlUmIwbngxaVZsaC1RcER6MTdtTUhTVW0wNFdrc1FsSUEyTURKYUhqaDVwc3NSeUptSTlQbGdiVkxFRVVZRjNZNHlUUkZn?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-11-30",
+      "cats": [
+        "rare"
+      ],
+      "label": "콩고 코발트 수출 금지 발표",
+      "detail": "코발트 최대 생산국 콩고가 30일부터 코발트 수출 금지를 발표했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1Z2FBczlUSlF1NmRIWU9aNlV1b3FnbXoxWTVUN2VVYnpGQXMxSHBxdUNFSzd4QjdHbldLRnhKRFdEdVdocmlzdzdEZnY1SFRkODUzeldtVHNxZGZDWXlUQdIBeEFVX3lxTE5NeklMY0J1c04xdFNYTXAyVTdJRUo5S2lzcll0SWMtNmMzX2xqWVJGYmhKbmlraDRZZTBCblpnNDJ3QUpsVGd0S0NSLXJncFVJbHNLbC0zYkdSTURBd3NWRlRPcXhkTTd1Zm8xLXpxR0NNSk1oVkNZQw?oc=5",
       "auto": true
     }
   ],
