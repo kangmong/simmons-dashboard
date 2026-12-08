@@ -4,7 +4,7 @@
  "symbol": "002240.KS",
  "market": "KOSPI",
  "note": "경강선(Hard Drawn Steel Wire) 생산 — 침대 스프링용 강선 포함",
- "generatedAt": "2026-12-08T05:43:20+09:00",
+ "generatedAt": "2026-12-09T04:28:45+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -251,10 +251,11 @@
    ["2026-12-01", 13840.0, 14050.0, 13660.0, 13920.0, 8726],
    ["2026-12-02", 14050.0, 17600.0, 13900.0, 16160.0, 1134414],
    ["2026-12-03", 15330.0, 15340.0, 15010.0, 15140.0, 151982],
-   ["2026-12-04", 17480.0, 17560.0, 16100.0, 17110.0, 458845]
+   ["2026-12-04", 17480.0, 17560.0, 16100.0, 17110.0, 458845],
+   ["2026-12-07", 16410.0, 16500.0, 15830.0, 16120.0, 122259]
   ],
   "1wk": [
-   ["2021-12-05", 17206.3164, 18058.1133, 17078.5469, 17674.8047, 280010],
+   ["2021-12-05", 18015.5234, 18058.1133, 17121.1367, 17674.8047, 143038],
    ["2021-12-12", 17802.5742, 17845.1641, 17121.1367, 17376.6758, 185519],
    ["2021-12-19", 17419.2656, 17887.7539, 16397.1074, 16652.6484, 288257],
    ["2021-12-26", 16695.2383, 16865.5977, 16184.1592, 16567.4688, 260542],
@@ -515,7 +516,8 @@
    ["2026-11-15", 14860.0, 14860.0, 13940.0, 13940.0, 66006],
    ["2026-11-22", 13930.0, 14000.0, 13050.0, 13770.0, 77140],
    ["2026-11-29", 13800.0, 17600.0, 13660.0, 17110.0, 1768085],
-   ["2026-12-07", 0.0, 0.0, 0.0, 16120.0, 0]
+   ["2026-12-06", 16410.0, 16500.0, 15830.0, 16120.0, 122259],
+   ["2026-12-08", 0.0, 0.0, 0.0, 16670.0, 0]
   ],
   "1mo": [
    ["2016-12-31", 26763.3926, 29129.7695, 26496.7578, 26863.3809, 266551],
@@ -638,7 +640,7 @@
    ["2026-09-30", 19170.0, 19380.0, 14180.0, 14310.0, 956094],
    ["2026-10-31", 14210.0, 15350.0, 13050.0, 13820.0, 386198],
    ["2026-11-30", 13840.0, 17600.0, 13660.0, 17110.0, 1753967],
-   ["2026-12-07", 0.0, 0.0, 0.0, 16120.0, 0]
+   ["2026-12-08", 0.0, 0.0, 0.0, 16670.0, 0]
   ]
  },
  "candleFormat": [
@@ -679,13 +681,13 @@
   }
  ],
  "quote": {
-  "now": 16120.0,
-  "prev": 17109.9837,
-  "change": -989.9837,
-  "changePct": -5.786,
-  "changePctMeta": -5.786,
-  "changePctSeries": -5.7861,
-  "asOf": "2026-12-07 06:30"
+  "now": 16670.0,
+  "prev": 16119.9861,
+  "change": 550.0139,
+  "changePct": 3.412,
+  "changePctMeta": 3.412,
+  "changePctSeries": 3.4119,
+  "asOf": "2026-12-08 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,14 +708,14 @@
    "dayHigh": 0.0,
    "week52Low": 0.0,
    "week52High": 28300.0,
-   "marketCap": 434980618240.0,
+   "marketCap": 449821769728.0,
    "volume": 0,
-   "avgVolume": 58359,
-   "avgVolume10": 184522
+   "avgVolume": 60131,
+   "avgVolume10": 194515
   },
   "valuation": {
-   "psr": 0.238076,
-   "dividendYield": 0.0205,
+   "psr": 0.246199,
+   "dividendYield": 0.0217,
    "dividendRate": 350.0,
    "payoutRatio": 4.4872,
    "beta": 0.804,
@@ -721,8 +723,8 @@
    "operatingMargin": 0.00507,
    "revenue": 1827066740736.0,
    "revenueGrowth": 0.046,
-   "change52w": -0.118041,
-   "ma50": 15229.4
+   "change52w": -0.168644,
+   "ma50": 15220.6
   },
   "holding": {
    "heldInstitutions": 0.00879,
@@ -743,16 +745,16 @@
    "published": "Wed, 02 Dec 2026 06:26:14 GMT"
   },
   {
-   "title": "대한민국 대표 가치투자포털",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfZnhNNUdYQW8weTZ2ejZYNkZrMm1zTEd2cmdfdWFnT1R0Q2E5ZThZYXdLMzlDMW8wOVBqWlVxaFRuUlVGa2FB?oc=5",
-   "media": "아이투자",
-   "published": "Tue, 27 Jan 2026 17:59:37 GMT"
-  },
-  {
    "title": "[단독 심층진단] ‘자산주’의 늪에 빠진 고려제강, ‘초전도체’가 구원투수 될까",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LNTBZN09xZ19uZW0wNnJOUWt1ZWVsaVNRejN1U2IxZnUxQWl4bnpKQ0QxaDNpNFZqWmpSZmg0alBnQnJqMWRtaUxhN2ZtdDVSVnI5cEZjUEFPYzBDUFhoT2ZLLTd0NnVXQ1E?oc=5",
    "media": "뉴스밸류",
    "published": "Wed, 28 Jan 2026 08:00:00 GMT"
+  },
+  {
+   "title": "고려제강 지분 사들인 홍영철… 키스트론 순환출자 정리 스타트",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXhJejJFMXJnYkRyN1ZXbUdCWmJfSHFJaFFMOW95MUdoUWV2Tm5JNEZQX2JzbG9faU1GTlUyalhYb05sSlVXOThoN1I3VVlsaGQ1b1JkaGhKZ29qMms4V1FTLWRrTWNkVlJ6d2dNd3VUY1FXcDR6bjN0WmtqNnFLdGZxLUt4UGPSAZsBQVVfeXFMUFRaRWFxdkx5TmxuZTNTLTViUkhfaWRBVXZWcjVSNWJST3ZNeUotZjF1ZXlleXJzanViTnNaSG1ENXdzajJqMTMwVF9HT3ZXMHB3OHNOdm1vOWpIdXJqZWlIVVQyTFdkN1A0SjRPRGhNbXdpa3RlYkFnTkp2M21GREx2bXFXTURaaldtWWRpemVnSWhEY0pzdlZTck0?oc=5",
+   "media": "Chosunbiz",
+   "published": "Tue, 19 May 2026 07:00:00 GMT"
   }
  ]
 }

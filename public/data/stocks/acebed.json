@@ -4,7 +4,7 @@
  "symbol": "003800.KQ",
  "market": "KOSDAQ",
  "note": "침대 전문. 국내 매트리스 상장사 중 비교 기준",
- "generatedAt": "2026-12-08T05:42:47+09:00",
+ "generatedAt": "2026-12-09T04:28:07+09:00",
  "currency": "KRW",
  "exchange": "KOE",
  "candles": {
@@ -251,10 +251,11 @@
    ["2026-12-01", 30250.0, 30400.0, 30000.0, 30200.0, 2850],
    ["2026-12-02", 30300.0, 30500.0, 30000.0, 30300.0, 3692],
    ["2026-12-03", 30600.0, 30600.0, 30150.0, 30400.0, 2927],
-   ["2026-12-04", 30100.0, 30400.0, 29800.0, 29950.0, 4282]
+   ["2026-12-04", 30100.0, 30400.0, 29800.0, 29950.0, 4282],
+   ["2026-12-07", 29950.0, 30150.0, 29800.0, 30000.0, 2799]
   ],
   "1wk": [
-   ["2021-12-05", 42850.0, 42850.0, 41050.0, 41050.0, 4546],
+   ["2021-12-05", 42050.0, 42850.0, 41050.0, 41050.0, 3866],
    ["2021-12-12", 41200.0, 42450.0, 40550.0, 42350.0, 5914],
    ["2021-12-19", 42500.0, 43900.0, 41350.0, 43900.0, 7669],
    ["2021-12-26", 43850.0, 46000.0, 42300.0, 43050.0, 13608],
@@ -515,7 +516,8 @@
    ["2026-11-15", 31350.0, 31400.0, 29500.0, 29600.0, 20053],
    ["2026-11-22", 29700.0, 31000.0, 28850.0, 30100.0, 15541],
    ["2026-11-29", 30600.0, 30700.0, 29800.0, 29950.0, 17293],
-   ["2026-12-07", 0.0, 0.0, 0.0, 30000.0, 0]
+   ["2026-12-06", 29950.0, 30150.0, 29800.0, 30000.0, 2799],
+   ["2026-12-08", 0.0, 0.0, 0.0, 30300.0, 0]
   ],
   "1mo": [
    ["2016-12-31", 31720.0, 32320.0, 30440.0, 30840.0, 12890],
@@ -638,7 +640,7 @@
    ["2026-09-30", 32400.0, 32600.0, 31000.0, 31500.0, 48206],
    ["2026-10-31", 31750.0, 32200.0, 28850.0, 30050.0, 60167],
    ["2026-11-30", 30250.0, 30600.0, 29800.0, 29950.0, 13751],
-   ["2026-12-07", 0.0, 0.0, 0.0, 30000.0, 0]
+   ["2026-12-08", 0.0, 0.0, 0.0, 30300.0, 0]
   ]
  },
  "candleFormat": [
@@ -679,13 +681,13 @@
   }
  ],
  "quote": {
-  "now": 30000.0,
-  "prev": 29949.9835,
-  "change": 50.0165,
-  "changePct": 0.167,
-  "changePctMeta": 0.167,
-  "changePctSeries": 0.1669,
-  "asOf": "2026-12-07 06:30"
+  "now": 30300.0,
+  "prev": 30000.0,
+  "change": 300.0,
+  "changePct": 1.0,
+  "changePctMeta": 1.0,
+  "changePctSeries": 1.0,
+  "asOf": "2026-12-08 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -708,14 +710,14 @@
    "dayHigh": 0.0,
    "week52Low": 0.0,
    "week52High": 39850.0,
-   "marketCap": 316708356096.0,
+   "marketCap": 319875448832.0,
    "volume": 0,
-   "avgVolume": 2399,
-   "avgVolume10": 3283
+   "avgVolume": 2434,
+   "avgVolume10": 2944
   },
   "valuation": {
-   "psr": 0.964912,
-   "dividendYield": 0.0768,
+   "psr": 0.974561,
+   "dividendYield": 0.0767,
    "dividendRate": 2300.0,
    "payoutRatio": 0.4646,
    "beta": 0.319,
@@ -723,8 +725,8 @@
    "operatingMargin": 0.15856,
    "revenue": 328225292288.0,
    "revenueGrowth": -0.013,
-   "change52w": -0.058176,
-   "ma50": 31254.0
+   "change52w": -0.019608,
+   "ma50": 31207.0
   },
   "holding": {
    "heldInstitutions": 0.00105,
@@ -733,28 +735,28 @@
  },
  "news": [
   {
-   "title": "배당 늘린 에이스침대…지분 증여와 맞물린 '승계 시계'",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBreFNGVXd2ajRRVm9ldkdqenJrSFR4RmYyZTdRSkcwUG5NSW8zeFNIdnk1THFFM1NaRHpKVGJiTVp2UlA1MXNsQ01veXIwaHM?oc=5",
-   "media": "딜사이트",
-   "published": "Wed, 25 Feb 2026 08:00:00 GMT"
-  },
-  {
    "title": "에이스침대, 스포츠토토 투자 5년…성과 못 내고 잔여 가치도 '뚝'",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlZTJPWFBSTnBTa1BWNjNaR2UydzNvUXA5TVdtRXNaRjNCNlV4cmplRUdhSnpsTXpGZXlGYzVxSThPRVBrQVI1d3d4NEtqVjdo?oc=5",
    "media": "톱데일리",
    "published": "Fri, 10 Jul 2026 07:00:00 GMT"
   },
   {
+   "title": "배당 늘린 에이스침대…지분 증여와 맞물린 '승계 시계'",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBreFNGVXd2ajRRVm9ldkdqenJrSFR4RmYyZTdRSkcwUG5NSW8zeFNIdnk1THFFM1NaRHpKVGJiTVp2UlA1MXNsQ01veXIwaHM?oc=5",
+   "media": "딜사이트",
+   "published": "Wed, 25 Feb 2026 08:00:00 GMT"
+  },
+  {
+   "title": "에이스침대 최대주주 안성호, 에이스침대 주식등 882만2350주 보유…총 지분율 79.55%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NQ1dscXRjNVhMbEVJbHJ5c05VSlZkdlpNWDVKbnVLSG1wTzMzQzlkX1VMSklRMXR6b2lSYjF4YVZpb2dUR19OcmVuWHVaV0ZOTi1iUlBKSlVXNlFlNW56RC1oTXZKTUg2aDlLeU41RXVsNnM?oc=5",
+   "media": "디지털투데이",
+   "published": "Fri, 17 Apr 2026 07:00:00 GMT"
+  },
+  {
    "title": "에이스침대, 배당소득세 최고세율 목전까지 배당…증여세 대비 관측",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcGdsNkprLVV6cjVHdWJhUTBsYmtLaXVLTzYtU3ZCM045d0xxai03X0x0bVZUNlJaenZYek8yTnhaRWlmRURxMUkydkhuZEFXOWo3SVlQYVZlR1ZY?oc=5",
    "media": "뉴스핌",
    "published": "Wed, 04 Feb 2026 08:00:00 GMT"
-  },
-  {
-   "title": "[저PBR 돋보기] 에이스침대, '만년 저평가' 이유는",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSkNjWUMzWXNHT1hjOWUzZlQ1TG9CUWZNUWVHR0xTam9pSjZPcmpJRHMxcmFrZGJUa2dtN3I4bTBINlVYdVoyQnQ0ZG1iaEdFX3o2dzJCaGVZc1VVUVE?oc=5",
-   "media": "뉴스톱",
-   "published": "Tue, 22 Jul 2025 07:00:00 GMT"
   }
  ]
 }
