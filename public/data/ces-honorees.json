@@ -10482,17 +10482,6 @@
     "image": "https://www.ces.tech/media/kh3kzzjy/v2_2027_baton-batterydisassemblyassessmentforongoingreuse-baton_01.jpg"
    },
    {
-    "company": "L’Oréal Groupe",
-    "product": "Beauty Genius",
-    "cats": [
-     "Artificial Intelligence"
-    ],
-    "best": false,
-    "text": "Beauty Genius Artificial Intelligence",
-    "url": "https://www.ces.tech/ces-innovation-awards/2027/beauty-genius/",
-    "image": "https://www.ces.tech/media/jxxp0obi/v2_2027_beautygenius-beauty-genius-1.png"
-   },
-   {
     "company": "AidALL Inc.",
     "product": "Bedivere: World-First Bio-Inspired Robotic Guide for the Visually Impaired",
     "cats": [
@@ -11793,6 +11782,17 @@
     "image": "https://www.ces.tech/media/3i4oa01b/v2_2027_kitzero-thephysicalalbumthatpowersitself-kit_zero_ces_1500x1000_under1mb.jpg"
    },
    {
+    "company": "L’Oréal Groupe",
+    "product": "L’Oréal Paris Beauty Genius",
+    "cats": [
+     "Artificial Intelligence"
+    ],
+    "best": false,
+    "text": "L’Oréal Paris Beauty Genius Artificial Intelligence",
+    "url": "https://www.ces.tech/ces-innovation-awards/2027/l-oreal-paris-beauty-genius/",
+    "image": "https://www.ces.tech/media/ftama13z/v2_2027_l-oréalparisbeautygenius-beauty-genius-1.png"
+   },
+   {
     "company": "TAB",
     "product": "LADIS Bottle V2: 2-in-1 UV-C Water Sterilization System",
     "cats": [
@@ -12123,7 +12123,7 @@
     "image": "https://www.ces.tech/media/eteadg3t/v2_2027_medneuro3dneurovista-aineuro-oncologycollaborationplatform-image-1.png"
    },
    {
-    "company": "NEXA",
+    "company": "Sonim, a NEXA company",
     "product": "MegaConnect",
     "cats": [
      "Mobile Devices, Accessories & Apps"
@@ -14280,5 +14280,5 @@
    "url": "https://www.ces.tech/ces-innovation-awards/2027/ses-sleep-environment-health-system-sleepoasis-m9/"
   }
  },
- "checkedAt": "2026-12-01"
+ "checkedAt": "2026-12-08"
 }

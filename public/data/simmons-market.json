@@ -140,13 +140,18 @@
         "year": 2025,
         "eok": 50000,
         "label": "5조원"
+      },
+      {
+        "year": 2026,
+        "eok": 50000,
+        "label": "5조원"
       }
     ],
     "gapNote": "데이터 미발표 구간(추정 아님, 실제 발표 시점만 연결)",
     "source": "출처: 한국수면산업협회 발표 자료 기준 (언론 보도 인용). 매년 정기 발표되는 통계가 아니라 보도 시점의 스냅샷 수치입니다.",
     "_excluded": "'2026년 국내 수면산업 137조원 전망' 수치는 직전 시점(2025년 5조원)과 규모 차이가 비정상적으로 커 산업 범위·통계 기준이 다를 가능성이 있어 신뢰도가 확인되지 않았다. 그래프에 넣지 않았다.",
     "cardTitle": "국내 수면시장 규모 추이",
-    "note": "국내 수면시장은 {y0}년 {v0}에서 {y1}년 {v1}으로 {span1}년 만에 {x1}배 이상 커졌고, {y2}년에는 약 {v2}까지 늘었습니다. {y1}년 이후 {span2}년 만에 다시 {x2}배로, 성장 속도가 꺾이지 않고 있습니다.",
+    "note": "국내 수면시장은 {y0}년 {v0}에서 {y1}년 {v1}으로 {span1}년 만에 {x1}배 이상 커졌고, {y2}년에는 약 {v2}로 보도됐습니다.",
     "basisTitle": "출처 및 근거자료",
     "basis": [
       {
@@ -166,6 +171,12 @@
         "size": "약 5조원",
         "by": "한국경제",
         "url": ""
+      },
+      {
+        "year": 2026,
+        "size": "5조원",
+        "by": "브릿지경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4UXVYSEFualJPS2htdTl1SjhkMHc2OTJLVFVjQXlreURYS3p5VUhkLTZWOXNDYTF4SGhzS0stcC1jUzhzMHRYcWNtdElLUko0elV2RWxHU1VPUQ?oc=5"
       }
     ],
     "basisNote": "각 수치는 해당 매체·기관이 보도·발표한 시점의 스냅샷입니다. 기사 원문 주소가 확인된 항목만 링크로 연결했습니다.",
@@ -410,6 +421,22 @@
         },
         "updates": [
           {
+            "date": "2026-12-08",
+            "kind": "출시",
+            "text": "텐마인즈가 에이슬립과 협업한 AI 슬립봇을 처음 선보였다.",
+            "label": "\"누우면 수면관리 시작\"…텐마인즈, 에이슬립과 협업한 AI 슬립봇 첫선 - 머니투데이",
+            "source": "",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oQjdDVnBhTE1WQ2JtcExBZldJaHg5TWtfelhBZ1EzV0lNQzlhTUM2bzI2OWFzTkp4eGhIVnJxVndVRi1jQkhMV0h2RmZtM2FPRUNSZzFRNk8za1doc3lwem5HOE1IT0tEekHSAW9BVV95cUxPRV9Ocy1kV2FXcnhRMnpydWQzamc4dGpBMEFjZ2tFdEZ4SFRsczNvRDA5aVdoUFJoRXNwbjFDc1RKZ0ZfeHJKTG1jRVVIeGhKbjlvUDJwMXlJbnltcmN6SUVDdWZ4TFR5c00wMncxX2c?oc=5"
+          },
+          {
+            "date": "2026-11-26",
+            "kind": "제휴",
+            "text": "대한항공이 에이슬립과 손잡고 임직원 수면건강을 챙긴다.",
+            "label": "대한항공, 에이슬립과 손잡고 임직원 수면건강 챙긴다 - 라이센스뉴스",
+            "source": "",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HSXl5cUtHQ01IbGJIbURILVV2aEEtNlNOYzBFV3Rvd0VTVXhrUmVjaVctcm5GdG9fTGVxbFpXRGtUZ084dmNiZlhGaERDMDJ3MDdDZ2lEbUd5YWhmYUVqSGlOb05sTjJESHhR?oc=5"
+          },
+          {
             "date": "2026-10-04",
             "kind": "제휴",
             "text": "에이슬립이 현대건설, 삼성전자와 '수면 오케스트라'를 추진한다.",
@@ -424,22 +451,6 @@
             "label": "에이슬립, 현대건설·삼성전자와 '수면 오케스트라'…\"침실의 월패드 만들겠다\" - 팜이데일리",
             "source": "",
             "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3cmdJZWRhZHNjeUFkT0Q4ZlFUcllVVGx3a1FxVC1IYXJ6M2E2TG5KbWtCaXcwcUpXYzhZamhKaU1acEh6VHJNOWp5UlNLdFFRbFZpX0k3QzNpTk1lSE9POVR0b1RKQW1zbmptbU1R?oc=5"
-          },
-          {
-            "date": "2026-09-11",
-            "kind": "제휴",
-            "text": "에이슬립이 에어리퀴드헬스케어와 수면무호흡증 관리 협력 MOU를 체결했다.",
-            "label": "에이슬립, 에어리퀴드헬스케어와 수면무호흡증 관리 협력 MOU 체결 - MEDI:GATE NEWS",
-            "source": "",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNbV8zQlFDS1hJd2ttM1JwemVNdHRHdTBKZ1cwNDNXU1lmdmxjV0I0WEhacHdDRTBIbEw4R3pWNFByRXdrOVVyUi1rUGlMTW5UYzEyTEZB?oc=5"
-          },
-          {
-            "date": "2026-09-10",
-            "kind": "제휴",
-            "text": "에이슬립과 에어리퀴드헬스케어가 한국서 AI 수면무호흡 관리 모델을 구축했다.",
-            "label": "에이슬립·에어리퀴드헬스케어, 한국서 AI 수면무호흡 관리 모델 구축 - 뉴스핌",
-            "source": "",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwejBHTEtZeHZTNm5QbkRpN0w1aDM1c25uUENXOEIxOWQ2bWRlaVRtMlJrNnBCMnVWdldnVHJhYmtCYXE3blN3eXFCLWJmSmtKWU5wVkhndkstcmNQ?oc=5"
           }
         ]
       },
@@ -484,6 +495,14 @@
         },
         "updates": [
           {
+            "date": "2026-12-04",
+            "kind": "출시",
+            "text": "코웨이가 제로 음식물처리기 미생물형 맥스 및 맥스 프로 2종을 출시했다.",
+            "label": "코웨이, '제로 음식물처리기 미생물형 맥스·맥스 프로' 2종 출시 - 전자신문",
+            "source": "",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDd0ROeDF3dzBONHd2aGZYdnpEQXlGaXg4emZqbWxQdFBPUUlqTEtjdkd2eXFGLWdmRUQ5akVmREs2TzZ3Zy12clUzd005UQ?oc=5"
+          },
+          {
             "date": "2026-11-25",
             "kind": "출시",
             "text": "코웨이, 최대 3400W 화력 프라임 인덕션 출시",
@@ -506,14 +525,6 @@
             "label": "기업은행, 코웨이 제휴 '코웨이 IBK 2.0' 카드 선보여 - 뉴스핌",
             "source": "",
             "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jREdzQThJaFRkWmdYZWpDLUFZbmpydE01aDBNc3NBQzg0UjMtc3NpaHJ1QmtjUHo2U2hvaG5Bcmo4aUJJcWxJcEwwSWo0dEJTTnpLNU9tdGhXN1NO?oc=5"
-          },
-          {
-            "date": "2026-11-06",
-            "kind": "실적",
-            "text": "코웨이 3분기 영업이익이 7.3% 늘고 매출은 1조 4,261억 원을 기록했다.",
-            "label": "코웨이, 3분기 영업이익 7.3% 늘어…매출 1조 4,261억 원 - 연합뉴스TV",
-            "source": "",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyNGdXdWlzMldLWmtzZHgteU5UcnlpU0xVMjJtYXktOU9HcEJPQzdtLVV2MDZWajN4X0ozcS1LWS14dXdtNnVGZVhBZElqMFhMUkxRa1RXa0RWaEFGOUQ5NTFaWnBEUWM?oc=5"
           }
         ]
       }
@@ -663,7 +674,7 @@
           "detail": "2025~2027년은 CES 공식 수상자 목록에서 자동 집계(수상 부문 수 기준)"
         }
       ],
-      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-12-01",
+      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-12-08",
       "confLabels": {
         "exact": "연도 확인",
         "partial": "일부만 확인",
