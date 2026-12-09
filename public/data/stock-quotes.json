@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-09T04:28:04+09:00",
+ "generatedAt": "2026-12-10T07:19:49+09:00",
  "items": [
   {
    "key": "simmons",
@@ -26,16 +26,14 @@
    "longName": "Ace Bed Company Limited",
    "week52High": 39850.0,
    "week52Low": 0.0,
-   "now": 30300.0,
-   "prev": 30000.0,
-   "change": 300.0,
-   "changePct": 1.0,
-   "changePctMeta": 1.0,
-   "changePctSeries": 1.0,
-   "asOf": "2026-12-08 06:30",
+   "now": 30800.0,
+   "prev": 30300.0492,
+   "change": 499.9508,
+   "changePct": 1.65,
+   "changePctMeta": 1.65,
+   "changePctSeries": 1.6502,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    32800.0,
-    32900.0,
     32900.0,
     32800.0,
     32600.0,
@@ -96,7 +94,9 @@
     30300.0,
     30400.0,
     29950.0,
-    30000.0
+    30000.0,
+    30300.0,
+    30800.0
    ]
   },
   {
@@ -113,16 +113,14 @@
    "longName": "COWAY Co., Ltd.",
    "week52High": 111800.0,
    "week52Low": 0.0,
-   "now": 101600.0,
-   "prev": 102499.9496,
-   "change": -899.9496,
-   "changePct": -0.878,
-   "changePctMeta": -0.878,
-   "changePctSeries": -0.878,
-   "asOf": "2026-12-08 06:30",
+   "now": 106800.0,
+   "prev": 101600.1065,
+   "change": 5199.8935,
+   "changePct": 5.118,
+   "changePctMeta": 5.118,
+   "changePctSeries": 5.1181,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    99400.0,
-    97700.0,
     99800.0,
     97800.0,
     96200.0,
@@ -183,7 +181,9 @@
     97800.0,
     99200.0,
     99600.0,
-    102500.0
+    102500.0,
+    101600.0,
+    106800.0
    ]
   },
   {
@@ -200,16 +200,14 @@
    "longName": "Fursys Inc.",
    "week52High": 50800.0,
    "week52Low": 0.0,
-   "now": 23300.0,
-   "prev": 23049.9085,
-   "change": 250.0915,
-   "changePct": 1.085,
-   "changePctMeta": 1.085,
-   "changePctSeries": 1.0846,
-   "asOf": "2026-12-08 06:30",
+   "now": 23850.0,
+   "prev": 23299.8896,
+   "change": 550.1104,
+   "changePct": 2.361,
+   "changePctMeta": 2.361,
+   "changePctSeries": 2.3605,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    26900.0,
-    27150.0,
     27200.0,
     27400.0,
     27350.0,
@@ -270,7 +268,9 @@
     23950.0,
     23900.0,
     23950.0,
-    23050.0
+    23050.0,
+    23300.0,
+    23850.0
    ]
   },
   {
@@ -287,16 +287,14 @@
    "longName": "Zinus, Inc",
    "week52High": 13480.0,
    "week52Low": 0.0,
-   "now": 6460.0,
-   "prev": 6390.0292,
-   "change": 69.9708,
-   "changePct": 1.095,
-   "changePctMeta": 1.095,
-   "changePctSeries": 1.0955,
-   "asOf": "2026-12-08 06:30",
+   "now": 6480.0,
+   "prev": 6459.9741,
+   "change": 20.0259,
+   "changePct": 0.31,
+   "changePctMeta": 0.31,
+   "changePctSeries": 0.3096,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    7740.0,
-    7800.0,
     7710.0,
     7650.0,
     7650.0,
@@ -357,7 +355,9 @@
     6420.0,
     6420.0,
     6370.0,
-    6390.0
+    6390.0,
+    6460.0,
+    6480.0
    ]
   },
   {
@@ -374,16 +374,14 @@
    "longName": "Hanssem Co., Ltd.",
    "week52High": 54800.0,
    "week52Low": 0.0,
-   "now": 30500.0,
-   "prev": 30149.959,
-   "change": 350.041,
-   "changePct": 1.161,
-   "changePctMeta": 1.161,
-   "changePctSeries": 1.1609,
-   "asOf": "2026-12-08 06:30",
+   "now": 30800.0,
+   "prev": 30499.8812,
+   "change": 300.1188,
+   "changePct": 0.984,
+   "changePctMeta": 0.984,
+   "changePctSeries": 0.9836,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    37400.0,
-    38200.0,
     38900.0,
     38950.0,
     39200.0,
@@ -444,7 +442,9 @@
     29450.0,
     29900.0,
     29800.0,
-    30150.0
+    30150.0,
+    30500.0,
+    30800.0
    ]
   },
   {
@@ -461,16 +461,14 @@
    "longName": "Hyundai Livart Furniture Company Limited",
    "week52High": 9300.0,
    "week52Low": 0.0,
-   "now": 4950.0,
-   "prev": 4905.021,
-   "change": 44.979,
-   "changePct": 0.917,
-   "changePctMeta": 0.917,
-   "changePctSeries": 0.9174,
-   "asOf": "2026-12-08 06:30",
+   "now": 4970.0,
+   "prev": 4950.002,
+   "change": 19.998,
+   "changePct": 0.404,
+   "changePctMeta": 0.404,
+   "changePctSeries": 0.404,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    5980.0,
-    6020.0,
     5940.0,
     5930.0,
     5980.0,
@@ -531,7 +529,9 @@
     4945.0,
     5010.0,
     4905.0,
-    4905.0
+    4905.0,
+    4950.0,
+    4970.0
    ]
   },
   {
@@ -548,16 +548,14 @@
    "longName": "ENEX Co., LTD.",
    "week52High": 3550.0,
    "week52Low": 0.0,
-   "now": 1570.0,
-   "prev": 1565.0,
-   "change": 5.0,
-   "changePct": 0.0,
-   "changePctMeta": 0.0,
-   "changePctSeries": 0.3195,
-   "asOf": "2026-12-08 06:30",
+   "now": 1568.0,
+   "prev": 1569.9939,
+   "change": -1.9939,
+   "changePct": -0.127,
+   "changePctMeta": -0.127,
+   "changePctSeries": -0.1274,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    1278.0,
-    1305.0,
     1324.0,
     1299.0,
     1318.0,
@@ -618,9 +616,10 @@
     1583.0,
     1548.0,
     1565.0,
-    1570.0
-   ],
-   "quoteWarning": "전일대비가 두 방식에서 다릅니다 (meta +0.00% vs 시계열 +0.32%)"
+    1570.0,
+    1570.0,
+    1568.0
+   ]
   },
   {
    "key": "kiswire",
@@ -636,16 +635,14 @@
    "longName": "Kiswire Ltd.",
    "week52High": 28300.0,
    "week52Low": 0.0,
-   "now": 16670.0,
-   "prev": 16119.9861,
-   "change": 550.0139,
-   "changePct": 3.412,
-   "changePctMeta": 3.412,
-   "changePctSeries": 3.4119,
-   "asOf": "2026-12-08 06:30",
+   "now": 16370.0,
+   "prev": 16670.0611,
+   "change": -300.0611,
+   "changePct": -1.8,
+   "changePctMeta": -1.8,
+   "changePctSeries": -1.7996,
+   "asOf": "2026-12-09 06:30",
    "spark": [
-    17220.0,
-    17170.0,
     17090.0,
     17300.0,
     17230.0,
@@ -706,7 +703,9 @@
     16160.0,
     15140.0,
     17110.0,
-    16120.0
+    16120.0,
+    16670.0,
+    16370.0
    ]
   },
   {
@@ -724,15 +723,14 @@
    "longName": "Somnigroup International Inc.",
    "week52High": 98.56,
    "week52Low": 57.5,
-   "now": 64.03,
-   "prev": 64.1101,
-   "change": -0.0801,
-   "changePct": -0.125,
-   "changePctMeta": -0.125,
-   "changePctSeries": -0.1248,
-   "asOf": "2026-12-08 19:28",
+   "now": 64.3,
+   "prev": 63.4999,
+   "change": 0.8001,
+   "changePct": 1.26,
+   "changePctMeta": 1.26,
+   "changePctSeries": 1.2598,
+   "asOf": "2026-12-09 21:00",
    "spark": [
-    66.11,
     66.76,
     68.12,
     65.37,
@@ -794,7 +792,8 @@
     65.2,
     64.97,
     64.11,
-    64.03
+    63.5,
+    64.3
    ]
   }
  ],
