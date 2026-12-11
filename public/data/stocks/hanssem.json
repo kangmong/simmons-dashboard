@@ -4,13 +4,11 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-10T07:20:13+09:00",
+ "generatedAt": "2026-12-11T09:00:07+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-09", 46100.0, 46100.0, 45550.0, 45700.0, 15922],
-   ["2025-12-10", 46000.0, 46500.0, 45450.0, 45850.0, 46956],
    ["2025-12-11", 46300.0, 46550.0, 45450.0, 46200.0, 48415],
    ["2025-12-12", 46450.0, 46750.0, 46050.0, 46700.0, 20151],
    ["2025-12-15", 46700.0, 46800.0, 46200.0, 46250.0, 28926],
@@ -253,10 +251,10 @@
    ["2026-12-04", 29650.0, 30600.0, 29600.0, 29800.0, 17410],
    ["2026-12-07", 30000.0, 30250.0, 29600.0, 30150.0, 16796],
    ["2026-12-08", 30150.0, 30650.0, 29800.0, 30500.0, 14257],
-   ["2026-12-09", 30450.0, 30850.0, 30100.0, 30800.0, 16279]
+   ["2026-12-09", 30450.0, 30850.0, 30100.0, 30800.0, 16279],
+   ["2026-12-10", 30350.0, 31000.0, 29600.0, 30300.0, 271462]
   ],
   "1wk": [
-   ["2021-12-05", 90600.0, 96200.0, 90600.0, 93600.0, 317232],
    ["2021-12-12", 94000.0, 106000.0, 89800.0, 103000.0, 1123407],
    ["2021-12-19", 103500.0, 106000.0, 94900.0, 97700.0, 970203],
    ["2021-12-26", 98100.0, 98300.0, 90300.0, 92600.0, 653323],
@@ -517,8 +515,8 @@
    ["2026-11-15", 36500.0, 38500.0, 30750.0, 31450.0, 165892],
    ["2026-11-22", 31200.0, 32000.0, 29300.0, 30400.0, 102607],
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
-   ["2026-12-06", 30000.0, 30850.0, 29600.0, 30800.0, 47332],
-   ["2026-12-09", 0.0, 0.0, 0.0, 30800.0, 0]
+   ["2026-12-06", 30000.0, 31000.0, 29600.0, 30300.0, 318794],
+   ["2026-12-10", 0.0, 0.0, 0.0, 30300.0, 0]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -640,8 +638,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 30950.0, 29150.0, 30500.0, 131967],
-   ["2026-12-09", 0.0, 0.0, 0.0, 30800.0, 0]
+   ["2026-11-30", 30250.0, 30950.0, 29150.0, 30800.0, 148246],
+   ["2026-12-10", 0.0, 0.0, 0.0, 30300.0, 0]
   ]
  },
  "candleFormat": [
@@ -682,13 +680,13 @@
   }
  ],
  "quote": {
-  "now": 30800.0,
-  "prev": 30499.8812,
-  "change": 300.1188,
-  "changePct": 0.984,
-  "changePctMeta": 0.984,
-  "changePctSeries": 0.9836,
-  "asOf": "2026-12-09 06:30"
+  "now": 30300.0,
+  "prev": 30799.8821,
+  "change": -499.8821,
+  "changePct": -1.623,
+  "changePctMeta": -1.623,
+  "changePctSeries": -1.6234,
+  "asOf": "2026-12-10 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -710,15 +708,15 @@
    "dayHigh": 0.0,
    "week52Low": 0.0,
    "week52High": 54800.0,
-   "marketCap": 505930711040.0,
+   "marketCap": 497717542912.0,
    "volume": 0,
-   "avgVolume": 32158,
-   "avgVolume10": 20644
+   "avgVolume": 31882,
+   "avgVolume10": 20031
   },
   "valuation": {
-   "forwardPE": 20.321468,
-   "psr": 0.321322,
-   "dividendYield": 0.199,
+   "forwardPE": 19.991573,
+   "psr": 0.316106,
+   "dividendYield": 0.1967,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
    "beta": 0.8,
@@ -726,8 +724,8 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.334787,
-   "ma50": 36757.0
+   "change52w": -0.333333,
+   "ma50": 36558.0
   },
   "holding": {
    "heldInstitutions": 0.15549,
@@ -736,28 +734,28 @@
  },
  "news": [
   {
-   "title": "IMM PE, 한샘·미샤 담보가 대출 밑돌아…국민연금 출자 펀드 '빨간불'",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZkdJTHFrLUV1Q1VTYk9jb3M3enFBSDlWeVcwbnBOaXFQWHJwNG1wWHZwaEFKX2xuOHFtZ1B5eGsyUXNlclZMVFZXc0FlOTJ4VmVUS1JfTkJnR0FEWm1kWmpYLTFJQXgt0gFuQVVfeXFMT0o3TlU4MndCZjR5NXc5OHJ5anh2U0g4S0REd1JlV09MRjJGcndVbnJzMzhNLW5LNlV2V3ZGclB0YUtUdk9CSEYwelo5dF81V3dUc3lmSGM0WHZjWG8xWUJObjd4TzlCVnpVSTM0aWc?oc=5",
-   "media": "머니투데이",
-   "published": "Wed, 09 Dec 2026 07:55:34 GMT"
+   "title": "한샘, 신제품 창호 '맥시스' 출시...고효율 단열·기밀 설계",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kU3U4VVBHWUUzTUVoMmxnOENvRndPa3BOX2ZWVkhkWkJ6NHFLWlJPQVVoUUszdms0dVB1bnYtWHIwLVVJVEtkLUxRUER6WGQtcERyS1VQOWk4UkZz?oc=5",
+   "media": "뉴스핌",
+   "published": "Thu, 10 Dec 2026 00:11:00 GMT"
+  },
+  {
+   "title": "한샘 자사주 500억 규모 매입 마무리, 전체 발행주식의 35.65% 보유",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tSzlKaE9Rcll6clUtWWx5cFNiSjJOX3ZVdWJNRU5jRGlROGlMb3BrS2pKNzE0NGQ3dmc2ZndNUVlMSzNtcTFWTkk1UXpFZHRRSV9FQV82SWlGU25YQkN4a0xZdXBpOHdwbUk5SHRMb2JDY3M?oc=5",
+   "media": "비즈니스포스트",
+   "published": "Thu, 10 Dec 2026 05:23:35 GMT"
+  },
+  {
+   "title": "[애널리스트 뷰] 한샘 주가에 얽힌 자사주 셈법",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1peVBwbEpaYzJ3ZUZEZTBtdmcySVNFSzZqTTBLSHVpQzFPdjhVOHhMeHZySlhHRmpqYWtvSnFDa2Uwc29pU1lLanZWMFVuY2dtRU05Mnk2X25aMFFsZFEw?oc=5",
+   "media": "스마트투데이",
+   "published": "Tue, 18 Aug 2026 07:00:00 GMT"
   },
   {
    "title": "[기자의눈] 한샘 영업현금의 9배 주주환원에 투입, 김유진 기업가치 회복의 답은 본업 잊었나",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOQm9oZWJMNGFkRWR0RWcxeEV4V0FBQ3FEOFlrcWJFdkR2UUJDd0YzVUdZZldEcl93cjZmbGFnVTI4QTZqVTFvamFFd2tNT3RzcHZSNEpUWFUtQUhNMDJ0NFVxV1pvU2Foci1YQUlYbXA2VDQ?oc=5",
    "media": "비즈니스포스트",
    "published": "Wed, 09 Dec 2026 01:36:29 GMT"
-  },
-  {
-   "title": "한샘, 첫 분리수면 안심 설계 '샘키즈 저상형 침대 범퍼형' 출시",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwLWEwV0VFRmtBQi1vcVo3SUVWdkEyTWYyOC1JbXR6M2lBNDlRbWhWOVV3YUY4T01NeG1kZWxDanI3WkJXd1ltZ0xRdWN3alV3ZFZEVGd3MWhlUFJr?oc=5",
-   "media": "뉴스핌",
-   "published": "Mon, 07 Dec 2026 00:08:00 GMT"
-  },
-  {
-   "title": "한샘, 500억원 자기주식 취득 신탁계약 해지…보통주 1,335,319주 입고",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UV1NIUVdMU0Q2M1k2V1JwTWZLOWV3eHNBaWNtSVlqUW1kY2FhaGNWQk03SkZiQURPY3JGWGhpMHNiSDVRNERjNDgydDNidEJmeDR1bXZpT2ZaVXBOZTdlWlVoV092RHNRc2NSUQ?oc=5",
-   "media": "파이낸스투데이",
-   "published": "Wed, 09 Dec 2026 09:03:15 GMT"
   }
  ]
 }
