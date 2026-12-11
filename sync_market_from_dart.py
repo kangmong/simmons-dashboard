@@ -11,7 +11,7 @@ dart_financials.py 가 감사보고서·정기보고서에서 받아 둔 값
                                 매출과 전년 대비(별도·개별 재무제표)
 옮기지 않는 것(사람이 관리)
   · 코웨이 — 매트리스 매출을 따로 공시하지 않는다(렌탈사업부 합산 보도치)
-  · 지누스 — 화면은 '국내 매출' 보도치인데 DART 는 전체 매출이라 기준이 다르다
+  · 지누스 — 화면은 '국내 매출'이라 zinus_domestic.py 가 사업보고서의 지역별 매출에서 따로 맞춘다
   · 점유율(IMARC)·수면시장 규모·슬립테크 기업 — DART 에 없는 자료
 
 ★ DART 쪽 회계연도가 화면에 있는 것보다 새것이거나 같을 때만 바꾼다.
@@ -72,15 +72,16 @@ def main():
 
     # 3) 각주 — 기준 연도·출처는 값에서 다시 만든다(옛 연도가 글에 남지 않게)
     keep = [n for n in comp.get("notes") or [] if n.startswith("코웨이는")]
-    auto = [n for n in rows if n in src]
-    manual = [n for n in rows if n not in src]
+    auto = [n for n in rows if n in src or n.startswith("지누스")]   # 지누스는 zinus_domestic.py 가 맞춘다
+    manual = [n for n in rows if n not in auto]
     by_year = {}
     for c in comp["companies"]:
         by_year.setdefault(c.get("year"), []).append(c["name"].split("(")[0])
     comp["notes"] = keep + [
         "%s는 DART 감사보고서·정기보고서의 별도(개별) 재무제표 매출이며 새 보고서가 나오면 "
         "자동으로 바뀝니다. %s는 언론 보도 기준이라 집계 기준이 달라 직접 비교 시 유의가 필요합니다."
-        % ("·".join(auto), "·".join(n.split("(")[0] for n in manual)),
+        % ("·".join(n for n in auto if not n.startswith("지누스")), "·".join(n.split("(")[0] for n in manual))
+        + " 지누스는 사업보고서 '매출의 지역별 구분'의 국내 매출이며 새 보고서가 나오면 자동으로 바뀝니다.",
         "막대마다 괄호 안에 기준 회계연도를 적었습니다 — "
         + ", ".join("%s는 %s년" % ("·".join(v), y)
                     for y, v in sorted(by_year.items(), key=lambda kv: -(kv[0] or 0)))
