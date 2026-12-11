@@ -30,12 +30,48 @@ UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/124.0 Safari/537.36')
 KST = timezone(timedelta(hours=9))
 
-# 조사기관마다 값이 다르다는 사실을 화면에 적기 위한 대조표(수기 입력, 출처 명시).
-OTHER_ESTIMATES = [
-    {'org': 'Global Market Insights', 'value': '$458억', 'year': 2025, 'self': True},
-    {'org': 'MRFR', 'value': '$577억', 'year': 2025},
-    {'org': 'Grand View Research', 'value': '$492억', 'year': 2025},
+# 조사기관마다 값이 다르다는 사실을 화면에 적기 위한 대조표 — 각 기관의 공개 소개 문장(검색용 설명)에서 읽는다.
+# ★ 접속이 막히는 곳(Grand View Research·Fortune BI·Allied 는 봇 차단 화면)은 우회하지 않고 뺐다.
+# ★ 같은 해(GMI 기준 연도) 값만 싣는다. 읽지 못한 기관은 이번 표에서 빠지고, 하나도 못 읽으면 지난 표를 그대로 둔다.
+EST_SOURCES = [
+    ('IMARC Group', 'https://www.imarcgroup.com/mattress-market'),
+    ('Expert Market Research', 'https://www.expertmarketresearch.com/reports/mattress-market'),
+    ('Mordor Intelligence', 'https://www.mordorintelligence.com/industry-reports/mattress-market'),
 ]
+EST_RE = re.compile(r'USD\s*([\d.,]+)\s*(billion|million)\s*in\s*(\d{4})', re.I)
+
+
+def read_estimate(url: str):
+    """페이지의 description 메타(공개 요약 문장)에서 (십억 달러, 연도). 못 읽으면 None."""
+    try:
+        html = fetch(url)
+    except (urllib.error.URLError, OSError, TimeoutError):
+        return None
+    m = (re.search(r'<meta[^>]+(?:name|property)="(?:og:)?description"[^>]+content="([^"]+)', html, re.I)
+         or re.search(r'content="([^"]+)"[^>]+(?:name|property)="(?:og:)?description"', html, re.I))
+    if not m:
+        return None
+    e = EST_RE.search(m.group(1))
+    if not e:
+        return None
+    v = float(e.group(1).replace(',', ''))
+    return (v if e.group(2).lower() == 'billion' else v / 1000), int(e.group(3))
+
+
+def estimates_table(base: dict, prev_est):
+    """GMI 값(자기 자신) + 같은 해 다른 기관 값. 못 읽으면 지난 표 유지."""
+    rows = [{'org': 'Global Market Insights', 'value': '$%d억' % round(base['usdBn'] * 10), 'year': base['year'], 'self': True}]
+    got = 0
+    for org, url in EST_SOURCES:
+        r = read_estimate(url)
+        print('   조사기관 %-24s %s' % (org, ('$%.2fB (%d년)' % r) if r else '읽지 못함'))
+        if r and r[1] == base['year']:
+            rows.append({'org': org, 'value': '$%d억' % round(r[0] * 10), 'year': r[1]})
+            got += 1
+    if not got and prev_est:
+        print('   다른 기관 값을 하나도 못 읽음 → 지난 대조표 유지')
+        return prev_est
+    return rows
 
 
 def fetch(url: str, timeout: int = 40) -> str:
@@ -64,12 +100,12 @@ def parse(text: str) -> dict:
     """공개 요약에서 뽑을 수 있는 것만 뽑는다. 못 뽑은 항목은 키를 만들지 않는다."""
     out: dict = {}
 
-    m = re.search(r'valued at USD ([\d.]+) billion in (\d{4})', text)
+    m = re.search(r'valued at USD ([\d.]+) billion in (\d{4})', text, re.I)   # 페이지가 'bILlion'처럼 대소문자를 섞어 쓴다(2026-12)
     if m:
         out['base'] = {'usdBn': _f(m.group(1)), 'year': int(m.group(2))}
 
     m = re.search(r'increase from USD ([\d.]+) billion in (\d{4})'
-                  r' to USD ([\d.]+) billion by (\d{4})', text)
+                  r' to USD ([\d.]+) billion by (\d{4})', text, re.I)
     if m:
         out['next'] = {'usdBn': _f(m.group(1)), 'year': int(m.group(2))}
         out['target'] = {'usdBn': _f(m.group(3)), 'year': int(m.group(4))}
@@ -99,8 +135,8 @@ def parse(text: str) -> dict:
                   r' ([A-Z][\w\s]{2,24}?) Key Players', text)
     if m:
         out['regions'] = {'largest': m.group(1).strip(), 'fastest': m.group(2).strip()}
-    m = re.search(r"North America's USD ([\d.]+) billion", text) \
-        or re.search(r'North America[^.]{0,60}?USD ([\d.]+) billion in (\d{4})', text)
+    m = re.search(r"North America's USD ([\d.]+) billion", text, re.I) \
+        or re.search(r'North America[^.]{0,60}?USD ([\d.]+) billion in (\d{4})', text, re.I)
     if m:
         out.setdefault('regions', {})['largestUsdBn'] = _f(m.group(1))
     m = re.search(r'Asia Pacific is projected to grow at the fastest regional rate,'
@@ -111,7 +147,7 @@ def parse(text: str) -> dict:
     # 제품유형 — 무료로 보이는 문장에서 확인되는 것만
     prod = []
     m = re.search(r'Innerspring mattresses remained the largest product category,'
-                  r' generating USD ([\d.]+) billion in (\d{4})', text)
+                  r' generating USD ([\d.]+) billion in (\d{4})', text, re.I)
     if m:
         prod.append({'name': 'Innerspring', 'ko': '이너스프링',
                      'usdBn': _f(m.group(1)), 'year': int(m.group(2)),
@@ -122,8 +158,8 @@ def parse(text: str) -> dict:
         prod.append({'name': 'Hybrid', 'ko': '하이브리드',
                      'cagrPct': _f(m.group(1)), 'to': int(m.group(2)),
                      'note': '가장 빠른 성장'})
-    m = re.search(r'Online sales generated USD ([\d.]+) billion in (\d{4})'
-                  r' and are forecast to grow at ([\d.]+)%', text)
+    m = re.search(r'Online sales (?:generated|were valued at) USD ([\d.]+) billion in (\d{4})'
+                  r' and are forecast to grow at ([\d.]+)%', text, re.I)
     if m:
         prod.append({'name': 'Online', 'ko': '온라인 판매',
                      'usdBn': _f(m.group(1)), 'year': int(m.group(2)),
@@ -136,7 +172,7 @@ def parse(text: str) -> dict:
 REQUIRED = ('base', 'next', 'target', 'cagr')
 
 
-def build(parsed: dict, now: str) -> dict:
+def build(parsed: dict, now: str, estimates) -> dict:
     return {
         'status': 'ok',
         'source': 'Global Market Insights (gminsights.com)',
@@ -147,7 +183,7 @@ def build(parsed: dict, now: str) -> dict:
         'subtitle': '시장조사기관 GMInsights 의 공개 요약 기준',
         # 안내 배너는 만들지 않는다 — 같은 내용이 아래 estimates(조사기관 대조표)에
         # 이미 있어 화면에서 뺐다. 여기서 다시 쓰면 다음 수집 때 배너가 되살아난다.
-        'estimates': OTHER_ESTIMATES,
+        'estimates': estimates,
         **parsed,
     }
 
@@ -193,7 +229,7 @@ def main() -> int:
         return keep('필수 항목을 못 찾았습니다 (%s) — 페이지 구조가 바뀐 것 같습니다'
                     % ', '.join(missing))
 
-    data = build(parsed, now)
+    data = build(parsed, now, estimates_table(parsed['base'], (prev or {}).get('estimates')))
     b, n, t = data['base'], data['next'], data['target']
     print('OK %d년 $%.1fB → %d년 $%.1fB → %d년 $%.1fB · CAGR %.1f%%'
           % (b['year'], b['usdBn'], n['year'], n['usdBn'],

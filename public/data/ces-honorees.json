@@ -10402,7 +10402,7 @@
     "best": false,
     "text": "ARIA Interactive Cinema: Plot Fixed, Performance Generative! Filmmaking & Distribution, in partnership with Cannes Next",
     "url": "https://www.ces.tech/ces-innovation-awards/2027/aria-interactive-cinema-plot-fixed-performance-generative/",
-    "image": "https://www.ces.tech/media/2avplier/v2_2027_ariainteractivecinema-plotfixed-performancegenerative-ces_01_primary_hero_1500x1000.jpg"
+    "image": "https://www.ces.tech/media/okddv4sd/v2_2027_ariainteractivecinema-plotfixed-performancegenerative-f6de6f19-7f9f-46d3-bdd3-d8b65036732f.png"
    },
    {
     "company": "SAFEWAY",
@@ -11790,7 +11790,7 @@
     "best": false,
     "text": "L’Oréal Paris Beauty Genius Artificial Intelligence",
     "url": "https://www.ces.tech/ces-innovation-awards/2027/l-oreal-paris-beauty-genius/",
-    "image": "https://www.ces.tech/media/ftama13z/v2_2027_l-oréalparisbeautygenius-beauty-genius-1.png"
+    "image": "https://www.ces.tech/media/gaxhn3xy/v2_2027_l-oréalparisbeautygenius-167206ac-a2c7-47dc-af21-3f532631d86a.png"
    },
    {
     "company": "TAB",
@@ -14037,7 +14037,8 @@
    "year": 2025,
    "company": "Welltech Electronics",
    "image": "https://www.ces.tech/media/3iinlk0c/era-thenewdawnofsleep.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2025/era-the-new-dawn-of-sleep/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2025/era-the-new-dawn-of-sleep/",
+   "tech": "nearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2025/home-medicare-bed-20-with-ai-health-concierge/": {
    "sleep": false,
@@ -14085,7 +14086,8 @@
    "year": 2025,
    "company": "Ozlo",
    "image": "https://www.ces.tech/media/ksxhmx12/ozlo-sleepbuds.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2025/ozlo-sleepbuds/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2025/ozlo-sleepbuds/",
+   "tech": "wearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2025/sleepboard-powered-by-asleeptrack/": {
    "sleep": true,
@@ -14101,7 +14103,8 @@
    "year": 2025,
    "company": "Asleep Co., Ltd.",
    "image": "https://www.ces.tech/media/3h2fjzkv/sleepboardpoweredbyasleeptrack.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2025/sleepboard-powered-by-asleeptrack/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2025/sleepboard-powered-by-asleeptrack/",
+   "tech": "nearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2025/sleepisol-lite/": {
    "sleep": true,
@@ -14117,7 +14120,8 @@
    "year": 2025,
    "company": "Leesol Co.,Ltd",
    "image": "https://www.ces.tech/media/vinlkuw0/f6b3d987-b8c8-4de6-88f7-bf79aa4bb37a.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2025/sleepisol-lite/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2025/sleepisol-lite/",
+   "tech": "wearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2025/therapeutic-spa-bed-with-ai-health-concierge/": {
    "sleep": false,
@@ -14149,7 +14153,8 @@
    "year": 2026,
    "company": "Hong Kong XSmart Century Technology Co., Ltd.",
    "image": "https://www.ces.tech/media/1pxbpro4/v2_2026_sleepal-ailamp-sleepal-lamp-category-defining-elegant-bedside-lamp-al-sleep-monitor-coach-privacy-first.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2026/sleepal-ai-lamp/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2026/sleepal-ai-lamp/",
+   "tech": "airable"
   },
   "https://www.ces.tech/ces-innovation-awards/2026/sleepq-20-where-pills-meet-ai/": {
    "sleep": true,
@@ -14165,7 +14170,8 @@
    "year": 2026,
    "company": "WELT",
    "image": "https://www.ces.tech/media/lywgid4a/v2_2026_sleepq20-wherepillsmeetai-where-pills-meet-ai_rctngl_resize.png",
-   "url": "https://www.ces.tech/ces-innovation-awards/2026/sleepq-20-where-pills-meet-ai/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2026/sleepq-20-where-pills-meet-ai/",
+   "tech": "none"
   },
   "https://www.ces.tech/ces-innovation-awards/2026/somanest-mattress/": {
    "sleep": true,
@@ -14181,7 +14187,8 @@
    "year": 2026,
    "company": "ANSSil Co.,Ltd",
    "image": "https://www.ces.tech/media/iphja4f0/v2_2026_somanestmattress-anssil_somanest_01.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2026/somanest-mattress/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2026/somanest-mattress/",
+   "tech": "nearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2026/willsleep/": {
    "sleep": true,
@@ -14197,7 +14204,8 @@
    "year": 2026,
    "company": "NeuroTx",
    "image": "https://www.ces.tech/media/5o1avvmi/v2_2026_willsleep-primary.png",
-   "url": "https://www.ces.tech/ces-innovation-awards/2026/willsleep/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2026/willsleep/",
+   "tech": "wearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2026/youth-bed-with-ai-health-concierge/": {
    "sleep": true,
@@ -14213,7 +14221,8 @@
    "year": 2026,
    "company": "CERAGEM",
    "image": "https://www.ces.tech/media/icil0e3g/v2_2026_youthbedwithaihealthconcierge-neuro-wellness-youth-bed-with-ai-health-concierge_1.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2026/youth-bed-with-ai-health-concierge/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2026/youth-bed-with-ai-health-concierge/",
+   "tech": "nearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2027/ai-sleep-recovery-pillow/": {
    "sleep": true,
@@ -14229,7 +14238,8 @@
    "year": 2027,
    "company": "Ceragem",
    "image": "https://www.ces.tech/media/5enixo2y/v2_2027_aisleeprecoverypillow-aal19317_ai-sleep-recovery-pillow.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2027/ai-sleep-recovery-pillow/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2027/ai-sleep-recovery-pillow/",
+   "tech": "nearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2027/anker-soundcore-sleep-earbuds-4/": {
    "sleep": true,
@@ -14245,7 +14255,8 @@
    "year": 2027,
    "company": "Anker Innovations",
    "image": "https://www.ces.tech/media/n13bpczv/v2_2027_ankersoundcoresleepearbuds4-image-3.png",
-   "url": "https://www.ces.tech/ces-innovation-awards/2027/anker-soundcore-sleep-earbuds-4/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2027/anker-soundcore-sleep-earbuds-4/",
+   "tech": "wearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2027/anker-soundcore-sleep-earbuds-4-pro/": {
    "sleep": true,
@@ -14261,7 +14272,8 @@
    "year": 2027,
    "company": "Anker Innovations",
    "image": "https://www.ces.tech/media/wxjpgsff/v2_2027_ankersoundcoresleepearbuds4pro-image.png",
-   "url": "https://www.ces.tech/ces-innovation-awards/2027/anker-soundcore-sleep-earbuds-4-pro/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2027/anker-soundcore-sleep-earbuds-4-pro/",
+   "tech": "wearable"
   },
   "https://www.ces.tech/ces-innovation-awards/2027/ses-sleep-environment-health-system-sleepoasis-m9/": {
    "sleep": true,
@@ -14277,8 +14289,9 @@
    "year": 2027,
    "company": "Aimbon Airapex (Chengdu) Health Technology Co., Ltd.",
    "image": "https://www.ces.tech/media/knzlvlpb/v2_2027_sessleepenvironmenthealthsystem-sleepoasism9-sehs-sleepoasis_1.jpg",
-   "url": "https://www.ces.tech/ces-innovation-awards/2027/ses-sleep-environment-health-system-sleepoasis-m9/"
+   "url": "https://www.ces.tech/ces-innovation-awards/2027/ses-sleep-environment-health-system-sleepoasis-m9/",
+   "tech": "airable"
   }
  },
- "checkedAt": "2026-12-08"
+ "checkedAt": "2026-12-11"
 }

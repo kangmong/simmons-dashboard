@@ -674,7 +674,7 @@
           "detail": "2025~2027년은 CES 공식 수상자 목록에서 자동 집계(수상 부문 수 기준)"
         }
       ],
-      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-12-08",
+      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-12-11",
       "confLabels": {
         "exact": "연도 확인",
         "partial": "일부만 확인",
@@ -848,6 +848,18 @@
             "tag": "Oura 오라링",
             "note": "손가락 착용형 수면추적",
             "origin": "gl"
+          },
+          {
+            "tag": "Anker Innovations Anker soundcore Sleep Earbuds 4",
+            "note": "CES 2027 혁신상",
+            "origin": "gl",
+            "auto": true
+          },
+          {
+            "tag": "NeuroTx WillSleep",
+            "note": "CES 2026 혁신상",
+            "origin": "kr",
+            "auto": true
           }
         ]
       },
@@ -872,6 +884,12 @@
             "tag": "세라젬",
             "note": "헤드보드 통합 컨트롤타워",
             "origin": "kr"
+          },
+          {
+            "tag": "ANSSil SomaNest Mattress",
+            "note": "CES 2026 혁신상",
+            "origin": "kr",
+            "auto": true
           }
         ]
       },
@@ -886,6 +904,18 @@
             "tag": "텐마인즈 AI 슬립봇",
             "note": "공기압 기반 비접촉 모니터링 · CES 2026",
             "origin": "kr"
+          },
+          {
+            "tag": "Aimbon Airapex SES Sleep Environment Health",
+            "note": "CES 2027 혁신상",
+            "origin": "gl",
+            "auto": true
+          },
+          {
+            "tag": "Hong Kong XSmart Century Sleepal® AI Lamp",
+            "note": "CES 2026 혁신상",
+            "origin": "gl",
+            "auto": true
           }
         ]
       }
@@ -970,6 +1000,7 @@
     ],
     "badgeUnit": "곳",
     "badgeNote": "카드 우측 배지는 그 분야에 정리한 기업 수입니다. CES 수상·인증 건수처럼 확인되지 않은 숫자는 넣지 않았습니다.",
-    "source": "출처: 비즈한국(2026.01), 서울경제(2026.01), ZDNet Korea(2026.05), KB의생각(2025.05) 등 언론보도 종합"
+    "source": "출처: 비즈한국(2026.01), 서울경제(2026.01), ZDNet Korea(2026.05), KB의생각(2025.05) 등 언론보도 종합",
+    "foot": "'CES 혁신상' 표시 항목은 최근 2026·2027년 CES 혁신상(수면 제품)을 받은 기업을 매주 자동으로 올리고, 제품 형태 분류는 AI가 하며 나머지 항목은 언론보도를 보고 정리한 것입니다."
   }
 }
