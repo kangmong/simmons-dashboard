@@ -272,6 +272,12 @@ def _page_image(page_url, timeout=8, _depth=0):
                 got = _page_image(nxt, timeout=timeout, _depth=1)
                 if got:
                     return got
+        # 모바일 주소(m.)에는 og:image 가 없고 PC 판(www.)에는 있는 매체가 있다(약업신문 m.yakup.com)
+        p = urllib.parse.urlparse(page_url)
+        if p.netloc.startswith("m."):
+            got = _page_image(urllib.parse.urlunparse(p._replace(netloc="www." + p.netloc[2:])), timeout=timeout, _depth=1)
+            if got:
+                return got
     return None
 
 
@@ -283,16 +289,23 @@ SIMMONS_IMG_WORKERS = 4
 
 def _simmons_thumb(link):
     """Google News 링크 → 실제 기사 URL 디코드 → 대표 이미지. 실패 시 None."""
-    try:
-        real = _decode_gnews_url(link)
-        # ★ 디코드가 실패하면 원 링크(news.google.com)가 그대로 돌아온다. 그
-        #   페이지에는 기사 사진이 없으니 읽어 봐야 헛일이고 요청만 한 번 더
-        #   나간다 — 다른 기사 디코드의 시간만 잡아먹는다.
-        if not real or "news.google.com" in real:
-            return None
-        return _page_image(real)
-    except Exception:  # noqa: BLE001
-        return None
+    # ★ 한 번 실패해도 잠깐 쉬었다가 더 긴 제한 시간으로 한 번 더 — 클라우드(GitHub·Vercel)에서는 일시 지연·차단으로
+    #   같은 기사가 한 번 놓치고 다음에 받아지는 일이 있었다(뉴스1).
+    for attempt in (0, 1):
+        try:
+            real = _decode_gnews_url(link)
+            # ★ 디코드가 실패하면 원 링크(news.google.com)가 그대로 돌아온다. 그
+            #   페이지에는 기사 사진이 없으니 읽어 봐야 헛일이고 요청만 한 번 더
+            #   나간다 — 다른 기사 디코드의 시간만 잡아먹는다.
+            if real and "news.google.com" not in real:
+                img = _page_image(real, timeout=8 if attempt == 0 else 15)
+                if img:
+                    return img
+        except Exception:  # noqa: BLE001
+            pass
+        if attempt == 0:
+            time.sleep(1.5)
+    return None
 
 
 def _norm_title(title, source):
@@ -1471,6 +1484,12 @@ def _meta_image(page_url, timeout=8, _depth=0):
                 if u:
                     return u, None
                 return None, "정규 주소에도 없음(%s)" % why2
+        # 모바일 주소(m.)에는 og:image 가 없고 PC 판(www.)에는 있는 매체가 있다(약업신문)
+        p = urllib.parse.urlparse(page_url)
+        if p.netloc.startswith("m."):
+            u, why3 = _meta_image(urllib.parse.urlunparse(p._replace(netloc="www." + p.netloc[2:])), timeout=timeout, _depth=1)
+            if u:
+                return u, None
     return None, "메타 태그 없음/부적합"
 
 
