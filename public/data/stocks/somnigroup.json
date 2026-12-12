@@ -4,12 +4,11 @@
  "symbol": "SGI",
  "market": "NYSE",
  "note": "Tempur·Sealy·Mattress Firm 보유",
- "generatedAt": "2026-12-11T09:00:27+09:00",
+ "generatedAt": "2026-12-12T09:25:28+09:00",
  "currency": "USD",
  "exchange": "NYQ",
  "candles": {
   "1d": [
-   ["2025-12-11", 92.66, 94.62, 92.21, 94.28, 1375000],
    ["2025-12-12", 94.78, 95.36, 93.33, 93.75, 1339100],
    ["2025-12-15", 93.4, 93.86, 92.66, 92.96, 1534000],
    ["2025-12-16", 92.89, 93.89, 90.1, 91.1, 1547400],
@@ -259,10 +258,10 @@
    ["2026-12-07", 64.74, 65.05, 63.22, 64.11, 3492000],
    ["2026-12-08", 63.66, 64.46, 63.0, 63.5, 3389500],
    ["2026-12-09", 63.91, 64.69, 61.93, 64.3, 3294400],
-   ["2026-12-10", 62.9, 63.5199, 60.76, 61.43, 3439648]
+   ["2026-12-10", 62.9, 63.52, 60.76, 61.43, 3439700],
+   ["2026-12-11", 62.7, 65.53, 62.7, 63.72, 3586612]
   ],
   "1wk": [
-   ["2021-12-06", 45.02, 45.35, 44.43, 44.83, 1347400],
    ["2021-12-13", 45.26, 47.53, 44.28, 45.66, 14778900],
    ["2021-12-20", 45.11, 47.12, 43.78, 46.3, 11774500],
    ["2021-12-27", 46.3, 48.11, 46.02, 47.03, 6872200],
@@ -523,8 +522,8 @@
    ["2026-11-16", 60.93, 62.48, 57.5, 57.82, 20965200],
    ["2026-11-23", 59.33, 65.22, 58.92, 64.85, 9309200],
    ["2026-11-30", 64.99, 66.72, 61.61, 64.97, 13144400],
-   ["2026-12-07", 64.74, 65.05, 61.93, 64.3, 10175900],
-   ["2026-12-10", 62.9, 63.5199, 60.76, 61.43, 3439648]
+   ["2026-12-07", 64.74, 65.05, 60.76, 61.43, 13615600],
+   ["2026-12-11", 62.7, 65.53, 62.7, 63.72, 3586612]
   ],
   "1mo": [
    ["2017-01-01", 17.14, 17.6125, 10.6275, 10.75, 209526800],
@@ -646,8 +645,8 @@
    ["2026-09-01", 63.88, 70.94, 60.99, 62.11, 71152000],
    ["2026-10-01", 62.0, 66.2, 60.08, 63.56, 55222700],
    ["2026-11-01", 64.51, 70.62, 57.5, 63.28, 76271500],
-   ["2026-12-01", 62.66, 66.72, 61.61, 64.3, 19886700],
-   ["2026-12-10", 62.9, 63.5199, 60.76, 61.43, 3439648]
+   ["2026-12-01", 62.66, 66.72, 60.76, 61.43, 23326400],
+   ["2026-12-11", 62.7, 65.53, 62.7, 63.72, 3586612]
   ]
  },
  "candleFormat": [
@@ -688,13 +687,13 @@
   }
  ],
  "quote": {
-  "now": 61.43,
-  "prev": 64.2997,
-  "change": -2.8697,
-  "changePct": -4.463,
-  "changePctMeta": -4.463,
-  "changePctSeries": -4.4635,
-  "asOf": "2026-12-10 21:00"
+  "now": 63.72,
+  "prev": 61.4299,
+  "change": 2.2901,
+  "changePct": 3.728,
+  "changePctMeta": 3.728,
+  "changePctSeries": 3.7278,
+  "asOf": "2026-12-11 21:00"
  },
  "source": "Yahoo Finance",
  "aka": "구 Tempur Sealy International (티커 TPX → 2025-02-18 SGI 로 변경)",
@@ -714,23 +713,23 @@
    "ceo": "Mr. Scott L. Thompson (Chairman of the Board, CEO & President), Mr. H. Clifford Buster III (Chief Executive Officer of Tempur Sealy North America)"
   },
   "summaryBar": {
-   "dayLow": 60.76,
-   "dayHigh": 63.5199,
+   "dayLow": 62.7,
+   "dayHigh": 65.53,
    "week52Low": 57.5,
    "week52High": 98.56,
-   "marketCap": 14144253952.0,
-   "volume": 3439648,
-   "avgVolume": 3083117,
-   "avgVolume10": 2776700
+   "marketCap": 14671525888.0,
+   "volume": 3586612,
+   "avgVolume": 3103619,
+   "avgVolume10": 2854450
   },
   "valuation": {
-   "trailingPE": 24.971544,
-   "forwardPE": 17.452646,
-   "pbr": 3.052271,
+   "trailingPE": 25.90244,
+   "forwardPE": 18.10325,
+   "pbr": 3.166054,
    "eps": 2.46,
    "bps": 20.126,
-   "psr": 1.803148,
-   "dividendYield": 0.0107,
+   "psr": 1.870366,
+   "dividendYield": 0.0111,
    "dividendRate": 0.68,
    "payoutRatio": 0.2716,
    "beta": 1.281,
@@ -738,20 +737,20 @@
    "operatingMargin": 0.13907,
    "revenue": 7844199936.0,
    "revenueGrowth": 0.108,
-   "change52w": -0.317989,
-   "ma50": 63.1154
+   "change52w": -0.344747,
+   "ma50": 63.1018
   },
   "holding": {
-   "heldInstitutions": 1.07922,
+   "heldInstitutions": 1.07909,
    "heldInsiders": 0.03084
   }
  },
  "news": [
   {
-   "title": "Somnigroup, 연간 이익 전망 하향…개장 전 주가 8% 하락",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJTkxiWXZ5VjFzWUxTZ0NYYTZiUDQwdlpRdEJXTmtnUGRXMlUzTVlEQ2o0Z1RLQkxJUGxqQWxVTGw5WF9qbm5wSThlUU5YSUpMdU5sOWszbzBQanEwdmRSdzRTMHNuYzNCWjJZ?oc=5",
+   "title": "Somnigroup International Inc 주가, 52주 최저치 60.07달러 기록",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tUGR0WXhKMFVhemxqUEFyVnY3X28yWmR0cXpJeTR0ZUdyNnVCODU1YWhXSWM5cHhpNzNRa0tuN3JzNTVoU29VWTUtU1dlaE0yMnlzdTQ0VlllMENLczJ5OUFTcG0ydFlXS0NNQjlSeDU?oc=5",
    "media": "Investing.com 한국어",
-   "published": "Mon, 09 Nov 2026 08:00:00 GMT"
+   "published": "Mon, 16 Nov 2026 18:20:00 GMT"
   },
   {
    "title": "A $3.3 Billion Fund Dumps These 3 Stocks",

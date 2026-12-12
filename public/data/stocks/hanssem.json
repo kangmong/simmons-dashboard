@@ -4,7 +4,7 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-11T09:00:07+09:00",
+ "generatedAt": "2026-12-12T09:25:09+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -252,7 +252,8 @@
    ["2026-12-07", 30000.0, 30250.0, 29600.0, 30150.0, 16796],
    ["2026-12-08", 30150.0, 30650.0, 29800.0, 30500.0, 14257],
    ["2026-12-09", 30450.0, 30850.0, 30100.0, 30800.0, 16279],
-   ["2026-12-10", 30350.0, 31000.0, 29600.0, 30300.0, 271462]
+   ["2026-12-10", 30350.0, 31000.0, 29600.0, 30300.0, 271462],
+   ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 57353]
   ],
   "1wk": [
    ["2021-12-12", 94000.0, 106000.0, 89800.0, 103000.0, 1123407],
@@ -515,8 +516,8 @@
    ["2026-11-15", 36500.0, 38500.0, 30750.0, 31450.0, 165892],
    ["2026-11-22", 31200.0, 32000.0, 29300.0, 30400.0, 102607],
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
-   ["2026-12-06", 30000.0, 31000.0, 29600.0, 30300.0, 318794],
-   ["2026-12-10", 0.0, 0.0, 0.0, 30300.0, 0]
+   ["2026-12-06", 30000.0, 31000.0, 28600.0, 29200.0, 376147],
+   ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 58898]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -638,8 +639,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 30950.0, 29150.0, 30800.0, 148246],
-   ["2026-12-10", 0.0, 0.0, 0.0, 30300.0, 0]
+   ["2026-11-30", 30250.0, 31000.0, 29150.0, 30300.0, 419708],
+   ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 58898]
   ]
  },
  "candleFormat": [
@@ -680,13 +681,13 @@
   }
  ],
  "quote": {
-  "now": 30300.0,
-  "prev": 30799.8821,
-  "change": -499.8821,
-  "changePct": -1.623,
-  "changePctMeta": -1.623,
-  "changePctSeries": -1.6234,
-  "asOf": "2026-12-10 06:30"
+  "now": 29200.0,
+  "prev": 30299.8859,
+  "change": -1099.8859,
+  "changePct": -3.63,
+  "changePctMeta": -3.63,
+  "changePctSeries": -3.6304,
+  "asOf": "2026-12-11 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -704,19 +705,19 @@
    "ceo": "Eugene  Kim (Chief Executive Officer)"
   },
   "summaryBar": {
-   "dayLow": 0.0,
-   "dayHigh": 0.0,
-   "week52Low": 0.0,
+   "dayLow": 28600.0,
+   "dayHigh": 30000.0,
+   "week52Low": 28300.0,
    "week52High": 54800.0,
-   "marketCap": 497717542912.0,
-   "volume": 0,
-   "avgVolume": 31882,
-   "avgVolume10": 20031
+   "marketCap": 479648612352.0,
+   "volume": 58898,
+   "avgVolume": 35961,
+   "avgVolume10": 45611
   },
   "valuation": {
-   "forwardPE": 19.991573,
-   "psr": 0.316106,
-   "dividendYield": 0.1967,
+   "forwardPE": 19.265806,
+   "psr": 0.30463,
+   "dividendYield": 0.198,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
    "beta": 0.8,
@@ -724,15 +725,27 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.333333,
-   "ma50": 36558.0
+   "change52w": -0.351178,
+   "ma50": 36361.0
   },
   "holding": {
-   "heldInstitutions": 0.15549,
+   "heldInstitutions": 0.15533,
    "heldInsiders": 0.35727
   }
  },
  "news": [
+  {
+   "title": "한샘·에이블씨엔씨 주가 부진…IMM PE 차입 인수 '부담' 커져",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZkdJTHFrLUV1Q1VTYk9jb3M3enFBSDlWeVcwbnBOaXFQWHJwNG1wWHZwaEFKX2xuOHFtZ1B5eGsyUXNlclZMVFZXc0FlOTJ4VmVUS1JfTkJnR0FEWm1kWmpYLTFJQXgt0gFuQVVfeXFMT0o3TlU4MndCZjR5NXc5OHJ5anh2U0g4S0REd1JlV09MRjJGcndVbnJzMzhNLW5LNlV2V3ZGclB0YUtUdk9CSEYwelo5dF81V3dUc3lmSGM0WHZjWG8xWUJObjd4TzlCVnpVSTM0aWc?oc=5",
+   "media": "머니투데이",
+   "published": "Wed, 09 Dec 2026 07:55:34 GMT"
+  },
+  {
+   "title": "[기자의눈] 한샘 영업현금의 9배 주주환원에 투입, 김유진 기업가치 회복의 답은 본업 잊었나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOQm9oZWJMNGFkRWR0RWcxeEV4V0FBQ3FEOFlrcWJFdkR2UUJDd0YzVUdZZldEcl93cjZmbGFnVTI4QTZqVTFvamFFd2tNT3RzcHZSNEpUWFUtQUhNMDJ0NFVxV1pvU2Foci1YQUlYbXA2VDQ?oc=5",
+   "media": "비즈니스포스트",
+   "published": "Wed, 09 Dec 2026 01:36:29 GMT"
+  },
   {
    "title": "한샘, 신제품 창호 '맥시스' 출시...고효율 단열·기밀 설계",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kU3U4VVBHWUUzTUVoMmxnOENvRndPa3BOX2ZWVkhkWkJ6NHFLWlJPQVVoUUszdms0dVB1bnYtWHIwLVVJVEtkLUxRUER6WGQtcERyS1VQOWk4UkZz?oc=5",
@@ -740,22 +753,10 @@
    "published": "Thu, 10 Dec 2026 00:11:00 GMT"
   },
   {
-   "title": "한샘 자사주 500억 규모 매입 마무리, 전체 발행주식의 35.65% 보유",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tSzlKaE9Rcll6clUtWWx5cFNiSjJOX3ZVdWJNRU5jRGlROGlMb3BrS2pKNzE0NGQ3dmc2ZndNUVlMSzNtcTFWTkk1UXpFZHRRSV9FQV82SWlGU25YQkN4a0xZdXBpOHdwbUk5SHRMb2JDY3M?oc=5",
-   "media": "비즈니스포스트",
-   "published": "Thu, 10 Dec 2026 05:23:35 GMT"
-  },
-  {
    "title": "[애널리스트 뷰] 한샘 주가에 얽힌 자사주 셈법",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1peVBwbEpaYzJ3ZUZEZTBtdmcySVNFSzZqTTBLSHVpQzFPdjhVOHhMeHZySlhHRmpqYWtvSnFDa2Uwc29pU1lLanZWMFVuY2dtRU05Mnk2X25aMFFsZFEw?oc=5",
    "media": "스마트투데이",
    "published": "Tue, 18 Aug 2026 07:00:00 GMT"
-  },
-  {
-   "title": "[기자의눈] 한샘 영업현금의 9배 주주환원에 투입, 김유진 기업가치 회복의 답은 본업 잊었나",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOQm9oZWJMNGFkRWR0RWcxeEV4V0FBQ3FEOFlrcWJFdkR2UUJDd0YzVUdZZldEcl93cjZmbGFnVTI4QTZqVTFvamFFd2tNT3RzcHZSNEpUWFUtQUhNMDJ0NFVxV1pvU2Foci1YQUlYbXA2VDQ?oc=5",
-   "media": "비즈니스포스트",
-   "published": "Wed, 09 Dec 2026 01:36:29 GMT"
   }
  ]
 }
