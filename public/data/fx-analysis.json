@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-11T20:07:04+09:00",
-  "asOf": "2026-12-10",
+  "generatedAt": "2026-12-12T20:28:53+09:00",
+  "asOf": "2026-12-11",
   "cards": [
     {
       "cur": "USD",
@@ -9,14 +9,13 @@
       "unit": "1달러",
       "color": "#C8102E",
       "status": "ok",
-      "now": 1322.24,
-      "prev": 1319.41,
-      "change": 2.83,
-      "changePct": 0.21,
-      "asOf": "2026-12-10",
-      "prevAsOf": "2026-12-09",
+      "now": 1325.5,
+      "prev": 1322.24,
+      "change": 3.26,
+      "changePct": 0.25,
+      "asOf": "2026-12-11",
+      "prevAsOf": "2026-12-10",
       "spark": [
-        1359.15,
         1367.8,
         1382.55,
         1388.1,
@@ -78,10 +77,10 @@
         1312.32,
         1318.96,
         1319.41,
-        1322.24
+        1322.24,
+        1325.5
       ],
       "sparkDates": [
-        "2026-09-15",
         "2026-09-16",
         "2026-09-17",
         "2026-09-18",
@@ -143,12 +142,13 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "stats": {
         "high3m": 1388.1,
         "low3m": 1312.32,
-        "avg3m": 1341.24,
+        "avg3m": 1340.7,
         "high12m": 1558.09,
         "low12m": 1312.32,
         "windowDays": 63
@@ -157,7 +157,7 @@
         {
           "text": "보합",
           "tone": "flat",
-          "why": "전일대비 +0.21% (±0.3% 이내)"
+          "why": "전일대비 +0.25% (±0.3% 이내)"
         }
       ]
     },
@@ -167,14 +167,13 @@
       "unit": "1유로",
       "color": "#F59E0B",
       "status": "ok",
-      "now": 1435.29,
-      "prev": 1435.52,
-      "change": -0.23,
-      "changePct": -0.02,
-      "asOf": "2026-12-10",
-      "prevAsOf": "2026-12-09",
+      "now": 1434.19,
+      "prev": 1435.29,
+      "change": -1.1,
+      "changePct": -0.08,
+      "asOf": "2026-12-11",
+      "prevAsOf": "2026-12-10",
       "spark": [
-        1568.32,
         1578.03,
         1587.31,
         1590.76,
@@ -236,10 +235,10 @@
         1425.84,
         1430.54,
         1435.52,
-        1435.29
+        1435.29,
+        1434.19
       ],
       "sparkDates": [
-        "2026-09-15",
         "2026-09-16",
         "2026-09-17",
         "2026-09-18",
@@ -301,12 +300,13 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "stats": {
         "high3m": 1590.76,
         "low3m": 1425.57,
-        "avg3m": 1496.54,
+        "avg3m": 1494.41,
         "high12m": 1793.64,
         "low12m": 1425.57,
         "windowDays": 63
@@ -315,7 +315,7 @@
         {
           "text": "보합",
           "tone": "flat",
-          "why": "전일대비 -0.02% (±0.3% 이내)"
+          "why": "전일대비 -0.08% (±0.3% 이내)"
         }
       ]
     },
@@ -325,14 +325,13 @@
       "unit": "100엔",
       "color": "#3B82F6",
       "status": "ok",
-      "now": 820.26,
-      "prev": 818.52,
-      "change": 1.74,
-      "changePct": 0.21,
-      "asOf": "2026-12-10",
-      "prevAsOf": "2026-12-09",
+      "now": 822.26,
+      "prev": 820.26,
+      "change": 2.0,
+      "changePct": 0.24,
+      "asOf": "2026-12-11",
+      "prevAsOf": "2026-12-10",
       "spark": [
-        876.84,
         882.17,
         888.01,
         879.16,
@@ -394,10 +393,10 @@
         817.99,
         820.97,
         818.52,
-        820.26
+        820.26,
+        822.26
       ],
       "sparkDates": [
-        "2026-09-15",
         "2026-09-16",
         "2026-09-17",
         "2026-09-18",
@@ -459,12 +458,13 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "stats": {
         "high3m": 888.01,
         "low3m": 817.99,
-        "avg3m": 846.51,
+        "avg3m": 845.64,
         "high12m": 963.91,
         "low12m": 817.99,
         "windowDays": 63
@@ -473,14 +473,13 @@
         {
           "text": "보합",
           "tone": "flat",
-          "why": "전일대비 +0.21% (±0.3% 이내)"
+          "why": "전일대비 +0.24% (±0.3% 이내)"
         }
       ]
     }
   ],
   "series": {
     "dates": [
-      "2025-11-06",
       "2025-11-07",
       "2025-11-10",
       "2025-11-11",
@@ -759,10 +758,10 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "USD": [
-      1445.76,
       1459.64,
       1454.13,
       1465.1,
@@ -1041,10 +1040,10 @@
       1312.32,
       1318.96,
       1319.41,
-      1322.24
+      1322.24,
+      1325.5
     ],
     "EUR": [
-      1667.4,
       1687.49,
       1682.57,
       1695.85,
@@ -1323,10 +1322,10 @@
       1425.84,
       1430.54,
       1435.52,
-      1435.29
+      1435.29,
+      1434.19
     ],
     "JPY": [
-      941.24,
       953.44,
       943.62,
       950.27,
@@ -1605,7 +1604,8 @@
       817.99,
       820.97,
       818.52,
-      820.26
+      820.26,
+      822.26
     ]
   },
   "rateSource": "Frankfurter (ECB 기반)",
@@ -1617,12 +1617,12 @@
         "key": "DXY",
         "label": "달러지수(DXY)",
         "unit": "",
-        "value": 104.894,
-        "prev": 104.636,
-        "change": 0.258,
-        "yoyPct": 5.79,
+        "value": 105.188,
+        "prev": 104.894,
+        "change": 0.294,
+        "yoyPct": 6.79,
         "yoyPp": null,
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "freq": "일",
         "source": "ICE DXY 산식 (Frankfurter 환율로 계산)",
         "note": "EUR·JPY·GBP·CAD·SEK·CHF 6개 통화 가중. 연준 광범위 달러지수와는 다른 지수입니다.",
@@ -1660,12 +1660,12 @@
         "key": "EFFR",
         "label": "연방기금금리(EFFR)",
         "unit": "%",
-        "value": 3.89,
+        "value": 4.14,
         "prev": 3.89,
-        "change": 0.0,
+        "change": 0.25,
         "yoyPct": null,
-        "yoyPp": 0.0,
-        "asOf": "2026-12-09",
+        "yoyPp": 0.25,
+        "asOf": "2026-12-10",
         "freq": "일",
         "source": "뉴욕 연방준비은행",
         "url": "https://www.newyorkfed.org/markets/reference-rates/effr"
@@ -1674,8 +1674,8 @@
         "key": "UST2Y",
         "label": "미 국채 2년물",
         "unit": "%",
-        "value": 4.78,
-        "asOf": "2026-12-10",
+        "value": 4.74,
+        "asOf": "2026-12-11",
         "freq": "일",
         "source": "미 재무부",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
@@ -1684,8 +1684,8 @@
         "key": "UST10Y",
         "label": "미 국채 10년물",
         "unit": "%",
-        "value": 4.93,
-        "asOf": "2026-12-10",
+        "value": 4.88,
+        "asOf": "2026-12-11",
         "freq": "일",
         "source": "미 재무부",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
@@ -1694,8 +1694,8 @@
         "key": "UST10Y2Y",
         "label": "장단기 금리차(10Y-2Y)",
         "unit": "%p",
-        "value": 0.15,
-        "asOf": "2026-12-10",
+        "value": 0.14,
+        "asOf": "2026-12-11",
         "freq": "일",
         "source": "미 재무부(계산)",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
@@ -1707,17 +1707,31 @@
     "status": "ok",
     "items": [
       {
-        "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIeTdjcndvTzJEci1DbllOTFBGY0ZaMUcxX05HZ2tab0x2OUJMZDAyaUVFNlg2Uk5hUjBsNlF2dWdWTnpRY2ZSSkNVT0pYS0l4UXMwSzR5ZVBOTHfSAWBBVV95cUxQS1o0VktlWE9NTWRuUHM3Mk51bDNBV05wbVFneVc1RWRhdlREeGlQV1pPTmdzNGVxRFhkWU43NzhYVXJ0dUpGb1pLdG1oaHFhOG1iNUFvYTdaaENiSlF1MWk?oc=5",
+        "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TFQ2dUtsT3ZWaDdWUVp4UHBKSTJpdXNZbUNuNjEtd2hjeGhXVGVoVXpuQWhWckFFX0loQ3BjOGhkcFFFODhUT3hYaUc4WHpJZzliMXVXajNlY3PSAWBBVV95cUxPengwd3d4eGlHQ3JHRElkckNnR2RuRC1ibkVLMjg2eWJzd1dybjJQa2hDZ3duZm9uQkZSbVhhc1pXV2VCdVU0Z0FTZWo5SEstenBsTFBWanlxWHZzWjBsR1M?oc=5",
         "media": "연합뉴스",
-        "published": "Fri, 11 Dec 2026 07:05:35 GMT",
+        "published": "Thu, 10 Dec 2026 06:56:02 GMT",
         "feed": "구글 뉴스"
       },
       {
-        "title": "[속보] 원·달러 환율, 6.5원 오른 1327.7원",
+        "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+        "media": "MBC 뉴스",
+        "published": "Mon, 07 Dec 2026 08:09:11 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "원화는 뛰고 엔화는 추락…환율 공식 뒤집혔다[환율 대반전①]",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Md1d6SDRMZFp5Sm9PWVktcnBQTzZZTXltNVphRHU4b2F5a2d2amxCbmZkc2otRDlaT0xva2wwN1BCb3VQTUxhd1lVNWZfOEQyenpVOVRXcVV4YVE2RzhBctIBeEFVX3lxTFBBUnIydTJONzlRaHdONThIR3VNMkdUaVpVS2Y1Y1VlMFE4T3huVlZYbm9RUTNDTFJYQzVmXzFuMGJ3N0tyOV8wWXpCY1lWT3lKQTBreXJ5bUNpekVHMlVnNFd0bzBreUozdTYwUDNna2FpaDR3SlZQRA?oc=5",
+        "media": "뉴시스",
+        "published": "Fri, 11 Dec 2026 23:00:00 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "원·달러 환율, 6.5원 오른 1327.7원",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORjZINEpia3JXOHBSc2I5MEREV054QW5oc3EwODNSN3NSWmpfSUEzLWQ1VlN6N3oxdzBDNGZrVlUtVGFwTmdVLVR4Q1JNU1hVNWJpYmI2VXg4RjJnRzZ0djk0bzBOTTh1UHFZVGxKSnp2c3RLX21JRU9jNkVydG5NdzFUaUZpd9IBmgFBVV95cUxOS0NMS0dzNkE0ZzQycExnSW9xWFhSYVFiQUVOaTFocEp5TUt4SGt4cDcxV3dyQURTeDgzYkwyejY5WFlfUU1hVTRodlNxOWlJc2VEc2FJUXk2QkJQRm9GRWNJZXRQX2w5cWVkclRXaU9RV1lKb042eVJBQUpxVXZyS01CUWJ1RVVyZEJjY0NxUng3TlFOQWNZekFB?oc=5",
         "media": "Chosunbiz",
-        "published": "Fri, 11 Dec 2026 06:35:00 GMT",
+        "published": "Fri, 11 Dec 2026 07:03:00 GMT",
         "feed": "구글 뉴스"
       },
       {
@@ -1728,38 +1742,24 @@
         "feed": "구글 뉴스"
       },
       {
-        "title": "달러 강세·외국인 이탈에도 원화 선방…환율 1,200원대 갈까",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYUW13QmZOT3h0bXQ1bHZucVkxZlNKZWRqbFlkY2p3MXRwTjRlZzJZZmVUUzFtaE5HRl9Meks5MTM0Z1lrclFKOXJEZXJJcTJkOUE?oc=5",
+        "title": "원·달러 환율, 美 금리 인상에도 소폭 상승…1,321.2원 마감",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zYzJIQ0t2cTc2SFhvRDYwRjFWNDcxUWEwbG9fOHBLTXhPYm1wVjNucE5jaGFuU042NlR4SnU5UzBXTkZFUThJbk1PaVZFYUJxYl9JOHNGaFZKYW5ZYjBrX3RuNkt5VjRobE1xZXZfRHLSAXRBVV95cUxNMDUtM2ZPUWxQTThSY3h0cy1EdFZ4T2tTTlhuMjBJZkJuUGg3YW5uSnBGOV9idWx6RXY2eDBqTExWN2FCVXRRSkJmSzhvbTYzNkJPZzJabG1GQVkwVkN4UzZoWUdKUWFHVGZkNVQwX3ZhV1QxZQ?oc=5",
+        "media": "산경투데이",
+        "published": "Thu, 10 Dec 2026 07:18:24 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
         "media": "매일경제 마켓",
-        "published": "Fri, 11 Dec 2026 08:59:01 GMT",
+        "published": "Tue, 08 Dec 2026 07:25:28 GMT",
         "feed": "구글 뉴스"
       },
       {
-        "title": "달러 강세에도 원·달러 환율 하락",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qSF9yNkpfejEtN0Q4RmVQV3lDWGJmU2R2OV9CUm4yWEVjbkVzcVNYZ1BiUGUyWEpmMk03ZkhkYy1FVkRjNEhlUzlEbThUWGFwSF8zVk5PMGNwLXpVNFYtbVFOQndQTzhGX2ZhOTFLOE0?oc=5",
-        "media": "신아일보",
-        "published": "Fri, 11 Dec 2026 05:30:28 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "달러·원 환율, AI 투심 위축에 상승…반도체 네고에 1330원 하회(종합)",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ranplSmcyWnRKblJya2NnRlIyMlVCNHFUcGRtNkoxTjl0VkVLYkRNZVRqT0R6UGZCekdjcWVDQUdKSWg3OVZRWGV5Q2lHdkNGQ1I5X1ctOExjR1U?oc=5",
-        "media": "뉴스1",
-        "published": "Fri, 11 Dec 2026 06:55:49 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "원·달러 환율 6.5원 오른 1327.7원 마감",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zMEppY0xtVEE2M2JiSzRXNWwzT1AxQzZhdDRmZnBWMlZaZkx1d05vQ1V2ZmVlMEVwN19wQmUyb2t6ejQ0cFFfekkzY3RVeFBxOGRlaUl1RVI0eDR5OW5Z?oc=5",
-        "media": "조세일보",
-        "published": "Fri, 11 Dec 2026 06:37:00 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "천정부지 치솟던 달러의 방향이 바뀌었다? 환율 1,310원대 진입, 한국 경제에 미칠 파장은?",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZlFic2dtTFJfamJxa2FheUxWT0xQN25oV3dYTjdJZEdyQ0wtNjFGUnJ6Q1hfdGNwY2lOTzM4NVJSTWFISFpMSXVrQVEyWkdNVmFyZjRVcExFYTkweEtGVWg3WFlOcFU3RGZqazd5Z2g?oc=5",
-        "media": "화성시민신문",
-        "published": "Fri, 11 Dec 2026 00:30:11 GMT",
+        "title": "고점 찍고 내려온 원·달러 환율…1200원대 진입 가시권",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnRpdVA2dE5xVWczRHZFMC14ZkJrZWRXRG43UDVHRjZQazlkanRBLWdYVXNSRmVWMUVCOGZzUWh4RHhkX2k4X1hSUUE1NS13Xzk1eWtpdTByNS1fOFU5ZmxjRXBNeE8xcFpGaHBhUS1iNl9pdGM2bkN5OWtiNi1GMFdFVGFydw?oc=5",
+        "media": "대한경제",
+        "published": "Tue, 08 Dec 2026 06:49:44 GMT",
         "feed": "구글 뉴스"
       },
       {
@@ -1770,45 +1770,24 @@
         "feed": "구글 뉴스"
       },
       {
-        "title": "미국 기준금리 인상…한은, 추가 긴축 나서나",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWUDJ5eHVpMGFLUXotYS1jNUtET3poS3RDNUhmY3Q5WGU4bGNaRnpRbHhtem0tT0tPOTMtczBtWmwycWR1T0RoYkdob1FCbzJhQmdnZlVtUVJ3TmhPTzNUM3hnUTJmREk?oc=5",
-        "media": "연합뉴스TV",
-        "published": "Thu, 10 Dec 2026 12:18:00 GMT",
+        "title": "美와 금리차 다시 1%P로 벌어져…한은 내년에도 금리 올릴 듯",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Ukc3VndEVUtLcEVrVUtCcUp4cmV4YzFPTldxMGh6cW5hWDd2MFBaSDRfNXdCanlYTWhxREJoeHh3V3duV2VyckJjVTg2LTFPSTY3LWhnaHp5M1hQNjBWSjJOUVdrY01McDBYQWhfLWltSXQxZEHSAWZBVV95cUxPTzZYQWZxZlgzQms4OUdRaFVTS0FicVhyVDdVVWxlQXExaUJaQk1vbWtzVkxlT2M3UWU2ZHJKT0FjSHdwZ0Fnb3k5cFlibUV1WWR3V0NBUE10NWNTeUJwMjEzWFY1V0E?oc=5",
+        "media": "동아일보",
+        "published": "Thu, 10 Dec 2026 08:39:00 GMT",
         "feed": "구글 뉴스"
       },
       {
         "title": "기준금리 3.25%로 인상, 주담대 금리 6.5% 넘었다",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00cEU5WWtWTFV2aU5ZUlFXOTQ4SlpwMmYtNzljRXdWR3NGdm55TWdWMUZyMkc2OThfOW5UTVdPY0dCbnowRUFpLThNTUtLQ3hjMFE?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PUHJoTkg2RHFNNnZJVUpseGkxZmVmbmg0b2RCeW1LUGVwQnNxMWRhOU91TkRCX0lnempIQWUzMkEtdjV6Qk5hUWMwN0lacG94eVBGRVVPSjQ?oc=5",
         "media": "네이버페이 머니스토리",
-        "published": "Tue, 08 Dec 2026 23:48:32 GMT",
+        "published": "Wed, 09 Dec 2026 01:47:00 GMT",
         "feed": "구글 뉴스"
       },
       {
-        "title": "[2026결산-금융⑤]한은, 신현송 체제 출범 첫해…기준금리 3차례 인상",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzamNLZGM1T3Q5NkRDX0FxTVV5LVVZM19Ha3ppTHc1SlkwX3NjMmk2VFdzOWFDUW1ObGgtU3lDckpHUnVGNEZEMjdMOF9GbHNsTW5OcQ?oc=5",
-        "media": "미디어펜",
-        "published": "Fri, 11 Dec 2026 01:39:49 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "내년 금리 오를까 내릴까? ‘K점도표’ 보면 알 수 있어요!",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDhJSnRlcjhaN1J1ZmhpYk9BQ0NVdVpVelRyanFkSHJpdjVrZGxjaWc0MDR1UzBZdzBuTlM2emhRbk4tSy0zOW9HTGZocnFaNDR1bVE0UzlyaXFLWFNSQXRBSmRsSmxEeWlpQVVGOXk1clZINnpEVzRkMXl3RFR0dDVFNzVwcFlNTHJJUU82SGdmNlIx?oc=5",
-        "media": "조선일보",
-        "published": "Tue, 08 Dec 2026 08:52:00 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "신현송 한은 총재 \"금리 선제 인상으로 정책 여력 확보\"",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0VER2bnpqRVBXV3VybTZQS1g5VjhjRlBrREo2Znp3R090WUExdkJKb3BVYnVsYld5ejh0RDFteEs1R2dia1BaN0ZxTzNDUU5GTDhPel9uZEZlNGRjbUwweVVjZU1aR2ZDM2J5MGxNMjd6b2M?oc=5",
-        "media": "디지털투데이",
-        "published": "Fri, 11 Dec 2026 08:54:08 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "[허원순의 경제로 세상보기] 다시 고금리 시대,정부·한은 같은 방향 보고 있나",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmVlI5dFJwSXQ2cTIyTW5FUzVzZVZCWHlrZXR3WlFXUVFuNTZnSEJ0UjhzRDNXV0RKanBJWXRxZzZJNFlHZHZDb0VVSGxBT1djaWFVSzZlRTJhNV9tTkZjSzNWVHdleWZFRU9rZtIBcEFVX3lxTE9wQjhOZldocnNaZGNDc3pId0JjYkFwVGQ5YVVYZjdobWhjekNROVlxbDhDVndoanhqYzlmQkpjbUtOSDRkUldKNnhTcHBZQW5zb0tpTTQ1a2Fubks3M3JqR1FiZFh5cDhtYU93RlE5QVY?oc=5",
-        "media": "글로벌경제신문",
-        "published": "Thu, 10 Dec 2026 19:00:00 GMT",
+        "title": "신현송 금리 인상 속도 조절 시사…한국·미국·일본 기준금리 전망",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRUUF5bGJHelFYeDUzeUJJUUMzRlA5WlVQbERPQlRlSi0yS3BjQVd4MEpFVkljV3U4cm5yQnhxSmVQS0VIRnBrM0dsaGlnNERtcjlHT28yTDV1RmhnQWNuQ0NlNjVRQXBfcC1VdlJWRnNOZw?oc=5",
+        "media": "톱스타뉴스",
+        "published": "Fri, 11 Dec 2026 14:42:27 GMT",
         "feed": "구글 뉴스"
       },
       {
@@ -1819,10 +1798,24 @@
         "feed": "구글 뉴스"
       },
       {
-        "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5",
-        "media": "네이버페이 머니스토리",
-        "published": "Thu, 10 Dec 2026 01:00:34 GMT",
+        "title": "美 금리인상 '긴축 박차'…한은 추가인상 압박",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1idGlOcGZMMWctNDFkTXpOWDd6Z0ZUVjVsak13ekpvQVFVbmJENnhpLVdoU3NNaEdLaFZ6M2hIYnFYeFFqRktxSDJNLU5MYkRSTTlmNVdzdFREcWhvR08wWHpuMnBScmJqRWJhcmZyUXJ6dVU?oc=5",
+        "media": "마켓인",
+        "published": "Thu, 10 Dec 2026 10:02:17 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "한·미 금리차 1.00%p로 확대…한은 다음 '호미'는 언제",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81SFlLTEFDMXFJWWN1U19MRTZhN1pLd2habF9Ta2pTRmd2bFBTTUdCZlNOUmdnVHJTYVZHdUpGUEpzUWVHbjNQSUVfN0xEQXN3Q0lQUFdnakhldE5VU2sxNtIBeEFVX3lxTFBCMC0wd1FvUWdDeHphYkRyYVRUNnA4N3FYODJzYWIzd1ExNjZ6UDRFOUJPb1dSblhKVElNZGFDUmI0b3MyX09QcUVrOUtBV1VtTmtMWE90S1gycjdTOFdnQlZjYXJBMGdWTFRyejNwaWVTbkhaYW5pVg?oc=5",
+        "media": "뉴시스",
+        "published": "Wed, 09 Dec 2026 22:36:14 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "한·미 금리차 1%p로 확대…美 두 차례 추가 금리 인상 시사에 한은 추가 긴축·내수 부담 시험대",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0ZuWTRRVW1Mc0NhTG9nVHRlUmw2bE1IUnJwZnNSZUo5VWptZmVYWkNVSms5cEtQM09Wd01qVjNDbk1LSkJIMXR3RE8yNXg4WVFnSDVQd2dLTjhDYnk4LUlpSUYzN0QzaUFQS2VGNUNsTUpvbVYzQ1YtbHFtVlZWT1l2MGgyWXdVMHlV?oc=5",
+        "media": "조선일보",
+        "published": "Wed, 09 Dec 2026 23:39:31 GMT",
         "feed": "구글 뉴스"
       },
       {
@@ -1833,27 +1826,6 @@
         "feed": "구글 뉴스"
       },
       {
-        "title": "미국 연준 기준금리 0.25%p 인상, 내년에도 두 차례 더? 금리 인상 배경과 한국 경제 영향 📈",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85MXZLUm9CYXNSTVlvcTF3TVFmQkMxSFlNZlR0cE1RZnRTMUcwTDQ2RW5Cbl95T045MjdheEFYSlRrdVFsZmFlSFdBcmhieTlzNFE4?oc=5",
-        "media": "뉴닉",
-        "published": "Thu, 10 Dec 2026 01:20:00 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "미 연준, 기준금리 0.25%p 인상…내년 추가 인상도 시사",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5",
-        "media": "연합뉴스TV",
-        "published": "Wed, 09 Dec 2026 19:46:00 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
-        "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5",
-        "media": "연합뉴스",
-        "published": "Tue, 08 Dec 2026 23:09:30 GMT",
-        "feed": "구글 뉴스"
-      },
-      {
         "title": "美연준, 기준금리 0.25%p 인상…트럼프 “미국 경제 죽이려 한다”",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDRUWVpGX2o2WERHQS1SRFRNQnN1Vno2Mlc1bms0dTVXT0xlZ1h2Ukp0eDk2WUczeW9XUzJabllaWksybDVFR2lMSktkUWdZVzlCR1NB?oc=5",
         "media": "중앙일보",
@@ -1861,10 +1833,10 @@
         "feed": "구글 뉴스"
       },
       {
-        "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WG9DZFpJSkh6cjhhS0EtR3NuM2ZjTXJFWEdSbnZKY1FCUDc3ejhELUxHbTVicnM3a1pfbVJfZ29DcG5hVm9TbFhEYzlyaW9UNlBYQ0tR?oc=5",
-        "media": "중앙일보",
-        "published": "Wed, 09 Dec 2026 19:53:32 GMT",
+        "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5",
+        "media": "네이버페이 머니스토리",
+        "published": "Thu, 10 Dec 2026 01:00:34 GMT",
         "feed": "구글 뉴스"
       },
       {
@@ -1875,17 +1847,45 @@
         "feed": "구글 뉴스"
       },
       {
-        "title": "12월 1~10일 수출 377억달러 '역대 최대'…반도체 호조 지속",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BVDhTMXdCQmU4MVpUWFdJbW5jeFJGd09jYUZhWWR6blNYaU9fQ3JrNmg0N282SHlGdk1vUEs5ZTZzNUY3RDZsMU5HWFJYM1dWNWFHQTRnUVRDbXljQy1fNmpUdmMzYmVqM09QRVE4UdIBc0FVX3lxTE9veTY0Qko0clJ5NF9wdFk4WVhLRFctMVpmLUJfdF9RMi1JeVEzUkZhc21kbWJFVlpuTXZQUEE4cGFoQ25ZZGZkdVVjTHJCU2FqYU5JRjN4SktEd3ktR29mX2d5MDExaUpNcWs5Z0RqWmE3VXM?oc=5",
-        "media": "뉴스웍스",
-        "published": "Fri, 11 Dec 2026 00:46:36 GMT",
+        "title": "미국 내일 기준금리 결정…인상은 기정사실·점도표 주목",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tS01ldUlxQVRRSlFTdXhySE9TYm1jeWxVc1FzS0NHLWRhQzQ3X1hoYmREbDBnR05sTmgtbjlYSW5aX2NRM0ZFOFRsZ0hMNTdrY0QwSUFJdzExUnPSAWBBVV95cUxPV1h0MTY2VnZmMktBN3Q4aFBsN2M1UkRIN2l1d0lPRXg0THdiUTd0cEFLSlhSM2N6dkR1LXBKMVVqU2Jsd00yNXVZZzFFaEF5dk1TRGpWZ1E2WFFwOHBBQ04?oc=5",
+        "media": "연합뉴스",
+        "published": "Tue, 08 Dec 2026 23:09:30 GMT",
         "feed": "구글 뉴스"
       },
       {
-        "title": "12월 초 수출·무역흑자 '역대 최대' 경신…반도체 수출 243.8% 폭증",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSb2h4T1BOWXJZdXBwOXc5My11ZWZVSC0xeFVPVDM1WGc5ZkU5WEdiQW1VUElvWi1rYmFmMEpZdFZiQXNvMTZBdW5Fc1FYVzlLbjZGSXBhdmpwSUVtazZyWXBkc3lKdlBybzc5Rg?oc=5",
-        "media": "미래경제",
-        "published": "Fri, 11 Dec 2026 05:48:58 GMT",
+        "title": "연준 3개월만에 또 0.25%p 금리 인상",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsdXI0akJOOV9nOWpmdnBoa0RvMEdtLWJ4azQtZzVFWjdIbEwtcVNSNGNZamp3SVZhMXpYeUUwU0Vwemw4TGxuYXNZNjlpWW1WSVpGV29td1FJY29vUUNQQ0Fn0gFkQVVfeXFMUF84SlFvN2Jid2JSOVdDTEpNN1Z6Q2lEeGF4VUY5SFVmM0hiVE9fXzlqZFpGTjRsR2F6TzY3ckxKNEJGb2dtVXpsLUdZamdKWVFObzFTanJiaU92ZlFTS3hrTTgwNA?oc=5",
+        "media": "VOA 한국어 홈페이지",
+        "published": "Wed, 09 Dec 2026 21:01:59 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "미 연준, 기준금리 0.25%p 인상…내년 추가 인상도 시사",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5",
+        "media": "연합뉴스TV",
+        "published": "Wed, 09 Dec 2026 19:46:00 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보)",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
+        "media": "연합인포맥스",
+        "published": "Wed, 09 Dec 2026 21:21:00 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "반도체 호조에 경상수지 '고공행진'…10월 504억달러 흑자 '역대 2위'",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xaHZtcTRPaU83RWZLb3VieTBoQzVOb3FpSzVRcXJqUjNpLWhvVC1Sd0RwYVpfanlmbUZQUHVQTFY4aTkzaVJRMnlTNVNDenV1XzdzT1p4SXlrYTlVLXE0UHo2NERCZV9VRER4eDZpVdIBc0FVX3lxTE9QU1lkbUljZnpwMHZidlJrUWRYZEhfNWNZem9hcUMyaEJXTmxKUXpIZGJoT096YWktS2JIVEU4RnZLcndKLVltcDJKYXZNVWZ6RUxPRnBGQzZXWTgzY29OeS1hdTV2c1Vhd1AzYkxSTVRPQW8?oc=5",
+        "media": "뉴스웍스",
+        "published": "Tue, 08 Dec 2026 00:31:17 GMT",
+        "feed": "구글 뉴스"
+      },
+      {
+        "title": "10월 경상수지 503.6억 달러 흑자...역대 2위",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JpS0pxdlEydGcwUlRzbDBPcXBWajRYVlJVRmVoVENiN3V6REVRSDF3aVBHRnRvdDVYdEFncjJXcDVDbXBFXzktNlV4S3VYX3FsRUh3XzFpX3ZrV2s3VmRsNUFzUjlVVVFVdVJDTm8zREQyV0VtYzdsZGVxNmxNd18wZDVaVjNkSG56UA?oc=5",
+        "media": "YTN 사이언스",
+        "published": "Tue, 08 Dec 2026 02:02:49 GMT",
         "feed": "구글 뉴스"
       }
     ],
@@ -1893,66 +1893,54 @@
   },
   "analysis": {
     "status": "ok",
-    "current": "2026년 12월 10일 기준 미국 달러 환율은 1달러당 1322.24원으로 전일 대비 2.83원(0.21%) 상승하였습니다. 최근 3개월 동안 최고 1388.10원, 최저 1312.32원, 평균 1341.24원을 기록하였으며 12개월 최저치에 근접한 보합 상태를 유지하고 있습니다.",
+    "current": "2026년 12월 11일 기준 원/달러 환율은 전일 대비 3.26원(0.25%) 상승한 1,325.50원에 거래를 마감했습니다. 최근 3개월간 최고 1,388.10원, 최저 1,312.32원, 평균 1,340.70원을 기록했으며, 12개월 기준 최저는 1,312.32원, 최고는 1,558.09원입니다. 현재 환율 변동 배지는 보합 상태를 보이고 있습니다.",
     "upsideLimiters": [
       {
-        "point": "반도체 수출 폭증 및 무역흑자",
-        "evidence": "12월 초 수출과 무역흑자가 역대 최고를 경신한 가운데 반도체 수출이 243.8% 폭증하였습니다.",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSb2h4T1BOWXJZdXBwOXc5My11ZWZVSC0xeFVPVDM1WGc5ZkU5WEdiQW1VUElvWi1rYmFmMEpZdFZiQXNvMTZBdW5Fc1FYVzlLbjZGSXBhdmpwSUVtazZyWXBkc3lKdlBybzc5Rg?oc=5",
-        "sourceLabel": "12월 초 수출·무역흑자 '역대 최대' 경신…반도체 수출 243.8% 폭증 — 미래경제"
+        "point": "반도체 호조 및 경상수지 흑자",
+        "evidence": "반도체 호조에 힘입어 10월 경상수지가 504억달러 흑자를 기록하며 역대 2위를 나타낸 점은 원화 약세를 방어하고 환율 상단을 누를 요인으로 보입니다.",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xaHZtcTRPaU83RWZLb3VieTBoQzVOb3FpSzVRcXJqUjNpLWhvVC1Sd0RwYVpfanlmbUZQUHVQTFY4aTkzaVJRMnlTNVNDenV1XzdzT1p4SXlrYTlVLXE0UHo2NERCZV9VRER4eDZpVdIBc0FVX3lxTE9QU1lkbUljZnpwMHZidlJrUWRYZEhfNWNZem9hcUMyaEJXTmxKUXpIZGJoT096YWktS2JIVEU4RnZLcndKLVltcDJKYXZNVWZ6RUxPRnBGQzZXWTgzY29OeS1hdTV2c1Vhd1AzYkxSTVRPQW8?oc=5",
+        "sourceLabel": "반도체 호조에 경상수지 '고공행진'…10월 504억달러 흑자 '역대 2위' — 뉴스웍스"
       },
       {
-        "point": "반도체 네고 물량 유입",
-        "evidence": "달러·원 환율은 AI 투심 위축으로 상승 압력을 받기도 했으나 반도체 네고 물량으로 인해 1330원을 하회하는 양상을 보였습니다.",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ranplSmcyWnRKblJya2NnRlIyMlVCNHFUcGRtNkoxTjl0VkVLYkRNZVRqT0R6UGZCekdjcWVDQUdKSWg3OVZRWGV5Q2lHdkNGQ1I5X1ctOExjR1U?oc=5",
-        "sourceLabel": "달러·원 환율, AI 투심 위축에 상승…반도체 네고에 1330원 하회(종합) — 뉴스1"
-      },
-      {
-        "point": "한국은행 기준금리 인상",
-        "evidence": "한국은행 금융통화위원회가 기준금리를 3.25%로 인상하고 성장률 전망을 크게 올렸습니다.",
+        "point": "한국은행 기준금리 3.25% 인상",
+        "evidence": "한국은행 금통위가 기준금리를 3.25%로 인상하고 성장률 전망을 크게 올린 점은 원화 가치 하락을 제약할 것으로 전망됩니다.",
         "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObWt5aUFEV1RlNTY0dWxuSnFlQ01Xdl96QkZKSnd6eXdDSlRYSDVMeFZNem16MjBiSERxa0YwMVFtYms3NWd4cmdsa2oza2JKSU9RaGxUaTVRNlN3bktKZEYtdXNvVy1TNHlMYk81eTZKTXFlOC1sUUJfVGlSdFpMaVk1SnEyV3BnZkJSeGN3?oc=5",
         "sourceLabel": "한은 금통위, 기준금리 3.25%로 인상…성장률 전망 크게 올려 — 조선일보"
       },
       {
-        "point": "12월 초 역대 최대 수출 달성",
-        "evidence": "12월 1~10일 수출이 377억 달러로 역대 최대를 기록하며 반도체 호조가 지속되고 있습니다.",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BVDhTMXdCQmU4MVpUWFdJbW5jeFJGd09jYUZhWWR6blNYaU9fQ3JrNmg0N282SHlGdk1vUEs5ZTZzNUY3RDZsMU5HWFJYM1dWNWFHQTRnUVRDbXljQy1fNmpUdmMzYmVqM09QRVE4UdIBc0FVX3lxTE9veTY0Qko0clJ5NF9wdFk4WVhLRFctMVpmLUJfdF9RMi1JeVEzUkZhc21kbWJFVlpuTXZQUEE4cGFoQ25ZZGZkdVVjTHJCU2FqYU5JRjN4SktEd3ktR29mX2d5MDExaUpNcWs5Z0RqWmE3VXM?oc=5",
-        "sourceLabel": "12월 1~10일 수출 377억달러 '역대 최대'…반도체 호조 지속 — 뉴스웍스"
+        "point": "고점 형성 후 환율 하락세",
+        "evidence": "원/달러 환율이 고점을 찍고 내려와 1200원대 진입이 가시권에 들어왔다는 점은 추가 상승을 제한하는 요인으로 판단됩니다.",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnRpdVA2dE5xVWczRHZFMC14ZkJrZWRXRG43UDVHRjZQazlkanRBLWdYVXNSRmVWMUVCOGZzUWh4RHhkX2k4X1hSUUE1NS13Xzk1eWtpdTByNS1fOFU5ZmxjRXBNeE8xcFpGaHBhUS1iNl9pdGM2bkN5OWtiNi1GMFdFVGFydw?oc=5",
+        "sourceLabel": "고점 찍고 내려온 원·달러 환율…1200원대 진입 가시권 — 대한경제"
       }
     ],
     "downsideSupports": [
       {
         "point": "미 연준 금리 인상 및 추가 긴축",
-        "evidence": "미국 연준이 기준금리를 0.25%p 인상하고 내년 2차례 추가 인상을 시사하였습니다.",
+        "evidence": "미국 연준이 기준금리를 0.25%p 인상하고 내년 2차례 추가 인상을 시사하면서 환율 하단을 받칠 것으로 보입니다.",
         "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
         "sourceLabel": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사 — MBC 뉴스"
       },
       {
-        "point": "강달러 및 위험회피 심리",
-        "evidence": "원/달러 환율은 강달러와 위험회피 영향에 6.5원 오르며 한때 1,335원을 돌파하였습니다.",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIeTdjcndvTzJEci1DbllOTFBGY0ZaMUcxX05HZ2tab0x2OUJMZDAyaUVFNlg2Uk5hUjBsNlF2dWdWTnpRY2ZSSkNVT0pYS0l4UXMwSzR5ZVBOTHfSAWBBVV95cUxQS1o0VktlWE9NTWRuUHM3Mk51bDNBV05wbVFneVc1RWRhdlREeGlQV1pPTmdzNGVxRFhkWU43NzhYVXJ0dUpGb1pLdG1oaHFhOG1iNUFvYTdaaENiSlF1MWk?oc=5",
-        "sourceLabel": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파 — 연합뉴스"
+        "point": "한·미 금리차 1.00%p 확대",
+        "evidence": "한국과 미국의 금리 격차가 1.00%p로 확대된 점은 달러 선호 현상을 자극하여 환율 하락을 저지할 전망입니다.",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81SFlLTEFDMXFJWWN1U19MRTZhN1pLd2habF9Ta2pTRmd2bFBTTUdCZlNOUmdnVHJTYVZHdUpGUEpzUWVHbjNQSUVfN0xEQXN3Q0lQUFdnakhldE5VU2sxNtIBeEFVX3lxTFBCMC0wd1FvUWdDeHphYkRyYVRUNnA4N3FYODJzYWIzd1ExNjZ6UDRFOUJPb1dSblhKVElNZGFDUmI0b3MyX09QcUVrOUtBV1VtTmtMWE90S1gycjdTOFdnQlZjYXJBMGdWTFRyejNwaWVTbkhaYW5pVg?oc=5",
+        "sourceLabel": "한·미 금리차 1.00%p로 확대…한은 다음 '호미'는 언제 — 뉴시스"
       },
       {
-        "point": "미 달러지수 전년 대비 강세",
-        "evidence": "달러지수(DXY)가 104.894를 기록하며 전년 동월 대비 5.79% 상승하였습니다.",
-        "sourceUrl": "https://www.frankfurter.app/",
-        "sourceLabel": "달러지수(DXY) (ICE DXY 산식 (Frankfurter 환율로 계산))"
-      },
-      {
-        "point": "미 국채 10년물 금리 고수준 유지",
-        "evidence": "미 국채 10년물 금리가 4.93%를 기록하며 높은 수준을 나타내고 있습니다.",
-        "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-        "sourceLabel": "미 국채 10년물 (미 재무부)"
+        "point": "미국 FOMC 경계감 지속",
+        "evidence": "미국 FOMC에 대한 경계감으로 원/달러 환율이 5.8원 오른 1,320.2원을 기록하는 등 하단 지지력이 형성되고 있습니다.",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvdFQzRmhjUHZXUVZyRzNWUTMxOHE5UTFBT2F5QnVXdkh1ZExNX2RKTHBBMXRiQU5NdmxrYzR1LVN1NEY3SmJGVThrUzE3Vm1IOWc?oc=5",
+        "sourceLabel": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감 — 매일경제 마켓"
       }
     ],
     "outlook": {
       "direction": "박스권",
-      "rationale": "미 연준의 기준금리 인상 및 추가 긴축 시사와 높은 미 국채 금리는 환율 하단을 견고하게 받칠 것으로 전망됩니다. 반면 한국의 반도체 수출 폭증 등 역대 최대 수출실적과 반도체 네고 물량 유입은 환율 상단을 효과적으로 제약할 것으로 예상됩니다. 이처럼 상·하방 요인이 팽팽하게 대립함에 따라 당분간 제한된 범주 내에서 박스권 흐름을 보일 것으로 판단됩니다.",
+      "rationale": "미 연준의 기준금리 인상과 한미 금리차 확대 등 환율 하단을 지지하는 재료가 존재하는 동시에, 경상수지 흑자와 한국은행의 금리 인상 등 환율 상단을 억제하는 요인이 팽팽하게 맞서고 있습니다. 이에 따라 원/달러 환율은 당분간 명확한 단방향 돌파 없이 박스권 내에서 흐름을 이어갈 것으로 전망됩니다.",
       "confidence": "중간"
     },
     "model": "gemini-3.6-flash",
-    "tokens": 7735
+    "tokens": 6520
   },
   "model": "gemini-3.6-flash",
   "badgeRule": {
