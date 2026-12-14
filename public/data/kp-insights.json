@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "hero": {
     "title": "일일 국제원자재가격 (KOIMA)",
     "subtitle": "주요 글로벌 {item} 가격의 최근 흐름과 변동 요인을 분석하여, 향후 방향성과 구매 의사결정에 필요한 인사이트를 제공합니다.",
@@ -289,6 +289,28 @@
       "detail": "코발트 최대 생산국 콩고가 30일부터 코발트 수출 금지를 발표했다.",
       "source": "뉴스 (뉴스 자동 수집)",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1Z2FBczlUSlF1NmRIWU9aNlV1b3FnbXoxWTVUN2VVYnpGQXMxSHBxdUNFSzd4QjdHbldLRnhKRFdEdVdocmlzdzdEZnY1SFRkODUzeldtVHNxZGZDWXlUQdIBeEFVX3lxTE5NeklMY0J1c04xdFNYTXAyVTdJRUo5S2lzcll0SWMtNmMzX2xqWVJGYmhKbmlraDRZZTBCblpnNDJ3QUpsVGd0S0NSLXJncFVJbHNLbC0zYkdSTURBd3NWRlRPcXhkTTd1Zm8xLXpxR0NNSk1oVkNZQw?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-11-10",
+      "cats": [
+        "steel"
+      ],
+      "label": "누코어 열연강판 가격 인상",
+      "detail": "누코어가 열연강판 가격을 톤당 15달러 인상했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWXdqQXhSQWdTcVpiMkZqVDllXzcyTkQzUE9UMER3VVp5d2MzYnNjTHZEUDBJTHcxbFZsd3A1WFdrSU1sMlBOUUlBRTlzS3EzMnlLS3NUQm9UeHRncExocGlSbUEySFVaR0Vlb3ZOZUNKMTgzVnFSeDNxdFRoS1nSAYQBQVVfeXFMT1MxNGJOMUd1alJ1X0lkbWNLaUtPQkRfYVhOYVZrY2Q2dmxaSGdoUWxGNFV6VDdtcE5mMWRiRnlIOGNLSWRNdUpWTFprMXhrTldUdUp2ajIxM19hUW9jbTJHd0M2TGZ3dERJSHp2Tk1yMFo4QS00YjNDYXoyalA3TU5qeHh1?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-08",
+      "cats": [
+        "rare"
+      ],
+      "label": "콩고 코발트 수출 재중단",
+      "detail": "콩고에서 코발트 수출이 다시 중단되었으며, 중국과 서방 간의 광물 확보 경쟁이 심화되고 있다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWFlPOGNVTGFlcEc1Z1ZUZXVpWkNBdjFoamhVbjlBZTVMTG14SUc5SlpJMm1ZOW80SmNNRUprOXRHNWNZVnZULVNYbFR3WmRiclZNR3l0QWx1UQ?oc=5",
       "auto": true
     }
   ],
