@@ -80,6 +80,10 @@
       "use": "@vercel/static"
     },
     {
+      "src": "public/data/steel-wire.json",
+      "use": "@vercel/static"
+    },
+    {
       "src": "public/data/simmons-market.json",
       "use": "@vercel/static"
     },

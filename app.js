@@ -4743,6 +4743,125 @@ function mtTreePick(id) {
   _mtTree.open = MT_TREE_ROOT; _mtTree.pick = id; mtTreeSave();
 }
 
+/* ── 경강선(스프링 선재) 시황 참고 ───────────────────────────────────────
+   경강선만의 공개 시세는 없다(제조사 단가 비공개). 가까운 공개 지표 둘을 함께 보여 준다.
+     · 한국 HS 7217(철·비합금강 선) 수출·수입 단가 — UN Comtrade (US$/톤 = 금액÷중량)
+     · 미국 생산자물가지수(PPI) 강선·탄소강선·와이어 스프링 — BLS
+   데이터: public/data/steel-wire.json (steel_wire.py 가 수집). 값은 받은 것에서 계산만 한다. */
+const SW_DATA_URL = 'public/data/steel-wire.json';
+const SW_COLORS = ['#1f5fd6', '#e0392d', '#2a9d6f'];
+let _swData = null;   // {bls:[{id,name,months}], kr:[{flow,name,rows}], updatedAt} | {error}
+
+async function fetchSteelWire() {
+  try {
+    const res = await fetch(SW_DATA_URL, { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    _swData = await res.json();
+  } catch (e) {
+    _swData = { error: (e && e.message) || String(e) };
+    console.warn('[steel-wire] 로드 실패:', e);
+  }
+  renderMaterial();
+}
+
+function swSeries() {
+  const d = _swData;
+  if (!d || d.error) return { kr: [], us: [] };
+  return {
+    kr: (d.kr || []).map((f) => ({ name: f.name, map: Object.fromEntries((f.rows || []).map((r) => [r.month, r.price])) })),
+    us: (d.bls || []).map((s) => ({ name: s.name, map: Object.fromEntries(s.months.map((m) => [m.month, m.value])) })),
+  };
+}
+
+function swHeroDay() {
+  const { kr, us } = swSeries();
+  const all = kr.concat(us).flatMap((s) => Object.keys(s.map));
+  return all.length ? all.sort().slice(-1)[0] : '';
+}
+
+/** 월별 선그래프(SVG) — 값이 없는 달은 선을 끊는다. 점에 마우스를 올리면 값이 뜬다. */
+function swChart(series, dec) {
+  const months = Array.from(new Set(series.flatMap((s) => Object.keys(s.map)))).sort();
+  const n = months.length;
+  if (n < 2) return '<div class="chart-empty">표시할 데이터가 없습니다.</div>';
+  const vals = series.flatMap((s) => Object.values(s.map));
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  const pad = (hi - lo) * 0.12 || 1; lo -= pad; hi += pad;
+  const W = 720, H = 230, L = 58, R = 14, T = 12, B = 28, pw = W - L - R, ph = H - T - B;
+  const X = (i) => L + (i / (n - 1)) * pw;
+  const Y = (v) => T + (1 - (v - lo) / (hi - lo)) * ph;
+  const fmt = (v) => v.toLocaleString('en-US', { maximumFractionDigits: dec, minimumFractionDigits: dec });
+  const grid = [0, 0.25, 0.5, 0.75, 1].map((t) => {
+    const v = lo + (hi - lo) * t, y = Y(v);
+    return `<line x1="${L}" y1="${y.toFixed(1)}" x2="${W - R}" y2="${y.toFixed(1)}" stroke="var(--grid)"/>`
+      + `<text x="${L - 6}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="11" fill="var(--muted)">${fmt(v)}</text>`;
+  }).join('');
+  const ticks = vizTickIdx(n, pw, 70).map((i) => {
+    const a = i === 0 ? 'start' : (i === n - 1 ? 'end' : 'middle');
+    return `<text x="${X(i).toFixed(1)}" y="${H - 8}" text-anchor="${a}" font-size="11" fill="var(--muted)">${months[i]}</text>`;
+  }).join('');
+  const lines = series.map((s, k) => {
+    const c = SW_COLORS[k % SW_COLORS.length];
+    let d = '', pen = false;
+    const dots = [];
+    months.forEach((m, i) => {
+      const v = s.map[m];
+      if (v == null) { pen = false; return; }
+      d += (pen ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1) + ' ';
+      pen = true;
+      dots.push(`<circle cx="${X(i).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="${n > 40 ? 2 : 3}" fill="${c}"><title>${escapeHtml(s.name)} · ${m} · ${fmt(v)}</title></circle>`);
+    });
+    return `<path d="${d}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>${dots.join('')}`;
+  }).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" class="sw-chart" role="img">${grid}${ticks}${lines}</svg>`;
+}
+
+/** 범례 겸 최근값 표 — 최근값·전월 대비·전년 동월 대비(받은 값에서 계산) */
+function swTable(series, dec) {
+  const fmt = (v) => v.toLocaleString('en-US', { maximumFractionDigits: dec, minimumFractionDigits: dec });
+  const pct = (a, b) => (b ? ((a / b - 1) * 100) : null);
+  const cell = (p) => (p == null ? '<td>-</td>'
+    : `<td class="${p > 0 ? 'sw-up' : (p < 0 ? 'sw-dn' : '')}">${p > 0 ? '+' : ''}${p.toFixed(1)}%</td>`);
+  const prevMonth = (m, k) => { let y = +m.slice(0, 4), mm = +m.slice(5) - k; while (mm < 1) { y--; mm += 12; } return y + '-' + String(mm).padStart(2, '0'); };
+  const rows = series.map((s, k) => {
+    const ms = Object.keys(s.map).sort();
+    if (!ms.length) return '';
+    const m = ms[ms.length - 1], v = s.map[m];
+    const pm = s.map[prevMonth(m, 1)], py = s.map[prevMonth(m, 12)];
+    return `<tr><th><i style="background:${SW_COLORS[k % SW_COLORS.length]}"></i>${escapeHtml(s.name)}</th>`
+      + `<td>${fmt(v)}</td><td>${m}</td>${cell(pm == null ? null : pct(v, pm))}${cell(py == null ? null : pct(v, py))}</tr>`;
+  }).join('');
+  return `<table class="sw-tbl"><thead><tr><th></th><th>최근 값</th><th>기준월</th><th>전월 대비</th><th>전년 동월 대비</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+function renderSteelWireHtml() {
+  const head = vizHero('drum', '경강선(스프링 선재) 시황 참고',
+    '시몬스가 쓰는 경강선의 직접 가격은 공개되지 않아, 가장 가까운 공개 지표 두 가지를 함께 보여줍니다', swHeroDay(),
+    null, '데이터 기준');
+  if (!_swData) {
+    return `<div class="viz-root viz-figure sw-figure">${head}<div class="chart-empty">업데이트 버튼을 눌러 데이터를 불러오세요</div></div>`;
+  }
+  if (_swData.error) {
+    return `<div class="viz-root viz-figure sw-figure">${head}<div class="chart-empty">데이터를 불러오지 못했습니다 (${escapeHtml(_swData.error)})</div></div>`;
+  }
+  const { kr, us } = swSeries();
+  const sec = (title, unit, ser, dec) => (ser.length && ser.some((s) => Object.keys(s.map).length > 1))
+    ? `<section class="sw-sec"><div class="sm-h">${title}<span class="sm-h__u">(단위: ${unit})</span></div>`
+      + swChart(ser, dec) + swTable(ser, dec) + '</section>'
+    : `<section class="sw-sec"><div class="sm-h">${title}</div><div class="chart-empty">이번 수집에서 데이터를 받지 못했습니다</div></section>`;
+  const foot = '※ 경강선(피아노선) 자체의 가격이 아닌 참고 지표입니다. 한국 단가는 철·비합금강 선 전체(HS 7217)의 수출입 평균이라 제품 구성에 따라 움직이고, '
+    + '공개가 많이 늦어 최근 1년 안팎 전 달까지만 반영됩니다(기준월은 표에 표시). 미국 PPI는 미국 내 생산자 가격이며 최근 몇 달 값은 잠정치입니다.';
+  return `<div class="viz-root viz-figure sw-figure">${head}`
+    + sec('한국 수출·수입 단가 — 철·비합금강 선(HS 7217)', 'US$/톤', kr, 0)
+    + sec('미국 생산자물가지수(PPI) — 강선·탄소강선·와이어 스프링', '지수, 기준월=100 (시리즈별 상이)', us, 1)
+    + `<div class="comp-caption">${gLinkify('출처: UN Comtrade(한국 보고) · 미국 노동통계국(BLS) 시리즈 WPU101705, PCU3312223312225, WPU108904', [
+      { text: 'UN Comtrade', url: 'https://comtradeplus.un.org/' },
+      { text: 'WPU101705', url: 'https://data.bls.gov/timeseries/WPU101705' },
+      { text: 'PCU3312223312225', url: 'https://data.bls.gov/timeseries/PCU3312223312225' },
+      { text: 'WPU108904', url: 'https://data.bls.gov/timeseries/WPU108904' }])}</div>`
+    + `<div class="sw-foot">${escapeHtml(foot)}</div></div>`;
+}
+
 /* 항목 이름은 카드 제목 그대로, 기준일은 카드 배너와 같은 함수에서 읽는다 */
 function mtTreeDefs() {
   const sub = (d) => (d ? d + ' 기준' : '');
@@ -4755,6 +4874,8 @@ function mtTreeDefs() {
       sub: sub(opHeroDay()), render: renderOilProductHtml },
     { id: 'kp', label: (_kpIns && _kpIns.hero && _kpIns.hero.title) || '일일 국제원자재가격 (KOIMA)',
       icon: 'hero:drum', img: 'public/banners/koima.png', sub: sub(kpHeroDay()), render: renderKoimaPriceHtml },
+    { id: 'wire', label: '경강선(스프링 선재) 시황 참고', icon: 'hero:drum',
+      sub: sub(swHeroDay()), render: renderSteelWireHtml },
   ];
   return [{ g: MT_TREE_ROOT, label: '원자재 동향', hint: items.length + '개 항목', items }];
 }
@@ -17415,7 +17536,7 @@ function resetDashboard() {
   // 순수 추가: KOIMA 부문별 지수 → 1단계(데이터 없음)로 복귀
   _koimaData = null; _koimaCat = null; _koimaEnd = null; _koimaRange = null; _koimaChart = null;
   // 순수 추가: KOIMA 일일 국제원자재가격 → 1단계로 복귀
-  _kpData = null; _kpCat = null; _kpItem = null; _kpRange = null; _kpChart = null;
+  _swData = null; _kpData = null; _kpCat = null; _kpItem = null; _kpRange = null; _kpChart = null;
   _kpDate = null; _kpBusy = false; _kpEv = '';
   _domestic = null; _domesticFeatured = null;       // 국내 브랜드 비우기
   _globalBrands = null; _globalFeatured = null;     // 국외 브랜드 비우기
@@ -17525,6 +17646,7 @@ function initUpdate() {
     // 순수 추가: KOIMA 일일가격 — 미리 수집해 둔 정적 JSON 로드(즉시 완료).
     // await 하지 않는다 — 다른 카드가 이 로드를 기다리지 않게 한다.
     fetchKoimaPrice();
+    fetchSteelWire();
     // 순수 추가: 국내 실적·점유율 정적 JSON. await 하지 않는다 —
     // 다른 카드가 이 로드를 기다리지 않게 하고, 끝나면 스스로 다시 그린다.
     fetchSimmonsMarket();

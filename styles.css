@@ -6817,3 +6817,15 @@ body.ask-on .ask-fab, body.ask-on .ask-bubble { display: none; }
 .ask-mic.is-rec { color: #fff; background: #d93025; border-color: #d93025; animation: askMicPulse 1.2s ease-in-out infinite; }
 @keyframes askMicPulse { 50% { box-shadow: 0 0 0 5px rgba(217, 48, 37, .22); } }
 @media (prefers-reduced-motion: reduce) { .ask-mic.is-rec { animation: none; } }
+
+/* 경강선 시황 참고 */
+.sw-sec { margin-top: 14px; }
+.sw-sec .sm-h__u { margin-left: auto; }
+.sw-chart { display: block; width: 100%; height: auto; }
+.sw-tbl { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.sw-tbl th, .sw-tbl td { padding: 6px 8px; border-top: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.sw-tbl thead th { color: var(--muted); font-weight: 600; font-size: 12px; border-top: 0; }
+.sw-tbl tbody th { text-align: left; font-weight: 700; color: var(--ink); white-space: normal; }
+.sw-tbl tbody th i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; }
+.sw-up { color: #c62828; } .sw-dn { color: #1f5fd6; }
+.sw-foot { margin-top: 10px; font-size: 11.5px; color: var(--muted); line-height: 1.55; }
