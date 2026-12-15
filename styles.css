@@ -6834,3 +6834,8 @@ body.ask-on .ask-fab, body.ask-on .ask-bubble { display: none; }
 .sw-hit { fill: transparent; }
 .sw-pop { opacity: 0; pointer-events: none; transition: opacity .08s ease; }
 .sw-hit:hover + .sw-pop { opacity: 1; }
+.sw-row { cursor: pointer; }
+.sw-row:hover { background: var(--field); }
+.sw-row.is-on { background: #e8f0ff; }
+.sw-row.is-off { opacity: .45; }
+.sw-hint { margin-top: 4px; font-size: 11.5px; color: var(--muted); }

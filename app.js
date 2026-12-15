@@ -4750,6 +4750,14 @@ function mtTreePick(id) {
    데이터: public/data/steel-wire.json (steel_wire.py 가 수집). 값은 받은 것에서 계산만 한다. */
 const SW_DATA_URL = 'public/data/steel-wire.json';
 const SW_COLORS = ['#1f5fd6', '#e0392d', '#2a9d6f'];
+let _swSel = { kr: null, us: null };   // 표에서 고른 선(없으면 전부)
+document.addEventListener('click', (e) => {
+  const r = e.target.closest && e.target.closest('[data-sw-key]');
+  if (!r) return;
+  const k = r.getAttribute('data-sw-key'), i = +r.getAttribute('data-sw-i');
+  _swSel[k] = (_swSel[k] === i) ? null : i;     // 같은 행을 다시 누르면 전체 보기
+  renderMaterial();
+});
 let _swData = null;   // {bls:[{id,name,months}], kr:[{flow,name,rows}], updatedAt} | {error}
 
 async function fetchSteelWire() {
@@ -4807,7 +4815,7 @@ function swChart(series, dec) {
     return `<text x="${X(i).toFixed(1)}" y="${H - 8}" text-anchor="${a}" font-size="11" fill="var(--muted)">${months[i]}</text>`;
   }).join('');
   const lines = series.map((s, k) => {
-    const c = SW_COLORS[k % SW_COLORS.length];
+    const c = SW_COLORS[(s.ci != null ? s.ci : k) % SW_COLORS.length];
     let solid = '', dash = '', pen = false, last = -1;
     months.forEach((m, i) => {
       const v = s.map[m];
@@ -4826,7 +4834,7 @@ function swChart(series, dec) {
   const cols = months.map((m, i) => {
     const rows = series.map((s, k) => {
       const v = s.map[m];
-      return { c: SW_COLORS[k % SW_COLORS.length], t: s.name + '  ' + (v != null ? fmt(v) : (s.miss && s.miss[m] ? '단가 계산 불가(중량 자료 없음)' : '자료 없음')) };
+      return { c: SW_COLORS[(s.ci != null ? s.ci : k) % SW_COLORS.length], t: s.name + '  ' + (v != null ? fmt(v) : (s.miss && s.miss[m] ? '단가 계산 불가(중량 자료 없음)' : '자료 없음')) };
     });
     const tw = (t) => Array.from(t).reduce((a, ch) => a + (ch.charCodeAt(0) > 255 ? 11.5 : 6.6), 0);
     const bw = Math.max(tw(m), ...rows.map((r) => tw(r.t) + 16)) + 16, bh = 24 + rows.length * 18;
@@ -4834,7 +4842,7 @@ function swChart(series, dec) {
     const by = Math.max(2, T + 4);
     const txt = rows.map((r, j) => `<circle cx="${(bx + 12).toFixed(1)}" cy="${by + 36 + j * 18 - 4}" r="4" fill="${r.c}"/>`
       + `<text x="${(bx + 22).toFixed(1)}" y="${by + 36 + j * 18}" font-size="12" fill="var(--ink)">${escapeHtml(r.t)}</text>`).join('');
-    const dotsHi = series.map((s, k) => (s.map[m] == null ? '' : `<circle cx="${X(i).toFixed(1)}" cy="${Y(s.map[m]).toFixed(1)}" r="5.5" fill="#fff" stroke="${SW_COLORS[k % SW_COLORS.length]}" stroke-width="2.5"/>`)).join('');
+    const dotsHi = series.map((s, k) => (s.map[m] == null ? '' : `<circle cx="${X(i).toFixed(1)}" cy="${Y(s.map[m]).toFixed(1)}" r="5.5" fill="#fff" stroke="${SW_COLORS[(s.ci != null ? s.ci : k) % SW_COLORS.length]}" stroke-width="2.5"/>`)).join('');
     return `<g class="sw-col"><rect class="sw-hit" x="${(X(i) - cw / 2).toFixed(1)}" y="${T}" width="${cw.toFixed(1)}" height="${ph}"/>`
       + `<g class="sw-pop"><line x1="${X(i).toFixed(1)}" y1="${T}" x2="${X(i).toFixed(1)}" y2="${T + ph}" stroke="var(--muted)" stroke-dasharray="3 3"/>${dotsHi}`
       + `<rect x="${bx.toFixed(1)}" y="${by}" width="${bw.toFixed(1)}" height="${bh}" rx="6" fill="var(--card)" stroke="var(--line)"/>`
@@ -4844,7 +4852,8 @@ function swChart(series, dec) {
 }
 
 /** 범례 겸 최근값 표 — 최근값·전월 대비·전년 동월 대비(받은 값에서 계산) */
-function swTable(series, dec) {
+function swTable(series, dec, key) {
+  const sel = _swSel[key];
   const fmt = (v) => v.toLocaleString('en-US', { maximumFractionDigits: dec, minimumFractionDigits: dec });
   const pct = (a, b) => (b ? ((a / b - 1) * 100) : null);
   const cell = (p) => (p == null ? '<td>-</td>'
@@ -4855,10 +4864,29 @@ function swTable(series, dec) {
     if (!ms.length) return '';
     const m = ms[ms.length - 1], v = s.map[m];
     const pm = s.map[prevMonth(m, 1)], py = s.map[prevMonth(m, 12)];
-    return `<tr><th><i style="background:${SW_COLORS[k % SW_COLORS.length]}"></i>${escapeHtml(s.name)}</th>`
+    return `<tr class="sw-row${sel === k ? ' is-on' : ''}${sel != null && sel !== k ? ' is-off' : ''}" data-sw-key="${key}" data-sw-i="${k}" tabindex="0" title="누르면 이 선만 표시됩니다(다시 누르면 전체)">`
+      + `<th><i style="background:${SW_COLORS[k % SW_COLORS.length]}"></i>${escapeHtml(s.name)}</th>`
       + `<td>${fmt(v)}</td><td>${m}</td>${cell(pm == null ? null : pct(v, pm))}${cell(py == null ? null : pct(v, py))}</tr>`;
   }).join('');
-  return `<table class="sw-tbl"><thead><tr><th></th><th>최근 값</th><th>기준월</th><th>전월 대비</th><th>전년 동월 대비</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return `<table class="sw-tbl"><thead><tr><th></th><th>최근 값</th><th>기준월</th><th>전월 대비</th><th>전년 동월 대비</th></tr></thead><tbody>${rows}</tbody></table>`
+    + '<div class="sw-hint">이름을 누르면 그 선만 표시됩니다. 다시 누르면 전체로 돌아갑니다.</div>';
+}
+
+/** 한국 단가 출처 줄 — 수출·수입 각각 Comtrade+ 화면 링크와, 값을 바로 확인할 수 있는 원본 JSON(기준월) 링크 */
+function swKrSrc() {
+  const a = (u, t) => `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`;
+  const parts = ((_swData && _swData.kr) || []).map((f) => {
+    const last = (f.rows || []).filter((r) => r.price != null).slice(-1)[0];
+    if (!last) return '';
+    const flow = f.flow, ym = last.month.replace('-', '');
+    const ui = 'https://comtradeplus.un.org/TradeFlow?Frequency=M&Flows=' + flow + '&CommodityCodes=7217&Partners=0&Reporters=410&period='
+      + last.month.slice(0, 4) + '&AggregateBy=none&BreakdownMode=plus';
+    const api = 'https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=410&period=' + ym + '&partnerCode=0&cmdCode=7217&flowCode=' + flow
+      + '&partner2Code=0&customsCode=C00&motCode=0';
+    return (flow === 'X' ? '수출' : '수입') + ' ' + a(ui, 'Comtrade 화면') + ' · ' + a(api, last.month + ' 원본값(JSON)');
+  }).filter(Boolean);
+  return '출처: UN Comtrade · 보고국 대한민국 · HS 7217 · 월별 · 단가 = 금액(primaryValue) ÷ 순중량(netWgt) × 1,000 — ' + parts.join(' / ')
+    + ' (원본값(JSON)을 열면 그 달 금액·중량이 그대로 보입니다)';
 }
 
 function renderSteelWireHtml() {
@@ -4872,16 +4900,16 @@ function renderSteelWireHtml() {
     return `<div class="viz-root viz-figure sw-figure">${head}<div class="chart-empty">데이터를 불러오지 못했습니다 (${escapeHtml(_swData.error)})</div></div>`;
   }
   const { kr, us } = swSeries();
-  const sec = (title, unit, src, ser, dec) => (ser.length && ser.some((s) => Object.keys(s.map).length > 1))
+  const sec = (key, title, unit, src, ser0, dec) => { const ser = ser0.map((x, k) => Object.assign({}, x, { ci: k })); const shown = _swSel[key] != null && ser[_swSel[key]] ? [ser[_swSel[key]]] : ser; return (ser.length && ser.some((s) => Object.keys(s.map).length > 1))
     ? `<section class="sw-sec"><div class="sm-h">${title}<span class="sm-h__u">(단위: ${unit})</span></div>`
-      + `<div class="sw-src">${src}</div>` + swChart(ser, dec) + swTable(ser, dec) + '</section>'
-    : `<section class="sw-sec"><div class="sm-h">${title}</div><div class="chart-empty">이번 수집에서 데이터를 받지 못했습니다</div></section>`;
+      + `<div class="sw-src">${src}</div>` + swChart(shown, dec) + swTable(ser, dec, key) + '</section>'
+    : `<section class="sw-sec"><div class="sm-h">${title}</div><div class="chart-empty">이번 수집에서 데이터를 받지 못했습니다</div></section>`; };
   const foot = '※ 경강선(피아노선) 자체의 가격이 아닌 참고 지표입니다. 한국 단가는 철·비합금강 선 전체(HS 7217)의 수출입 평균이라 제품 구성에 따라 움직이고, '
     + '공개가 많이 늦어 최근 1년 안팎 전 달까지만 반영됩니다 (기준월은 표에 표시). 점선은 그 달 단가를 만들 수 없어 앞뒤를 이은 구간입니다(UN Comtrade에 금액만 있고 중량이 비어 있는 달). 미국 PPI는 미국 내 생산자 가격이며 최근 몇 달 값은 잠정치입니다.';
   return `<div class="viz-root viz-figure sw-figure">${head}`
-    + sec('한국 수출·수입 단가 — 철·비합금강 선(HS 7217)', 'US$/톤',
-      '출처: <a href="https://comtradeplus.un.org/" target="_blank" rel="noopener noreferrer">UN Comtrade</a> · 보고국 대한민국 · HS 7217 · 월별 · 전 세계 대상 합계 · 단가 = 금액 ÷ 순중량 (원본 확인: Trade Data → Reporter: Korea, Rep. of / Commodity: 7217 / Monthly)', kr, 0)
-    + sec('미국 생산자물가지수(PPI) — 강선·탄소강선·와이어 스프링', '지수, 기준월=100 (시리즈별 상이)',
+    + sec('kr', '한국 수출·수입 단가 — 철·비합금강 선(HS 7217)', 'US$/톤',
+swKrSrc(), kr, 0)
+    + sec('us', '미국 생산자물가지수(PPI) — 강선·탄소강선·와이어 스프링', '지수, 기준월=100 (시리즈별 상이)',
       '출처: 미국 노동통계국(BLS) · 시리즈 <a href="https://data.bls.gov/timeseries/WPU101705" target="_blank" rel="noopener noreferrer">WPU101705</a>(강선) · '
       + '<a href="https://data.bls.gov/timeseries/PCU3312223312225" target="_blank" rel="noopener noreferrer">PCU3312223312225</a>(탄소강선) · '
       + '<a href="https://data.bls.gov/timeseries/WPU108904" target="_blank" rel="noopener noreferrer">WPU108904</a>(와이어 스프링)', us, 1)
