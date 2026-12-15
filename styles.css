@@ -5724,7 +5724,7 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 /* ══ 실적 가지치기(트리) — 국내 탭 ═════════════════════════════════════
    왼쪽에서 고르고 오른쪽에서 본다. 좁아지면 위아래로 쌓인다.
    ★ 패널(.sf-p)의 모양·색은 예전 그대로다 — 여기서는 '어디에 놓을지'만 정한다. */
-.sf-tree { display: grid; grid-template-columns: 248px minmax(0, 1fr); gap: 14px; margin-top: 12px; }
+.sf-tree { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 14px; margin-top: 12px; }
 .sf-tr { min-width: 0; }
 .sf-tr__roots { display: flex; flex-direction: column; gap: 8px; }
 
@@ -5738,9 +5738,9 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 .sf-tr__root:hover { background: var(--navy-2); }
 .sf-tr__root.is-open { box-shadow: 0 6px 16px -10px rgba(22, 38, 74, .8); }
 .sf-tr__root:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
-.sf-tr__rl { font-size: 14px; font-weight: 800; letter-spacing: -.01em; }
-.sf-tr__rh { grid-column: 1; font-size: 10.5px; font-weight: 600; color: var(--navy-ink); }
-.sf-tr__cv { grid-row: 1 / span 2; font-size: 15px; font-weight: 800; color: var(--navy-ink); }
+.sf-tr__rl { font-size: 17.5px; font-weight: 800; letter-spacing: -.01em; }
+.sf-tr__rh { grid-column: 1; font-size: 13px; font-weight: 600; color: var(--navy-ink); }
+.sf-tr__cv { grid-row: 1 / span 2; font-size: 19px; font-weight: 800; color: var(--navy-ink); }
 
 /* 가지 — 펼쳐질 때만 그려지는 옅은 회색 연결선 + 흰 알약 */
 .sf-tr__branch {
@@ -5775,13 +5775,13 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 .sf-tr__i { flex: 0 0 auto; width: 13px; height: 13px; color: var(--blue); }
 .sf-tr__item.is-on .sf-tr__i { color: var(--navy); }
 .sf-tr__b { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; flex: 1 1 auto; }
-.sf-tr__l { font-size: 12.5px; font-weight: 700; }
-.sf-tr__s { font-size: 10px; font-weight: 600; color: var(--muted); }
+.sf-tr__l { font-size: 15.5px; font-weight: 700; }
+.sf-tr__s { font-size: 12.5px; font-weight: 600; color: var(--muted); }
 .sf-tr__item.is-on .sf-tr__s { color: var(--navy-2); }
 .sf-tr__hint {
   margin-top: 10px; padding: 12px; border-radius: var(--radius-sm);
   background: var(--field); border: 1px dashed var(--line);
-  font-size: 11.5px; color: var(--muted); text-align: center;
+  font-size: 14.5px; color: var(--muted); text-align: center;
 }
 @keyframes sfBranchIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 
@@ -5791,7 +5791,7 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 .sf-one__empty {
   display: flex; align-items: center; justify-content: center; min-height: 220px;
   border: 1px dashed var(--line); border-radius: var(--radius-sm);
-  background: var(--field); color: var(--muted); font-size: 12.5px;
+  background: var(--field); color: var(--muted); font-size: 15.5px;
 }
 @media (max-width: 860px) {
   .sf-tree { grid-template-columns: 1fr; }
@@ -5808,11 +5808,11 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
   display: flex; flex-direction: column;
 }
 .sf-p__h { display: flex; align-items: baseline; gap: 7px; margin-bottom: 10px; flex-wrap: wrap; }
-.sf-p__t { font-size: 13px; font-weight: 800; color: var(--ink); }
-.sf-p__s { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sf-p__t { font-size: 16px; font-weight: 800; color: var(--ink); }
+.sf-p__s { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
 /* 단위는 제목 줄 오른쪽 끝에 붙인다 — 여덟 패널의 단위가 세로로 줄을 맞춰
    한눈에 비교된다(억원인지 %인지 헷갈리지 않게). */
-.sf-p__u { margin-left: auto; font-size: 11px; color: var(--slate); white-space: nowrap; }
+.sf-p__u { margin-left: auto; font-size: 14px; color: var(--slate); white-space: nowrap; }
 
 /* ① ② 도넛 */
 .sf-donut { display: flex; align-items: center; gap: 14px; flex: 1 1 auto; flex-wrap: wrap; }
@@ -5822,15 +5822,15 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
   position: absolute; inset: 0; display: flex; flex-direction: column;
   align-items: center; justify-content: center; gap: 1px; pointer-events: none;
 }
-.sf-donut__mid b { font-size: 15px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
-.sf-donut__mid em { font-size: 10px; font-style: normal; color: var(--muted); }
+.sf-donut__mid b { font-size: 19px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+.sf-donut__mid em { font-size: 12.5px; font-style: normal; color: var(--muted); }
 .sf-lg { list-style: none; margin: 0; padding: 0; flex: 1 1 130px; min-width: 130px;
   display: flex; flex-direction: column; gap: 7px; }
-.sf-lg li { display: flex; align-items: center; gap: 6px; font-size: 11.5px; }
+.sf-lg li { display: flex; align-items: center; gap: 6px; font-size: 14.5px; }
 .sf-lg i { width: 9px; height: 9px; border-radius: 3px; flex: 0 0 auto; }
 .sf-lg__k { color: var(--text); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sf-lg__v { margin-left: auto; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
-.sf-lg__p { font-style: normal; font-size: 10.5px; color: var(--muted); min-width: 30px; text-align: right; }
+.sf-lg__p { font-style: normal; font-size: 13px; color: var(--muted); min-width: 30px; text-align: right; }
 
 /* ③ ④ 전기 vs 당기 세로 막대 */
 .sf-bar { display: flex; align-items: flex-end; justify-content: space-around;
@@ -5838,18 +5838,18 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 .sf-bar__g { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; flex: 1 1 0; }
 .sf-bar__pair { display: flex; align-items: flex-end; gap: 4px; height: 156px; }
 .sf-bar__one { display: flex; flex-direction: column; align-items: center; gap: 3px; justify-content: flex-end; }
-.sf-bar__v { font-size: 9.5px; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+.sf-bar__v { font-size: 12px; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
 .sf-bar__one i {
   position: relative; display: block; width: 17px; border-radius: 4px 4px 0 0; min-height: 2px;
 }
-.sf-bar__k { font-size: 10.5px; color: var(--muted); text-align: center; word-break: keep-all; line-height: 1.25; }
-.sf-bar__d { font-size: 10px; }
+.sf-bar__k { font-size: 13px; color: var(--muted); text-align: center; word-break: keep-all; line-height: 1.25; }
+.sf-bar__d { font-size: 12.5px; }
 
 /* 막대에 마우스를 올리면 뜨는 작은 설명 */
 .sf-bar__tip {
   position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%);
   display: none; white-space: nowrap; z-index: 6;
-  background: var(--nav-bg); color: #FFFFFF; font-size: 10.5px; font-weight: 600;
+  background: var(--nav-bg); color: #FFFFFF; font-size: 13px; font-weight: 600;
   padding: 3px 7px; border-radius: 6px;
 }
 .sf-bar__one i:hover .sf-bar__tip, .sf-hb__row i:hover .sf-bar__tip { display: block; }
@@ -5857,19 +5857,19 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 /* ⑤ 수익성 가로 막대 */
 .sf-hb { display: flex; flex-direction: column; gap: 12px; flex: 1 1 auto; justify-content: center; }
 .sf-hb__g { display: grid; grid-template-columns: 74px minmax(0, 1fr) 58px; align-items: center; gap: 8px; }
-.sf-hb__k { font-size: 11.5px; color: var(--text); word-break: keep-all; }
+.sf-hb__k { font-size: 14.5px; color: var(--text); word-break: keep-all; }
 .sf-hb__bars { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .sf-hb__row { display: flex; align-items: center; gap: 6px; min-width: 0; }
 .sf-hb__row i { position: relative; display: block; height: 11px; border-radius: 3px; min-width: 2px; }
-.sf-hb__row b { font-size: 10.5px; font-weight: 700; color: var(--text);
+.sf-hb__row b { font-size: 13px; font-weight: 700; color: var(--text);
   font-variant-numeric: tabular-nums; flex: 0 0 auto; }
-.sf-hb__d { font-size: 10px; text-align: right; }
+.sf-hb__d { font-size: 12.5px; text-align: right; }
 
 /* ⑥ 추이 라인 */
 .sf-tr { flex: 1 1 auto; }
 .sf-tr svg { display: block; width: 100%; height: auto; }
 .sf-tr__grid { stroke: var(--line); stroke-width: 1; }
-.sf-tr__ty, .sf-tr__tx { font-size: 9.5px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.sf-tr__ty, .sf-tr__tx { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
 /* 연도 칸에 마우스를 올리면(모바일은 탭) 그 해 세 값이 한 상자에 뜬다.
    ★ 배선 없이 :hover 로만 — 이 카드는 다시 그려질 때마다 DOM 이 갈린다. */
 .sf-tr__pop { opacity: 0; pointer-events: none; transition: opacity .12s ease; }
@@ -5881,13 +5881,13 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 /* 대시보드 미리보기에서는 차트가 작게 줄어 글자가 4px 남짓이라 읽을 수 없다.
    '더보기'로 펼친 카드(.is-focused)와 각 화면에서만 상자를 낸다. */
 .dash-card:not(.is-focused) .sf-tr__pop { display: none; }
-.sf-tt__t { font-size: 10px; font-weight: 800; fill: var(--ink); }
-.sf-tt__n { font-size: 10px; fill: var(--text); }
-.sf-tt__v { font-size: 10px; font-weight: 800; fill: var(--ink); font-variant-numeric: tabular-nums; }
+.sf-tt__t { font-size: 12.5px; font-weight: 800; fill: var(--ink); }
+.sf-tt__n { font-size: 12.5px; fill: var(--text); }
+.sf-tt__v { font-size: 12.5px; font-weight: 800; fill: var(--ink); font-variant-numeric: tabular-nums; }
 
 /* 전기/당기 범례 (막대·가로막대·추이 공용) */
 .sf-pp { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 9px; }
-.sf-pp span { display: inline-flex; align-items: center; gap: 5px; font-size: 10.5px; color: var(--muted); }
+.sf-pp span { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--muted); }
 .sf-pp i { width: 9px; height: 9px; border-radius: 3px; flex: 0 0 auto; }
 
 /* 좁은 화면 — 1열로 쌓는다 */
@@ -5903,15 +5903,15 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 /* 동종업계 비교 — 시몬스만 네이비, 나머지는 스카이블루 */
 .sf-pr { display: flex; flex-direction: column; gap: 9px; flex: 1 1 auto; justify-content: center; }
 .sf-pr__g { display: grid; grid-template-columns: 72px minmax(0, 1fr) 62px; align-items: center; gap: 9px; }
-.sf-pr__k { font-size: 11.5px; color: var(--text); white-space: nowrap;
+.sf-pr__k { font-size: 14.5px; color: var(--text); white-space: nowrap;
   overflow: hidden; text-overflow: ellipsis; }
 .sf-pr__g.is-me .sf-pr__k { font-weight: 800; color: var(--ink); }
 .sf-pr__bar { min-width: 0; }
 .sf-pr__bar i { position: relative; display: block; height: 13px; border-radius: 3px; min-width: 2px; }
-.sf-pr__v { font-size: 11px; font-weight: 700; color: var(--text);
+.sf-pr__v { font-size: 14px; font-weight: 700; color: var(--text);
   font-variant-numeric: tabular-nums; text-align: right; }
 .sf-pr__g.is-me .sf-pr__v { font-weight: 800; color: var(--ink); }
-.sf-pr__foot { margin-top: 10px; font-size: 10px; color: var(--muted); line-height: 1.5; }
+.sf-pr__foot { margin-top: 10px; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
 /* 상장 경쟁사 분기 실적 표 */
 .pq-wrap { overflow-x: auto; }
 .pq-t { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -5926,7 +5926,7 @@ button.exh-li { width: 100%; font: inherit; text-align: left; border: 0; cursor:
 .icis-fc__how {
   margin-top: 12px; padding: 9px 12px; border-radius: var(--radius-sm);
   background: var(--field); border: 1px solid var(--line);
-  font-size: 11.5px; line-height: 1.6; color: var(--text);
+  font-size: 14.5px; line-height: 1.6; color: var(--text);
 }
 .icis-fc__how-t { display: block; font-size: 11px; font-weight: 800; color: var(--ink); margin-bottom: 3px; }
 .icis-fc__how-b i { font-style: normal; font-weight: 700; color: var(--navy-2); }
