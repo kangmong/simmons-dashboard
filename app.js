@@ -551,11 +551,23 @@ function getMarketData() {
 /* ── 시몬스 코리아 소식 (Google News RSS) ─────────────────────────────── */
 let _simmonsNews = null; // { status, items:[{title,source,date,link,image}] }
 
+/** 매일 아침 다른 6건 — 수집기가 쌓아 둔 사진 있는 기사 풀(pool)을 한국 날짜 기준으로 6건씩 돌린다.
+    풀이 7건 미만이면 수집된 최신 6건(items)을 그대로 쓴다. */
+function dailySimmonsItems(sn) {
+  const pool = (sn.pool || []).filter((p) => p && p.image && p.link);
+  if (pool.length <= 6) return sn.items;
+  const day = Math.floor((Date.now() + 9 * 3600e3) / 864e5);   // 한국 시간 기준 날짜 번호
+  const start = (day * 6) % pool.length;
+  const pick = [];
+  for (let i = 0; i < 6; i++) pick.push(pool[(start + i) % pool.length]);
+  return pick.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+}
+
 /** 응답의 simmons_news 저장 후 섹션 갱신 */
 function applySimmonsNewsUpdate(data) {
   const sn = data && data.sections && data.sections.simmons_news;
   if (!sn) return;
-  _simmonsNews = sn;
+  _simmonsNews = Object.assign({}, sn, { items: dailySimmonsItems(sn) });
   if (sn.status && sn.status !== 'ok') console.warn('[update] simmons_news:', sn.reason || sn.status);
   renderSimmonsNews();
   renderSimmonsNew();   // SIMMONS NEW(공식몰 신제품) — 업데이트를 눌러야 나온다

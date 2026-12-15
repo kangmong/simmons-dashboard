@@ -954,6 +954,68 @@ def _simmons_recent(chosen, need=SIMMONS_SHOW):
     return chosen
 
 
+SIMMONS_POOL_MAX = 60      # 매일 돌려 보여줄 후보 풀 크기
+SIMMONS_POOL_DAYS = 180    # 풀에 남겨 두는 기사 기간
+SIMMONS_POOL_QUERY = '"시몬스" AND 침대 when:365d'
+
+
+def _simmons_pool(topic_kept, chosen):
+    """'매일 다른 6건'용 후보 풀 — 사진이 있는 기사만. 이전 실행의 풀과 합쳐 날마다 쌓는다.
+       ★ Vercel(10초 제한)에서는 새로 받지 않고 저장된 풀만 쓴다. 사진을 못 구한 기사는 넣지 않는다."""
+    prev = []
+    try:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public", "data", "dashboard.json")
+        with open(p, encoding="utf-8") as f:
+            prev = ((json.load(f).get("sections") or {}).get("simmons_news") or {}).get("pool") or []
+    except Exception:  # noqa: BLE001
+        pass
+    new = []
+    if not os.environ.get("VERCEL"):
+        try:
+            # 풀은 90일 창보다 넓게(365일) 모은다 — 매일 다른 기사를 보여주려면 후보가 많아야 한다
+            wide = list(topic_kept)
+            try:
+                ext, _, _ = _simmons_relevant(_gnews_candidates(SIMMONS_POOL_QUERY))
+                ext, _log = _simmons_topic_filter(ext, body_check=False)
+                have = {x["link"] for x in wide}
+                wide += [x for x in ext if x["link"] not in have]
+            except Exception as e:  # noqa: BLE001
+                print("[simmons_news] 풀 확대 검색 실패: %s" % e)
+            wide.sort(key=lambda x: str(x.get("date") or ""), reverse=True)
+            groups = _cluster_articles(wide[:60])
+            new = [sorted(g["items"], key=lambda x: (-_date_ord(x.get("date")), len(x["title"])))[0]
+                   for g in groups]
+            need = [it for it in new if not it.get("image")]
+            # 최대 120초만 기다린다(사진이 안 받아지는 기사가 많아도 수집 전체가 늘어지지 않게)
+            ex = concurrent.futures.ThreadPoolExecutor(max_workers=8)
+            futs = {ex.submit(_simmons_thumb, it["link"]): it for it in need}
+            done, _ = concurrent.futures.wait(futs, timeout=120)
+            ex.shutdown(wait=False, cancel_futures=True)
+            for f in done:
+                if not f.exception() and f.result():
+                    futs[f]["image"] = f.result()
+            print("[simmons_news] 풀 사진: %d건 시도 → 응답 %d건 → 사진 %d건"
+                  % (len(need), len(done), sum(1 for f in done if not f.exception() and f.result())))
+        except Exception as e:  # noqa: BLE001
+            print("[simmons_news] 풀 사진 수집 실패(저장된 풀만 사용): %s" % e)
+    today, out = datetime.date.today(), []
+    seen_l, seen_k, seen_i = set(), set(), set()
+    for it in list(chosen) + new + list(prev):
+        img, link = it.get("image"), it.get("link")
+        a = _days_ago(it, today)
+        if not img or not link or a is None or a > SIMMONS_POOL_DAYS:
+            continue
+        k, im = _norm_title(it["title"], it.get("source"))[1], _img_norm(img)
+        if link in seen_l or k in seen_k or im in seen_i:
+            continue
+        seen_l.add(link); seen_k.add(k); seen_i.add(im)
+        out.append({"title": it["title"], "link": link, "source": it.get("source"),
+                    "date": it.get("date"), "image": img})
+    out.sort(key=lambda x: str(x.get("date") or ""), reverse=True)
+    print("[simmons_news] 회전 풀 %d건(새로 %d + 저장분 %d 합침)" % (len(out[:SIMMONS_POOL_MAX]), len(new), len(prev)))
+    return out[:SIMMONS_POOL_MAX]
+
+
 def update_simmons_news():
     """정밀 쿼리 수집 → 관련성 필터 → 제목 유사도 중복 제거(매체 다양성) → 최신순 6건.
        필터/중복제거 후 부족하면 단계적 완화. 검증 로그는 서버 콘솔에 출력."""
@@ -1036,7 +1098,7 @@ def update_simmons_news():
     for x in items:
         a = _days_ago(x, _today)
         print("  - %s (%s일 전) %s" % (x["date"], a if a is not None else "?", x["title"]))
-    return {"status": "ok", "items": items}
+    return {"status": "ok", "items": items, "pool": _simmons_pool(topic_kept, chosen)}
 
 
 def _fmt_pubdate(s):
