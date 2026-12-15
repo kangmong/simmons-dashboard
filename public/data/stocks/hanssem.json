@@ -4,13 +4,11 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-12T09:25:09+09:00",
+ "generatedAt": "2026-12-15T12:30:37+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-11", 46300.0, 46550.0, 45450.0, 46200.0, 48415],
-   ["2025-12-12", 46450.0, 46750.0, 46050.0, 46700.0, 20151],
    ["2025-12-15", 46700.0, 46800.0, 46200.0, 46250.0, 28926],
    ["2025-12-16", 46500.0, 46500.0, 45550.0, 46000.0, 35100],
    ["2025-12-17", 46200.0, 46350.0, 45700.0, 46150.0, 28696],
@@ -253,10 +251,12 @@
    ["2026-12-08", 30150.0, 30650.0, 29800.0, 30500.0, 14257],
    ["2026-12-09", 30450.0, 30850.0, 30100.0, 30800.0, 16279],
    ["2026-12-10", 30350.0, 31000.0, 29600.0, 30300.0, 271462],
-   ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 57353]
+   ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 57353],
+   ["2026-12-14", 29500.0, 29500.0, 28950.0, 29050.0, 16037],
+   ["2026-12-15", 29100.0, 29100.0, 28300.0, 28400.0, 13826]
   ],
   "1wk": [
-   ["2021-12-12", 94000.0, 106000.0, 89800.0, 103000.0, 1123407],
+   ["2021-12-12", 92200.0, 106000.0, 91200.0, 103000.0, 833783],
    ["2021-12-19", 103500.0, 106000.0, 94900.0, 97700.0, 970203],
    ["2021-12-26", 98100.0, 98300.0, 90300.0, 92600.0, 653323],
    ["2022-01-02", 92300.0, 94400.0, 86600.0, 89000.0, 602011],
@@ -517,7 +517,8 @@
    ["2026-11-22", 31200.0, 32000.0, 29300.0, 30400.0, 102607],
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
    ["2026-12-06", 30000.0, 31000.0, 28600.0, 29200.0, 376147],
-   ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 58898]
+   ["2026-12-13", 29500.0, 29500.0, 28950.0, 29050.0, 16037],
+   ["2026-12-15", 29100.0, 29100.0, 28300.0, 28400.0, 13826]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -639,8 +640,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 31000.0, 29150.0, 30300.0, 419708],
-   ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 58898]
+   ["2026-11-30", 30250.0, 31000.0, 28600.0, 29200.0, 477061],
+   ["2026-12-15", 29100.0, 29100.0, 28300.0, 28400.0, 13826]
   ]
  },
  "candleFormat": [
@@ -681,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 29200.0,
-  "prev": 30299.8859,
-  "change": -1099.8859,
-  "changePct": -3.63,
-  "changePctMeta": -3.63,
-  "changePctSeries": -3.6304,
-  "asOf": "2026-12-11 06:30"
+  "now": 28400.0,
+  "prev": 29051.0337,
+  "change": -651.0337,
+  "changePct": -2.241,
+  "changePctMeta": -2.241,
+  "changePctSeries": -2.2375,
+  "asOf": "2026-12-15 03:10"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -705,19 +706,19 @@
    "ceo": "Eugene  Kim (Chief Executive Officer)"
   },
   "summaryBar": {
-   "dayLow": 28600.0,
-   "dayHigh": 30000.0,
+   "dayLow": 28300.0,
+   "dayHigh": 29100.0,
    "week52Low": 28300.0,
    "week52High": 54800.0,
-   "marketCap": 479648612352.0,
-   "volume": 58898,
-   "avgVolume": 35961,
-   "avgVolume10": 45611
+   "marketCap": 466507530240.0,
+   "volume": 13826,
+   "avgVolume": 36183,
+   "avgVolume10": 49309
   },
   "valuation": {
-   "forwardPE": 19.265806,
-   "psr": 0.30463,
-   "dividendYield": 0.198,
+   "forwardPE": 18.737976,
+   "psr": 0.296284,
+   "dividendYield": 0.2055,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
    "beta": 0.8,
@@ -725,38 +726,38 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.351178,
-   "ma50": 36361.0
+   "change52w": -0.371892,
+   "ma50": 35965.0
   },
   "holding": {
-   "heldInstitutions": 0.15533,
+   "heldInstitutions": 0.1554,
    "heldInsiders": 0.35727
   }
  },
  "news": [
   {
+   "title": "KB증권 \"한샘 목표주가 하향, 소비 위축·주택시장 침체에 단기 실적 부담 이어질 것\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tbklnT1VkN0EzaXRKZjBNbUh4ZldmeS13My1mRkc2SUxfNDlhNmNIMmh2TXo2MVU3NGFlZlVZS1hsb0xLMnlVSk81cHZQZ3NHY2puWXhmeWI3VTVRZHNmaUJ2TWwySTJ0b1ZEMmJGbENObDQ?oc=5",
+   "media": "비즈니스포스트",
+   "published": "Tue, 15 Dec 2026 01:40:09 GMT"
+  },
+  {
+   "title": "한샘, '지역사회공헌 인정제' 6년 연속 선정",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcXg1NVpoNUZJbDRZMGJuR2dCSHVpbGl3ZHZyajR1dnFJVWFLXzRwM1M3bjE4YVZlcmZrblQ0SmMyUEQybjhDNXpDQTRkWDlIblg5UGpUSlJfbkhm?oc=5",
+   "media": "뉴스핌",
+   "published": "Tue, 15 Dec 2026 00:34:00 GMT"
+  },
+  {
+   "title": "“반등장에 또 혼자 삽질”…코스피 22% 뛸 때 37% 빠진 한샘[종목e슈]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHdjY3VSTTNSMmxYYV9rWkRtY1BNUXJwQWNoUjZwQnZZNUFBWW52WHM1QktWeU54STQ2d0hUa0QtMjhtUVZrZUJNc21mUV9vS0w1b2tRSXpkUUdwYXZmRzBMN1RCcmNrOTFsSTZfb01uTldoMDl4NzYtVmRoM2FJQw?oc=5",
+   "media": "이데일리",
+   "published": "Mon, 14 Dec 2026 15:00:03 GMT"
+  },
+  {
    "title": "한샘·에이블씨엔씨 주가 부진…IMM PE 차입 인수 '부담' 커져",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZkdJTHFrLUV1Q1VTYk9jb3M3enFBSDlWeVcwbnBOaXFQWHJwNG1wWHZwaEFKX2xuOHFtZ1B5eGsyUXNlclZMVFZXc0FlOTJ4VmVUS1JfTkJnR0FEWm1kWmpYLTFJQXgt0gFuQVVfeXFMT0o3TlU4MndCZjR5NXc5OHJ5anh2U0g4S0REd1JlV09MRjJGcndVbnJzMzhNLW5LNlV2V3ZGclB0YUtUdk9CSEYwelo5dF81V3dUc3lmSGM0WHZjWG8xWUJObjd4TzlCVnpVSTM0aWc?oc=5",
    "media": "머니투데이",
    "published": "Wed, 09 Dec 2026 07:55:34 GMT"
-  },
-  {
-   "title": "[기자의눈] 한샘 영업현금의 9배 주주환원에 투입, 김유진 기업가치 회복의 답은 본업 잊었나",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOQm9oZWJMNGFkRWR0RWcxeEV4V0FBQ3FEOFlrcWJFdkR2UUJDd0YzVUdZZldEcl93cjZmbGFnVTI4QTZqVTFvamFFd2tNT3RzcHZSNEpUWFUtQUhNMDJ0NFVxV1pvU2Foci1YQUlYbXA2VDQ?oc=5",
-   "media": "비즈니스포스트",
-   "published": "Wed, 09 Dec 2026 01:36:29 GMT"
-  },
-  {
-   "title": "한샘, 신제품 창호 '맥시스' 출시...고효율 단열·기밀 설계",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kU3U4VVBHWUUzTUVoMmxnOENvRndPa3BOX2ZWVkhkWkJ6NHFLWlJPQVVoUUszdms0dVB1bnYtWHIwLVVJVEtkLUxRUER6WGQtcERyS1VQOWk4UkZz?oc=5",
-   "media": "뉴스핌",
-   "published": "Thu, 10 Dec 2026 00:11:00 GMT"
-  },
-  {
-   "title": "[애널리스트 뷰] 한샘 주가에 얽힌 자사주 셈법",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1peVBwbEpaYzJ3ZUZEZTBtdmcySVNFSzZqTTBLSHVpQzFPdjhVOHhMeHZySlhHRmpqYWtvSnFDa2Uwc29pU1lLanZWMFVuY2dtRU05Mnk2X25aMFFsZFEw?oc=5",
-   "media": "스마트투데이",
-   "published": "Tue, 18 Aug 2026 07:00:00 GMT"
   }
  ]
 }
