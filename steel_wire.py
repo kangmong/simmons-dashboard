@@ -3,16 +3,18 @@
 
 경강선만의 공개 시세는 없다(제조사 단가는 비공개). 그래서 가까운 두 가지를 함께 보여 준다.
   A) 미국 생산자물가지수 PPI(BLS 공개 API v1, 키 불필요) — 강선·탄소강선·와이어 스프링 3종
-  B) 한국 관세 분류 HS 7217(철·비합금강 선) 수출·수입 단가 — UN Comtrade 공개 미리보기 API(키 불필요)
-     단가 = 금액 ÷ 순중량(US$/톤). 값을 만들지 않고 받은 합계에서 계산만 한다.
+  B) 한국 HS 7217(철·비합금강 선) 수출·수입 단가 — 한국무역협회 K-stat(관세청 통관 기준, 키 불필요)
+     단가 = 금액 ÷ 중량(US$/톤). 값을 만들지 않고 받은 합계에서 계산만 한다.
+     (UN Comtrade 는 한국 월별 자료가 1년 가까이 늦게 올라와 쓰지 않는다.)
 
 방어 규칙: 둘 다 못 받으면 기존 파일을 건드리지 않고 exit 1. 한쪽만 실패하면 그쪽은
-기존 값을 그대로 둔다. Comtrade 는 증분 수집(저장된 달은 다시 받지 않고 최근 3개월만 재확인).
+기존 값을 그대로 둔다. K-stat 은 증분 수집(저장된 달은 다시 받지 않고 최근 3개월만 재확인).
 """
 import datetime
 import io
 import json
 import os
+import re
 import sys
 import time
 
@@ -26,10 +28,11 @@ BLS_SERIES = [
     ("WPU108904", "와이어 스프링(Wire Springs) PPI"),
 ]
 BLS_START = 2019
-CT_URL = "https://comtradeapi.un.org/public/v1/preview/C/M/HS"
+KSTAT_PAGE = "https://stat.kita.net/stat/kts/pum/ItemImpExpList.screen"
+KSTAT_URL = "https://stat.kita.net/stat/kts/pum/ItemImpExpListWorker.screen"
 CT_START = (2024, 1)        # 첫 수집 시작 달
-CT_FLOWS = [("X", "수출 단가"), ("M", "수입 단가")]
 HS = "7217"
+FLOWS = [("X", "수출 단가", 4), ("M", "수입 단가", 6)]   # K-stat 결과 열 번호
 UA = {"User-Agent": "Mozilla/5.0"}
 
 
@@ -64,72 +67,79 @@ def fetch_bls(prev):
     return out
 
 
-def _ct_month(flow, ym):
-    """한 달 합계 → {'month','usd','kg','price'} | None(미발표). 한도(429)면 쉬었다 재시도."""
-    p = {"reporterCode": 410, "period": ym.replace("-", ""), "partnerCode": 0, "cmdCode": HS,
-         "flowCode": flow, "partner2Code": 0, "customsCode": "C00", "motCode": 0}
-    for _ in range(6):
-        r = requests.get(CT_URL, params=p, headers=UA, timeout=40)
-        if r.status_code == 429:
-            time.sleep(4)
+_KS = {}
+
+
+def _ks_session():
+    if "s" not in _KS:
+        ses = requests.Session()
+        ses.headers["User-Agent"] = UA["User-Agent"]
+        ses.get(KSTAT_PAGE, timeout=30)
+        _KS["s"] = ses
+    return _KS["s"]
+
+
+def _ks_row(field, y, m):
+    """K-stat 품목 수출입 조회(HS 4단위 7217) → 결과 행의 열 목록 | None"""
+    d = {"event_udap": "Search", "searchType": "SHEET", "pageNum": "1", "viewType": "SHEET",
+         "s_cond_gb": "HS", "s_cond_unit": "4", "s_cond_unit_num": HS, "p_cond_unit": "4",
+         "s_trade_gb": "s_trade", "s_year": str(y), "s_month": "%02d" % m, "s_field": field,
+         "s_monthsum_gb": "1", "s_measure": "1", "s_sort": "THIS_EXP_AMT", "s_sort_val": "DESC",
+         "s_language": "kor_name", "listCount": "50", "HS_YN": "Y", "ITEM_YN": "Y", "MTI_YN": "Y",
+         "SITC_YN": "Y", "stat_yn": "Y", "CTR_GB": "KTS", "menu_gb": "0",
+         "s_url": "/stat/kts/pum/ItemImpExpList"}
+    r = _ks_session().post(KSTAT_URL, data=d, timeout=40,
+                           headers={"Referer": KSTAT_PAGE, "X-Requested-With": "XMLHttpRequest"})
+    r.raise_for_status()
+    for tr in re.findall(r"<TR>(.*?)</TR>", r.text, re.S):
+        tds = re.findall(r"<TD>(?:<!\[CDATA\[(.*?)\]\]>)?</TD>", tr)
+        if len(tds) > 6 and tds[1] == HS:
+            return tds
+    return None
+
+
+def _ks_month(ym):
+    """한 달 → {flow: {'month','usd','kg','price'}} | None(아직 미공표: 금액 0)"""
+    y, m = int(ym[:4]), int(ym[5:])
+    a, w = _ks_row("AMT", y, m), _ks_row("WGT", y, m)
+    if not a or not w:
+        return None
+    out = {}
+    for flow, _, col in FLOWS:
+        usd, kg = float(a[col] or 0), float(w[col] or 0)
+        if usd <= 0:
             continue
-        r.raise_for_status()
-        data = r.json().get("data") or []
-        if not data:
-            return None
-        d = data[0]
-        usd, kg = d.get("primaryValue"), d.get("netWgt") or d.get("qty")
-        if not usd:
-            return None
-        if not kg:      # 금액만 보고되고 중량이 비어 있는 달 → 단가는 계산 불가(값을 만들지 않는다)
-            return {"month": ym, "usd": round(usd), "kg": None, "price": None}
-        return {"month": ym, "usd": round(usd), "kg": round(kg), "price": round(usd / kg * 1000, 1)}
-    raise RuntimeError("Comtrade 한도 초과(429) 반복")
+        out[flow] = {"month": ym, "usd": round(usd), "kg": round(kg) if kg > 0 else None,
+                     "price": round(usd / kg * 1000, 1) if kg > 0 else None}
+    return out or None
 
 
 def fetch_kr(prev_flows):
     today = datetime.date.today()
     last_ok = (today.year, today.month - 1) if today.month > 1 else (today.year - 1, 12)
-    out = []
-    for flow, name in CT_FLOWS:
-        rows = {r["month"]: r for r in (prev_flows.get(flow) or [])}
-        stored = sorted(rows)
-        y, m = CT_START
-        n = 0
-        # 한국 월별 자료는 공개가 거의 1년 늦다 → 저장된 마지막 달 뒤로는 3개월만 살핀다
-        # (헛호출을 줄여 무료 미리보기 API 의 일일 한도(Quota)를 아낀다)
-        end = last_ok
-        if stored:
-            ey, em = int(stored[-1][:4]), int(stored[-1][5:]) + 3
-            if em > 12:
-                ey, em = ey + 1, em - 12
-            end = min(last_ok, (ey, em))
-        while (y, m) <= end:
-            ym = _ym(y, m)
-            # 이미 받은 달은 건너뛴다(마지막 3개월만 개정 반영차 다시 확인)
-            if ym in rows and rows[ym].get("kg") is not None and ym < (stored[-3] if len(stored) >= 3 else ""):
-                pass
-            else:
-                tries = 1
-                row = None
-                for k in range(tries):
-                    try:
-                        row = _ct_month(flow, ym)
-                    except Exception as e:  # noqa: BLE001
-                        print("[steel_wire] %s %s 실패: %s" % (flow, ym, str(e)[:80]))
-                    if row:
-                        break
-                    time.sleep(4)
-                if row:
-                    rows[ym] = row
-                    n += 1
-                time.sleep(3.2)           # 미리보기 API 속도 제한
-            m += 1
-            if m > 12:
-                y, m = y + 1, 1
-        print("[steel_wire] 한국 %s: 새로 받은 %d개월 · 보관 %d개월" % (flow, n, len(rows)))
-        out.append({"flow": flow, "name": name, "rows": [rows[k] for k in sorted(rows)]})
-    return out
+    rows = {f: {r["month"]: r for r in (prev_flows.get(f) or [])} for f, _, _ in FLOWS}
+    stored = sorted(set().union(*[set(v) for v in rows.values()]))
+    y, m = CT_START
+    n = 0
+    while (y, m) <= last_ok:
+        ym = _ym(y, m)
+        keep = ym in stored and ym < (stored[-3] if len(stored) >= 3 else "")
+        if not keep:
+            try:
+                got = _ks_month(ym)
+            except Exception as e:  # noqa: BLE001
+                print("[steel_wire] K-stat %s 실패: %s" % (ym, str(e)[:80]))
+                got = None
+            if got:
+                for f, r in got.items():
+                    rows[f][ym] = r
+                n += 1
+            time.sleep(1.0)
+        m += 1
+        if m > 12:
+            y, m = y + 1, 1
+    print("[steel_wire] 한국(K-stat): 새로 받은 %d개월 · 보관 %d개월" % (n, len(rows["X"])))
+    return [{"flow": f, "name": nm, "rows": [rows[f][k] for k in sorted(rows[f])]} for f, nm, _ in FLOWS]
 
 
 def main():
@@ -146,20 +156,21 @@ def main():
     except Exception as e:  # noqa: BLE001
         errs.append("BLS: %s" % str(e)[:100])
     try:
-        pf = {f["flow"]: f["rows"] for f in (prev.get("kr") or [])}
+        # 예전(Comtrade) 값은 출처가 달라 이어 쓰지 않는다
+        pf = {f["flow"]: f["rows"] for f in (prev.get("kr") or [])} if prev.get("krSource") == "K-stat" else {}
         kr = fetch_kr(pf)
         if not any(f["rows"] for f in kr):
             raise RuntimeError("관측치 없음")
     except Exception as e:  # noqa: BLE001
-        errs.append("Comtrade: %s" % str(e)[:100])
-        kr = prev.get("kr")
+        errs.append("K-stat: %s" % str(e)[:100])
+        kr = prev.get("kr") if prev.get("krSource") == "K-stat" else None
     if errs:
         print("[steel_wire] 일부 실패: " + " / ".join(errs))
     if not bls and not kr:
         print("[steel_wire] 둘 다 실패 — 기존 파일 유지")
         return 1
     payload = {"status": "ok", "updatedAt": datetime.date.today().isoformat(),
-               "bls": bls, "kr": kr, "errors": errs}
+               "bls": bls, "kr": kr, "krSource": "K-stat", "errors": errs}
     tmp = OUT + ".tmp"
     with io.open(tmp, "w", encoding="utf-8", newline="") as f:
         f.write(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))

@@ -4745,7 +4745,7 @@ function mtTreePick(id) {
 
 /* ── 경강선(스프링 선재) 시황 참고 ───────────────────────────────────────
    경강선만의 공개 시세는 없다(제조사 단가 비공개). 가까운 공개 지표 둘을 함께 보여 준다.
-     · 한국 HS 7217(철·비합금강 선) 수출·수입 단가 — UN Comtrade (US$/톤 = 금액÷중량)
+     · 한국 HS 7217(철·비합금강 선) 수출·수입 단가 — 한국무역협회 K-stat (US$/톤 = 금액÷중량)
      · 미국 생산자물가지수(PPI) 강선·탄소강선·와이어 스프링 — BLS
    데이터: public/data/steel-wire.json (steel_wire.py 가 수집). 값은 받은 것에서 계산만 한다. */
 const SW_DATA_URL = 'public/data/steel-wire.json';
@@ -4872,21 +4872,13 @@ function swTable(series, dec, key) {
     + '<div class="sw-hint">이름을 누르면 그 선만 표시됩니다. 다시 누르면 전체로 돌아갑니다.</div>';
 }
 
-/** 한국 단가 출처 줄 — 수출·수입 각각 Comtrade+ 화면 링크와, 값을 바로 확인할 수 있는 원본 JSON(기준월) 링크 */
+/** 한국 단가 출처 줄 — 한국무역협회 K-stat(관세청 통관 기준) 품목 수출입 화면. 같은 조건으로 조회하면 값이 맞는지 대조할 수 있다. */
 function swKrSrc() {
-  const a = (u, t) => `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`;
-  const parts = ((_swData && _swData.kr) || []).map((f) => {
-    const last = (f.rows || []).filter((r) => r.price != null).slice(-1)[0];
-    if (!last) return '';
-    const flow = f.flow, ym = last.month.replace('-', '');
-    const ui = 'https://comtradeplus.un.org/TradeFlow?Frequency=M&Flows=' + flow + '&CommodityCodes=7217&Partners=0&Reporters=410&period='
-      + last.month.slice(0, 4) + '&AggregateBy=none&BreakdownMode=plus';
-    const api = 'https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=410&period=' + ym + '&partnerCode=0&cmdCode=7217&flowCode=' + flow
-      + '&partner2Code=0&customsCode=C00&motCode=0';
-    return (flow === 'X' ? '수출' : '수입') + ' ' + a(ui, 'Comtrade 화면') + ' · ' + a(api, last.month + ' 원본값(JSON)');
-  }).filter(Boolean);
-  return '출처: UN Comtrade · 보고국 대한민국 · HS 7217 · 월별 · 단가 = 금액(primaryValue) ÷ 순중량(netWgt) × 1,000 — ' + parts.join(' / ')
-    + ' (원본값(JSON)을 열면 그 달 금액·중량이 그대로 보입니다)';
+  const last = ((_swData && _swData.kr && _swData.kr[0] && _swData.kr[0].rows) || []).slice(-1)[0];
+  return '출처: <a href="https://stat.kita.net/stat/kts/pum/ItemImpExpList.screen" target="_blank" rel="noopener noreferrer">한국무역협회 K-stat 무역통계</a>'
+    + '(관세청 통관 기준) · 품목 HS 7217 · 월별 · 단가 = 금액 ÷ 중량(kg) × 1,000'
+    + ' — 대조 방법: 위 화면에서 품목 HSK·4단위·시작코드 7217, 년·월 선택, 금액 / 중량을 각각 조회'
+    + (last ? ' (최근 ' + last.month + ' 수출 금액 US$ ' + last.usd.toLocaleString('en-US') + ' · 중량 ' + (last.kg != null ? last.kg.toLocaleString('en-US') + 'kg' : '-') + ')' : '');
 }
 
 function renderSteelWireHtml() {
