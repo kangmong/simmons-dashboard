@@ -4874,7 +4874,7 @@ function mtTreeDefs() {
       sub: sub(opHeroDay()), render: renderOilProductHtml },
     { id: 'kp', label: (_kpIns && _kpIns.hero && _kpIns.hero.title) || '일일 국제원자재가격 (KOIMA)',
       icon: 'hero:drum', img: 'public/banners/koima.png', sub: sub(kpHeroDay()), render: renderKoimaPriceHtml },
-    { id: 'wire', label: '경강선(스프링 선재) 시황 참고', icon: 'hero:drum',
+    { id: 'wire', label: '경강선(스프링 선재) 시황 참고', icon: 'hero:drum', img: 'public/banners/wire.png',
       sub: sub(swHeroDay()), render: renderSteelWireHtml },
   ];
   return [{ g: MT_TREE_ROOT, label: '원자재 동향', hint: items.length + '개 항목', items }];
