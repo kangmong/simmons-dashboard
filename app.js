@@ -4768,8 +4768,13 @@ function swSeries() {
   const d = _swData;
   if (!d || d.error) return { kr: [], us: [] };
   return {
-    kr: (d.kr || []).map((f) => ({ name: f.name, map: Object.fromEntries((f.rows || []).map((r) => [r.month, r.price])) })),
-    us: (d.bls || []).map((s) => ({ name: s.name, map: Object.fromEntries(s.months.map((m) => [m.month, m.value])) })),
+    kr: (d.kr || []).map((f) => ({
+      name: f.name,
+      map: Object.fromEntries((f.rows || []).filter((r) => r.price != null).map((r) => [r.month, r.price])),
+      // 금액은 있으나 중량이 비어 단가를 못 만드는 달
+      miss: Object.fromEntries((f.rows || []).filter((r) => r.price == null).map((r) => [r.month, 1])),
+    })),
+    us: (d.bls || []).map((s) => ({ name: s.name, map: Object.fromEntries(s.months.map((m) => [m.month, m.value])), miss: {} })),
   };
 }
 
@@ -4779,9 +4784,10 @@ function swHeroDay() {
   return all.length ? all.sort().slice(-1)[0] : '';
 }
 
-/** 월별 선그래프(SVG) — 값이 없는 달은 선을 끊는다. 점에 마우스를 올리면 값이 뜬다. */
+/** 월별 선그래프(SVG). 점·칸에 마우스를 올리면 그 달의 값이 바로 뜬다(CSS 만 사용).
+    값이 없는 달은 실선을 끊고 앞뒤 점을 옅은 점선으로 잇는다. */
 function swChart(series, dec) {
-  const months = Array.from(new Set(series.flatMap((s) => Object.keys(s.map)))).sort();
+  const months = Array.from(new Set(series.flatMap((s) => Object.keys(s.map).concat(Object.keys(s.miss || {}))))).sort();
   const n = months.length;
   if (n < 2) return '<div class="chart-empty">표시할 데이터가 없습니다.</div>';
   const vals = series.flatMap((s) => Object.values(s.map));
@@ -4802,18 +4808,39 @@ function swChart(series, dec) {
   }).join('');
   const lines = series.map((s, k) => {
     const c = SW_COLORS[k % SW_COLORS.length];
-    let d = '', pen = false;
-    const dots = [];
+    let solid = '', dash = '', pen = false, last = -1;
     months.forEach((m, i) => {
       const v = s.map[m];
       if (v == null) { pen = false; return; }
-      d += (pen ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1) + ' ';
-      pen = true;
-      dots.push(`<circle cx="${X(i).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="${n > 40 ? 2 : 3}" fill="${c}"><title>${escapeHtml(s.name)} · ${m} · ${fmt(v)}</title></circle>`);
+      if (last >= 0 && i - last > 1) dash += `M${X(last).toFixed(1)} ${Y(s.map[months[last]]).toFixed(1)}L${X(i).toFixed(1)} ${Y(v).toFixed(1)} `;
+      solid += (pen ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1) + ' ';
+      pen = true; last = i;
     });
-    return `<path d="${d}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>${dots.join('')}`;
+    const r = n > 40 ? 2 : 3;
+    const dots = months.map((m, i) => (s.map[m] == null ? '' : `<circle cx="${X(i).toFixed(1)}" cy="${Y(s.map[m]).toFixed(1)}" r="${r}" fill="${c}"/>`)).join('');
+    return `<path d="${dash}" fill="none" stroke="${c}" stroke-width="1.5" stroke-dasharray="4 4" opacity=".45"/>`
+      + `<path d="${solid}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>${dots}`;
   }).join('');
-  return `<svg viewBox="0 0 ${W} ${H}" class="sw-chart" role="img">${grid}${ticks}${lines}</svg>`;
+  // 달마다 투명한 칸 + 그 달의 값 말풍선(마우스를 올리면 보인다)
+  const cw = pw / (n - 1);
+  const cols = months.map((m, i) => {
+    const rows = series.map((s, k) => {
+      const v = s.map[m];
+      return { c: SW_COLORS[k % SW_COLORS.length], t: s.name + '  ' + (v != null ? fmt(v) : (s.miss && s.miss[m] ? '단가 계산 불가(중량 자료 없음)' : '자료 없음')) };
+    });
+    const tw = (t) => Array.from(t).reduce((a, ch) => a + (ch.charCodeAt(0) > 255 ? 11.5 : 6.6), 0);
+    const bw = Math.max(tw(m), ...rows.map((r) => tw(r.t) + 16)) + 16, bh = 24 + rows.length * 18;
+    let bx = X(i) + 10; if (bx + bw > W - 4) bx = X(i) - 10 - bw;
+    const by = Math.max(2, T + 4);
+    const txt = rows.map((r, j) => `<circle cx="${(bx + 12).toFixed(1)}" cy="${by + 36 + j * 18 - 4}" r="4" fill="${r.c}"/>`
+      + `<text x="${(bx + 22).toFixed(1)}" y="${by + 36 + j * 18}" font-size="12" fill="var(--ink)">${escapeHtml(r.t)}</text>`).join('');
+    const dotsHi = series.map((s, k) => (s.map[m] == null ? '' : `<circle cx="${X(i).toFixed(1)}" cy="${Y(s.map[m]).toFixed(1)}" r="5.5" fill="#fff" stroke="${SW_COLORS[k % SW_COLORS.length]}" stroke-width="2.5"/>`)).join('');
+    return `<g class="sw-col"><rect class="sw-hit" x="${(X(i) - cw / 2).toFixed(1)}" y="${T}" width="${cw.toFixed(1)}" height="${ph}"/>`
+      + `<g class="sw-pop"><line x1="${X(i).toFixed(1)}" y1="${T}" x2="${X(i).toFixed(1)}" y2="${T + ph}" stroke="var(--muted)" stroke-dasharray="3 3"/>${dotsHi}`
+      + `<rect x="${bx.toFixed(1)}" y="${by}" width="${bw.toFixed(1)}" height="${bh}" rx="6" fill="var(--card)" stroke="var(--line)"/>`
+      + `<text x="${(bx + 10).toFixed(1)}" y="${by + 17}" font-size="12" font-weight="800" fill="var(--ink)">${m}</text>${txt}</g></g>`;
+  }).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" class="sw-chart" role="img">${grid}${ticks}${lines}${cols}</svg>`;
 }
 
 /** 범례 겸 최근값 표 — 최근값·전월 대비·전년 동월 대비(받은 값에서 계산) */
@@ -4845,15 +4872,19 @@ function renderSteelWireHtml() {
     return `<div class="viz-root viz-figure sw-figure">${head}<div class="chart-empty">데이터를 불러오지 못했습니다 (${escapeHtml(_swData.error)})</div></div>`;
   }
   const { kr, us } = swSeries();
-  const sec = (title, unit, ser, dec) => (ser.length && ser.some((s) => Object.keys(s.map).length > 1))
+  const sec = (title, unit, src, ser, dec) => (ser.length && ser.some((s) => Object.keys(s.map).length > 1))
     ? `<section class="sw-sec"><div class="sm-h">${title}<span class="sm-h__u">(단위: ${unit})</span></div>`
-      + swChart(ser, dec) + swTable(ser, dec) + '</section>'
+      + `<div class="sw-src">${src}</div>` + swChart(ser, dec) + swTable(ser, dec) + '</section>'
     : `<section class="sw-sec"><div class="sm-h">${title}</div><div class="chart-empty">이번 수집에서 데이터를 받지 못했습니다</div></section>`;
   const foot = '※ 경강선(피아노선) 자체의 가격이 아닌 참고 지표입니다. 한국 단가는 철·비합금강 선 전체(HS 7217)의 수출입 평균이라 제품 구성에 따라 움직이고, '
-    + '공개가 많이 늦어 최근 1년 안팎 전 달까지만 반영됩니다(기준월은 표에 표시). 미국 PPI는 미국 내 생산자 가격이며 최근 몇 달 값은 잠정치입니다.';
+    + '공개가 많이 늦어 최근 1년 안팎 전 달까지만 반영됩니다 (기준월은 표에 표시). 점선은 그 달 단가를 만들 수 없어 앞뒤를 이은 구간입니다(UN Comtrade에 금액만 있고 중량이 비어 있는 달). 미국 PPI는 미국 내 생산자 가격이며 최근 몇 달 값은 잠정치입니다.';
   return `<div class="viz-root viz-figure sw-figure">${head}`
-    + sec('한국 수출·수입 단가 — 철·비합금강 선(HS 7217)', 'US$/톤', kr, 0)
-    + sec('미국 생산자물가지수(PPI) — 강선·탄소강선·와이어 스프링', '지수, 기준월=100 (시리즈별 상이)', us, 1)
+    + sec('한국 수출·수입 단가 — 철·비합금강 선(HS 7217)', 'US$/톤',
+      '출처: <a href="https://comtradeplus.un.org/" target="_blank" rel="noopener noreferrer">UN Comtrade</a> · 보고국 대한민국 · HS 7217 · 월별 · 전 세계 대상 합계 · 단가 = 금액 ÷ 순중량 (원본 확인: Trade Data → Reporter: Korea, Rep. of / Commodity: 7217 / Monthly)', kr, 0)
+    + sec('미국 생산자물가지수(PPI) — 강선·탄소강선·와이어 스프링', '지수, 기준월=100 (시리즈별 상이)',
+      '출처: 미국 노동통계국(BLS) · 시리즈 <a href="https://data.bls.gov/timeseries/WPU101705" target="_blank" rel="noopener noreferrer">WPU101705</a>(강선) · '
+      + '<a href="https://data.bls.gov/timeseries/PCU3312223312225" target="_blank" rel="noopener noreferrer">PCU3312223312225</a>(탄소강선) · '
+      + '<a href="https://data.bls.gov/timeseries/WPU108904" target="_blank" rel="noopener noreferrer">WPU108904</a>(와이어 스프링)', us, 1)
     + `<div class="comp-caption">${gLinkify('출처: UN Comtrade(한국 보고) · 미국 노동통계국(BLS) 시리즈 WPU101705, PCU3312223312225, WPU108904', [
       { text: 'UN Comtrade', url: 'https://comtradeplus.un.org/' },
       { text: 'WPU101705', url: 'https://data.bls.gov/timeseries/WPU101705' },

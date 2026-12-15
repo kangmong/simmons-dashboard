@@ -79,8 +79,10 @@ def _ct_month(flow, ym):
             return None
         d = data[0]
         usd, kg = d.get("primaryValue"), d.get("netWgt") or d.get("qty")
-        if not usd or not kg:
+        if not usd:
             return None
+        if not kg:      # 금액만 보고되고 중량이 비어 있는 달 → 단가는 계산 불가(값을 만들지 않는다)
+            return {"month": ym, "usd": round(usd), "kg": None, "price": None}
         return {"month": ym, "usd": round(usd), "kg": round(kg), "price": round(usd / kg * 1000, 1)}
     raise RuntimeError("Comtrade 한도 초과(429) 반복")
 
@@ -92,28 +94,36 @@ def fetch_kr(prev_flows):
     for flow, name in CT_FLOWS:
         rows = {r["month"]: r for r in (prev_flows.get(flow) or [])}
         stored = sorted(rows)
-        # 저장된 마지막 달의 2개월 전부터 다시 확인(개정 반영) · 처음이면 CT_START 부터
-        if stored:
-            y, m = int(stored[-1][:4]), int(stored[-1][5:])
-            m -= 2
-            while m < 1:
-                y, m = y - 1, m + 12
-            start = (y, m)
-        else:
-            start = CT_START
-        y, m = start
+        y, m = CT_START
         n = 0
-        while (y, m) <= last_ok:
+        # 한국 월별 자료는 공개가 거의 1년 늦다 → 저장된 마지막 달 뒤로는 3개월만 살핀다
+        # (헛호출을 줄여 무료 미리보기 API 의 일일 한도(Quota)를 아낀다)
+        end = last_ok
+        if stored:
+            ey, em = int(stored[-1][:4]), int(stored[-1][5:]) + 3
+            if em > 12:
+                ey, em = ey + 1, em - 12
+            end = min(last_ok, (ey, em))
+        while (y, m) <= end:
             ym = _ym(y, m)
-            try:
-                row = _ct_month(flow, ym)
-            except Exception as e:  # noqa: BLE001
-                print("[steel_wire] %s %s 실패: %s" % (flow, ym, str(e)[:80]))
+            # 이미 받은 달은 건너뛴다(마지막 3개월만 개정 반영차 다시 확인)
+            if ym in rows and rows[ym].get("kg") is not None and ym < (stored[-3] if len(stored) >= 3 else ""):
+                pass
+            else:
+                tries = 1
                 row = None
-            if row:
-                rows[ym] = row
-                n += 1
-            time.sleep(3.2)           # 미리보기 API 속도 제한
+                for k in range(tries):
+                    try:
+                        row = _ct_month(flow, ym)
+                    except Exception as e:  # noqa: BLE001
+                        print("[steel_wire] %s %s 실패: %s" % (flow, ym, str(e)[:80]))
+                    if row:
+                        break
+                    time.sleep(4)
+                if row:
+                    rows[ym] = row
+                    n += 1
+                time.sleep(3.2)           # 미리보기 API 속도 제한
             m += 1
             if m > 12:
                 y, m = y + 1, 1
