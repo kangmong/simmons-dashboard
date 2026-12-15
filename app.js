@@ -4904,8 +4904,6 @@ function renderSteelWireHtml() {
     ? `<section class="sw-sec"><div class="sm-h">${title}<span class="sm-h__u">(단위: ${unit})</span></div>`
       + `<div class="sw-src">${src}</div>` + swChart(shown, dec) + swTable(ser, dec, key) + '</section>'
     : `<section class="sw-sec"><div class="sm-h">${title}</div><div class="chart-empty">이번 수집에서 데이터를 받지 못했습니다</div></section>`; };
-  const foot = '※ 경강선(피아노선) 자체의 가격이 아닌 참고 지표입니다. 한국 단가는 철·비합금강 선 전체(HS 7217)의 수출입 평균이라 제품 구성에 따라 움직이고, '
-    + '공개가 많이 늦어 최근 1년 안팎 전 달까지만 반영됩니다 (기준월은 표에 표시). 점선은 그 달 단가를 만들 수 없어 앞뒤를 이은 구간입니다(UN Comtrade에 금액만 있고 중량이 비어 있는 달). 미국 PPI는 미국 내 생산자 가격이며 최근 몇 달 값은 잠정치입니다.';
   return `<div class="viz-root viz-figure sw-figure">${head}`
     + sec('kr', '한국 수출·수입 단가 — 철·비합금강 선(HS 7217)', 'US$/톤',
 swKrSrc(), kr, 0)
@@ -4913,12 +4911,7 @@ swKrSrc(), kr, 0)
       '출처: 미국 노동통계국(BLS) · 시리즈 <a href="https://data.bls.gov/timeseries/WPU101705" target="_blank" rel="noopener noreferrer">WPU101705</a>(강선) · '
       + '<a href="https://data.bls.gov/timeseries/PCU3312223312225" target="_blank" rel="noopener noreferrer">PCU3312223312225</a>(탄소강선) · '
       + '<a href="https://data.bls.gov/timeseries/WPU108904" target="_blank" rel="noopener noreferrer">WPU108904</a>(와이어 스프링)', us, 1)
-    + `<div class="comp-caption">${gLinkify('출처: UN Comtrade(한국 보고) · 미국 노동통계국(BLS) 시리즈 WPU101705, PCU3312223312225, WPU108904', [
-      { text: 'UN Comtrade', url: 'https://comtradeplus.un.org/' },
-      { text: 'WPU101705', url: 'https://data.bls.gov/timeseries/WPU101705' },
-      { text: 'PCU3312223312225', url: 'https://data.bls.gov/timeseries/PCU3312223312225' },
-      { text: 'WPU108904', url: 'https://data.bls.gov/timeseries/WPU108904' }])}</div>`
-    + `<div class="sw-foot">${escapeHtml(foot)}</div></div>`;
+    + '</div>';
 }
 
 /* 항목 이름은 카드 제목 그대로, 기준일은 카드 배너와 같은 함수에서 읽는다 */
