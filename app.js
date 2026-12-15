@@ -13801,11 +13801,60 @@ const DOM_BRAND_COLORS = {
 };
 
 /** 응답의 domestic 저장 */
+/** 최신 기사(items)와 2023년부터 쌓은 후보 풀(pool)을 합친다(링크 기준 중복 제거, 최신순) */
+function mergeBrandPool(items, pool) {
+  const seen = new Set(), out = [];
+  (items || []).concat(pool || []).forEach((it) => {
+    const k = it && (it.link || it.title);
+    if (!k || seen.has(k)) return;
+    seen.add(k); out.push(it);
+  });
+  return out.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+}
+
+/** 한국 시간 기준 날짜 번호 — 매일 바뀌는 기사 선택의 기준 */
+function brandDay() { return Math.floor((Date.now() + 9 * 3600e3) / 864e5); }
+
+/** 대표 출시 상품 3칸 — 서로 다른 회사 3곳. 오늘은 브랜드 목록의 (날짜×3)번째부터, 브랜드마다 그날의 기사 한 건(사진 있는 것 우선·사진 중복 없음) */
+function dailyFeatured(list, day) {
+  const byB = new Map();
+  list.forEach((it) => { if (it.brand) { if (!byB.has(it.brand)) byB.set(it.brand, []); byB.get(it.brand).push(it); } });
+  const brands = Array.from(byB.keys()).sort();
+  const out = [], imgs = new Set();
+  for (let k = 0; out.length < 3 && k < brands.length; k++) {
+    const arr0 = byB.get(brands[(day * 3 + k) % brands.length]);
+    const arr = arr0.filter((x) => x.image).length ? arr0.filter((x) => x.image) : arr0;
+    for (let j = 0; j < arr.length; j++) {
+      const it = arr[(day + j) % arr.length];
+      if (it.image && imgs.has(it.image)) continue;
+      if (it.image) imgs.add(it.image);
+      out.push(it); break;
+    }
+  }
+  if (out.length < 3) list.forEach((it) => { if (out.length < 3 && out.indexOf(it) < 0) out.push(it); });
+  return out;
+}
+
+/** 기사 목록 — 브랜드를 번갈아 섞은 뒤 날짜마다 다음 n건으로 넘어간다(끝나면 처음부터) */
+function dailyList(list, day, n) {
+  if (list.length <= n) return list;
+  const byB = new Map();
+  list.forEach((it) => { const b = it.brand || ''; if (!byB.has(b)) byB.set(b, []); byB.get(b).push(it); });
+  const lanes = Array.from(byB.keys()).sort().map((b) => byB.get(b));
+  const mix = [];
+  for (let i = 0; mix.length < list.length; i++) lanes.forEach((l) => { if (i < l.length) mix.push(l[i]); });
+  const start = (day * n) % mix.length;
+  const pick = [];
+  for (let i = 0; i < n; i++) pick.push(mix[(start + i) % mix.length]);
+  return pick.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+}
+let _brandAll = { kor: false, glo: false };   // true 면 오늘의 기사 대신 전체 목록
+
 function applyDomesticUpdate(data) {
   const dm = data && data.sections && data.sections.domestic;
   if (!dm) return;
   if (dm.status === 'error') { _domestic = null; _domesticFeatured = null; console.warn('[update] domestic error:', dm.reason); }
-  else { _domestic = dm.items || []; _domesticFeatured = (dm.featured && dm.featured.length) ? dm.featured : _domestic.slice(0, 3); }
+  else { _domestic = mergeBrandPool(dm.items, dm.pool); _domesticFeatured = (dm.featured && dm.featured.length) ? dm.featured : _domestic.slice(0, 3); }
   renderBrands();
 }
 
@@ -13814,7 +13863,7 @@ function applyGlobalBrandsUpdate(data) {
   const gb = data && data.sections && data.sections.global_brands;
   if (!gb) return;
   if (gb.status === 'error') { _globalBrands = null; _globalFeatured = null; console.warn('[update] global_brands error:', gb.reason); }
-  else { _globalBrands = gb.items || []; _globalFeatured = (gb.featured && gb.featured.length) ? gb.featured : _globalBrands.slice(0, 3); }
+  else { _globalBrands = mergeBrandPool(gb.items, gb.pool); _globalFeatured = (gb.featured && gb.featured.length) ? gb.featured : _globalBrands.slice(0, 3); }
   renderBrands();
 }
 
@@ -14248,6 +14297,8 @@ function wireBrandCats() {
       renderBrands();
       return;
     }
+    const allb = e.target.closest && e.target.closest('.dom-all');
+    if (allb) { _brandAll[allb.dataset.rk] = !_brandAll[allb.dataset.rk]; renderBrands(); return; }
     const b = e.target.closest && e.target.closest('.dom-cat');
     if (!b) return;
     const st = domSt(b.dataset.rk);
@@ -14282,7 +14333,17 @@ function brandGroupHtml(title, tag, items, featured, colors, emptyMsg, catUi) {
     }
   }
 
-  const featList = (feat && feat.length) ? feat : list.slice(0, 3);
+  // 대표 출시 상품: 서로 다른 회사 3곳을 날마다 바꿔 보여 준다(수집기가 준 featured 는 쓰지 않는다)
+  const day = brandDay();
+  const featList = dailyFeatured(list, day);
+  const fk = new Set(featList.map((x) => x.link || x.title));
+  const rest = list.filter((x) => !fk.has(x.link || x.title));
+  const DAILY_N = 12;
+  const all = !!_brandAll[catUi];
+  const shown = (catUi && !all) ? dailyList(rest, day, DAILY_N) : rest;
+  const daily = (catUi && rest.length > DAILY_N)
+    ? `<div class="dom-daily">${all ? `전체 ${rest.length}건 (2023년~)` : `오늘의 기사 ${shown.length}건 · 매일 다른 기사로 바뀝니다 (전체 ${rest.length}건, 2023년~)`}`
+      + ` <button type="button" class="dom-all" data-rk="${catUi}">${all ? '오늘의 기사만 보기' : '전체 보기'}</button></div>` : '';
   // ★ ${nav} 를 head 에 바로 붙인다 — 국외는 nav 가 빈 문자열이라, 줄을 나누면
   //   빈 줄이 하나 끼어 예전 출력과 달라진다(내용은 같아도 그대로 두지 않는다).
   return `<div class="brand-group">
@@ -14290,7 +14351,8 @@ function brandGroupHtml(title, tag, items, featured, colors, emptyMsg, catUi) {
     <div class="dom-feature"><div class="dom-feature__head"><mark class="hl-em">대표 출시 상품</mark></div>
       <div class="dom-feature__grid">${brandFeatureCards(featList, colors)}</div></div>
     <div class="dom-divider"></div>
-    ${brandListItems(list, colors)}
+    ${daily}
+    ${brandListItems(shown, colors)}
   </div>`;
 }
 

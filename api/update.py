@@ -1874,6 +1874,113 @@ def _brand_news(brands, query_fn, hl, gl, featured_brands=None, items_brands=Non
             "featured": [_out(x) for x in featured]}
 
 
+# ── 매일 다른 기사를 보여 주기 위한 후보 풀(2023년~최근) ─────────────────
+# 구글 뉴스는 기간을 주지 않으면 관련도 순 상위만 줘서 최근 기사 위주로 쏠린다.
+# 그래서 연도 구간(after:/before:)으로 나눠 받아 2023년부터 고르게 모은다.
+# ★ 사진 있는 기사만 담고, 이전 실행의 풀과 합쳐 쌓는다. Vercel(10초 제한)에서는 새로 받지 않는다.
+BRAND_POOL_PER_YEAR = 3       # 브랜드·연도당 새로 받는 최대 건수
+BRAND_POOL_PER_BRAND = 40     # 브랜드당 보관 상한
+BRAND_POOL_IMG_WAIT = 300     # 사진 받기 최대 대기(초)
+
+
+def _prev_pool(section):
+    try:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public", "data", "dashboard.json")
+        with open(p, encoding="utf-8") as f:
+            return ((json.load(f).get("sections") or {}).get(section) or {}).get("pool") or []
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def _brand_pool(section, brands, query_fn, hl, gl):
+    prev = _prev_pool(section)
+    new = []
+    if not os.environ.get("VERCEL"):
+        lang = hl.split("-")[0]
+        this_year = datetime.date.today().year
+        collected, media = [], {}
+        for brand in brands:
+            for yr in range(2023, this_year + 1):
+                q = "%s after:%d-01-01 before:%d-01-01" % (query_fn(brand), yr, yr + 1)
+                try:
+                    url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q)
+                           + "&hl=%s&gl=%s&ceid=%s:%s" % (hl, gl, gl, lang))
+                    resp = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+                    resp.raise_for_status()
+                    root = ET.fromstring(resp.content)
+                except Exception:  # noqa: BLE001
+                    continue
+                got = 0
+                for item in root.iter("item"):
+                    title = (item.findtext("title") or "").strip()
+                    link = (item.findtext("link") or "").strip()
+                    date = _fmt_pubdate(item.findtext("pubDate") or "")
+                    if not title or not link or date < BRAND_MIN_DATE or date[:4] != str(yr):
+                        continue
+                    src_el = item.find("source")
+                    source = (src_el.text.strip() if (src_el is not None and src_el.text) else "")
+                    if lang == "en" and not _brand_relevant(title, source, brand, item.findtext("description") or "")[0]:
+                        continue
+                    if _news_grade(title, source)[0] == "exclude":
+                        continue
+                    m = _rss_media(item)
+                    if m:
+                        media[link] = m
+                    collected.append({"brand": brand, "title": title, "source": source, "date": date,
+                                      "link": link, "product_name": _product_name(title, brand, source),
+                                      "year": yr})
+                    got += 1
+                    if got >= 12:
+                        break
+        print("[brand_pool][%s] 연도 구간 수집 %d건" % (section, len(collected)))
+        # 같은 브랜드 안 중복 제거 → 브랜드·연도당 최신순 N건
+        groups = _cluster_articles(collected, same_fn=lambda a, b: a["brand"] == b["brand"])
+        reps = [sorted(g["items"], key=lambda x: x["date"], reverse=True)[0] for g in groups]
+        reps.sort(key=lambda x: x["date"], reverse=True)
+        cnt, picked = {}, []
+        for r in reps:
+            k = (r["brand"], r["year"])
+            if cnt.get(k, 0) >= BRAND_POOL_PER_YEAR:
+                continue
+            cnt[k] = cnt.get(k, 0) + 1
+            picked.append(r)
+        have = {x.get("link") for x in prev if x.get("image")}
+        todo = [r for r in picked if r["link"] not in have]
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=BRAND_IMG_WORKERS)
+        futs = {ex.submit(_brand_image, r["link"], media.get(r["link"])): r for r in todo}
+        done, _ = concurrent.futures.wait(futs, timeout=BRAND_POOL_IMG_WAIT)
+        ex.shutdown(wait=False, cancel_futures=True)
+        ok = 0
+        for f in done:
+            if f.exception():
+                continue
+            img = f.result()[0]
+            if img:
+                futs[f]["image"] = img
+                ok += 1
+        new = [r for r in picked if r.get("image")]
+        print("[brand_pool][%s] 후보 %d건 중 사진 시도 %d → 응답 %d → 사진 %d건" % (section, len(picked), len(todo), len(done), ok))
+    out, seen_l, seen_t, seen_i, per = [], set(), set(), set(), {}
+    for it in sorted(list(new) + list(prev), key=lambda x: str(x.get("date") or ""), reverse=True):
+        img, link = it.get("image"), it.get("link")
+        if not img or not link or str(it.get("date") or "") < BRAND_MIN_DATE:
+            continue
+        k = (it.get("brand"), _norm_title(it["title"], it.get("source"))[1])
+        im = _img_norm(img)
+        if link in seen_l or k in seen_t or (it.get("brand"), im) in seen_i:
+            continue
+        if per.get(it.get("brand"), 0) >= BRAND_POOL_PER_BRAND:
+            continue
+        seen_l.add(link); seen_t.add(k); seen_i.add((it.get("brand"), im))
+        per[it.get("brand")] = per.get(it.get("brand"), 0) + 1
+        lu, lf, _m = _brand_logos(it["brand"])
+        out.append({"brand": it["brand"], "title": it["title"], "source": it.get("source"),
+                    "date": it.get("date"), "link": link, "image": img,
+                    "product_name": it.get("product_name"), "logo_url": lu, "logo_fallback": lf})
+    print("[brand_pool][%s] 풀 %d건 · 브랜드 %d곳 (2023~)" % (section, len(out), len(per)))
+    return out
+
+
 def _domestic_query(brand):
     """이름 충돌 브랜드는 DOMESTIC_BRAND_QUERY 의 정확 구문을, 나머지는 기본 쿼리를 쓴다.
        (검색어는 _brand_news 안에서 urllib.parse.quote 로 인코딩된다)"""
@@ -1892,10 +1999,13 @@ def update_domestic():
        하단: 매트리스 5곳 + 침구 3곳 + 슬립테크 6곳.
        ★ 상단(대표 출시 상품 3칸)의 대상 브랜드는 종전 그대로 둔다 — 늘린 것은
          하단 기사 목록뿐이다."""
-    return _brand_news(DOMESTIC_BRANDS, _domestic_query, "ko", "KR",
-                       featured_brands=DOMESTIC_FEATURED_BRANDS,
-                       items_brands=DOMESTIC_ITEM_BRANDS,
-                       items_max=DOMESTIC_ITEMS_MAX)
+    res = _brand_news(DOMESTIC_BRANDS, _domestic_query, "ko", "KR",
+                      featured_brands=DOMESTIC_FEATURED_BRANDS,
+                      items_brands=DOMESTIC_ITEM_BRANDS,
+                      items_max=DOMESTIC_ITEMS_MAX)
+    if res.get("status") == "ok":
+        res["pool"] = _brand_pool("domestic", DOMESTIC_BRANDS, _domestic_query, "ko", "KR")
+    return res
 
 
 def _global_query(brand):
@@ -1911,8 +2021,11 @@ def update_global_brands():
     """국외 브랜드 신제품 뉴스 (영어).
        매트리스 4곳(Sleep Number·Tempur-Pedic·Purple·Serta)
        + 슬립테크 5곳(Eight Sleep·Oura·ResMed·Whoop·Withings)."""
-    return _brand_news(GLOBAL_BRANDS, _global_query, "en-US", "US",
-                       items_max=GLOBAL_ITEMS_MAX)
+    res = _brand_news(GLOBAL_BRANDS, _global_query, "en-US", "US",
+                      items_max=GLOBAL_ITEMS_MAX)
+    if res.get("status") == "ok":
+        res["pool"] = _brand_pool("global_brands", GLOBAL_BRANDS, _global_query, "en-US", "US")
+    return res
 
 
 # ── 경쟁사 분석 — SEC EDGAR (무료·무키, 미국 상장사) ─────────────────────
