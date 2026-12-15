@@ -300,6 +300,22 @@
         },
         "updates": [
           {
+            "date": "2026-12-02",
+            "kind": "출시",
+            "text": "오우라 링이 새로운 기능과 레디니스 스코어 업데이트를 출시했다.",
+            "label": "Oura Ring Launches New Feature and Readiness Score Update - CNET",
+            "source": "",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUERwUHN1VG9PQ2xnTG0zd2p5NFVKekdMTTdrTTJIMXRmRjh4UGpsWm1CbWw2ZUxuRmdQZmlMbTRMNzVVOXlZTjFsY2d6WmFDMTA4MFZFem9FbmwtRmw5R3lWdlZYZEZtcTZNdGZ3ZzNYWms2Q1dUT2gwQ3QwbG9jRTFXOEM?oc=5"
+          },
+          {
+            "date": "2026-12-02",
+            "kind": "출시",
+            "text": "오우라가 맞춤형 임신 시도 지원 경험 기능을 출시했다.",
+            "label": "Oura Launches Personalized Trying-to-Conceive Experience, Bringing Biometric-Based Guidance to Members on Their Fertility Journeys - Yahoo Finance",
+            "source": "",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU1ZWW9CSG14VzI1UHdMU3ZkdlVuaEo3cjNOQWRyMlVjSWdOUllHbkRBM0hXZlM2dUxfTm9GRHVLQ0hHcVZXTWZKNWRtQ1B2SVJES2VoQmdKSzBMdGtuUkdKbl9ZVms1eWpHY0FxaXp3Qlp5OUFZdWR4M2l5TWxXLUVIUngzNVhvcDM1UXJjRlhVQThKMGZ2d2tjWEJhQTB0T3NwU2dn?oc=5"
+          },
+          {
             "date": "2026-11-17",
             "kind": "출시",
             "text": "Oura가 시차 적응을 위한 맞춤형 루틴인 Jet Lag Plan을 출시했다.",
@@ -314,22 +330,6 @@
             "label": "Oura to Buy AI Doctor Startup for $625 Million; Posts 153% Sales Jump - Bloomberg.com",
             "source": "",
             "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUc2cW5PUnNMWVdjX3l5Q0NkQWxSS2JXb3A0aXA0TjM1U3U3UW5udHJxX0tUTFhtXzRQNi10bEJCWGoyZlFaM3oxNFBQOEd2ek1uXzBQTzFmQ2xWSmxkbW1JNGhlMlhWdDRjV0JnUmNSYkFQd1dWVHQzRUl3QkQybURoZVk1OHgwbDNSZHJwWm44TFdndmVISlY1NEpKamF2Q3htYm5oQk4tbzZaRkljeVhpdWhicEljaGMySU9YWF9Dc0lQUEsyNQ?oc=5"
-          },
-          {
-            "date": "2026-10-29",
-            "kind": "제휴",
-            "text": "오우라와 UC 샌디에이고 헬스가 스마트 링 데이터 연구를 위해 협력한다.",
-            "label": "Oura, UC San Diego Health collaborate to study GLP-1 outcomes using continuous smart ring data - Fierce Healthcare",
-            "source": "",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWExjYlIxSHFIVDFNbWtpd1JkZmJXY0U3OUEwZkJFcHJmUTVWWlRtSjFpbl9GZEFYSnJ6U05TR0htLVU4d29jSVZpZTFhWXIzcXpaV2ZVQ0l0bWdxS0dTUjNfV1NxT3lxcDNQWXVxNXBGRmdjWGpmbXJlb1lxVGJoTE1RMTcxQjJzY1FwLVBUVUE2bElDdWkxTmFsM1NXRlQ2bUg5U25kLUF1X0p0U0x2T1UwSE9kYnMzSVpOSkoteW0?oc=5"
-          },
-          {
-            "date": "2026-10-28",
-            "kind": "제휴",
-            "text": "오우라가 UC 샌디에이고와 함께 비만 연구를 시작했다.",
-            "label": "Oura Launches Landmark Obesity Study With UC San Diego - Forbes",
-            "source": "",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHV2ODZWTHAwT3Q2WTVrd2pRcmtKZG0ySTVDck9EcTZMX1BHZTFFcnF4WGZSbmRnUmlFbkhsRVZKQmV1Z0xmTWM1M3NoVVJtMnpoVTQ5WGZQdE91SnA4OWVPandWLXQ2VVpkX1V5MERpQk8tNEc2cDEyeTlQWGtHMGp0aFhVaDNXdW9SSTlGVWlHeURVQWlQSTIyYUdTWWZyZ3g3UndB?oc=5"
           }
         ]
       }
@@ -504,7 +504,7 @@
         "partial": "일부만 확인",
         "unknown": "정식 수상 미확인"
       },
-      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-12-11"
+      "source": "출처: CES Innovation Awards 공식 수상자 목록 (ces.tech) · 확인 2026-12-16"
     },
     "archived": [
       {
@@ -661,6 +661,14 @@
     ],
     "foot": "Global Market Insights 공개 요약을 매월 자동 확인 · 최근 확인 2026-12-03",
     "updates": [
+      {
+        "date": "2026-12-15",
+        "kind": "시장규모",
+        "text": "Sleep Study Market to Reach USD 14 Billion by 2036 at 6.5% CAGR",
+        "label": "Sleep Study Market to Reach USD 14 Billion by 2036 at 6.5% CAGR | FMI Report Insights - EIN News",
+        "source": "",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaUhTa2NubmkwOXByTFpmRTFQZGV6b1NiaW9Fd3JSbnZ6WXpEb3FoRnJ5YVVCSUNXY0ZfZ0ltYU02SUhHZG1tZVA3dkxWMDFYWUhGTGxHM3JaSXV3eXVGLXdtVDV3UjB2alI4RFo0VkdqeGJ0WW9oOGhaSjlBNlpSYzc0QklndHUyZjBxRnBtRnVnTGVzZ2Vib2lUZE9KX0lpTjBVVHZZS2FGaUVIMWZ2Q1JkZlBQeHpiUndlZTdYcmxTdw?oc=5"
+      },
       {
         "date": "2026-09-15",
         "kind": "시장규모",

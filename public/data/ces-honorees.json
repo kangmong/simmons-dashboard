@@ -11659,15 +11659,15 @@
     "image": "https://www.ces.tech/media/tqchggth/v2_2027_ind881edgeaivideoprocessorsoc-ind881xx.jpg"
    },
    {
-    "company": "HiStranger Inc.",
-    "product": "InsightFlow SaaS v1.0: AI-Powered Multimodal Audience Intelligence for Content Decisions",
+    "company": "HISTRANGER, Inc.",
+    "product": "Insight Flow Lite: AI Audience Intelligence",
     "cats": [
      "Filmmaking & Distribution, in partnership with Cannes Next"
     ],
     "best": false,
-    "text": "InsightFlow SaaS v1.0: AI-Powered Multimodal Audience Intelligence for Content Decisions Filmmaking & Distribution, in partnership with Cannes Next",
-    "url": "https://www.ces.tech/ces-innovation-awards/2027/insightflow-saas-v10-ai-powered-multimodal-audience-intelligence-for-content-decisions/",
-    "image": "https://www.ces.tech/media/hh4aubcp/v2_2027_insightflowsaasv10-ai-poweredmultimodalaudienceintelligenceforcontentdecisions-insightflowsaasv10_1.png"
+    "text": "Insight Flow Lite: AI Audience Intelligence Filmmaking & Distribution, in partnership with Cannes Next",
+    "url": "https://www.ces.tech/ces-innovation-awards/2027/insight-flow-lite-ai-audience-intelligence/",
+    "image": "https://www.ces.tech/media/qpbaifvm/v2_2027_insightflowlite-aiaudienceintelligence-insightflowsaasv10_1.png"
    },
    {
     "company": "RadiusXR, Inc.",
@@ -14293,5 +14293,5 @@
    "tech": "airable"
   }
  },
- "checkedAt": "2026-12-11"
+ "checkedAt": "2026-12-16"
 }
