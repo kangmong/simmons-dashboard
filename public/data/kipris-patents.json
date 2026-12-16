@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "reason": null,
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "source": "KIPRIS (특허정보검색서비스)",
   "techNote": "기술분야 분류와 키워드 추출은 제목·초록의 자동 키워드 매칭 기준이며, 완전히 정확하지 않을 수 있습니다.",
   "keyParamUsed": "ServiceKey",
@@ -34,16 +34,16 @@
   },
   "truncated": false,
   "period": {
-    "from": "2006-12-15",
-    "to": "2026-12-15"
+    "from": "2006-12-16",
+    "to": "2026-12-16"
   },
   "prevPeriod": {
-    "from": "2005-12-15",
-    "to": "2025-12-15"
+    "from": "2005-12-16",
+    "to": "2025-12-16"
   },
   "fetchPeriod": {
-    "from": "2005-12-15",
-    "to": "2026-12-15"
+    "from": "2005-12-16",
+    "to": "2026-12-16"
   },
   "ipcFilter": {
     "enabled": true,
@@ -183,6 +183,28 @@
       "words": [
         "매트리스",
         "수면"
+      ]
+    },
+    {
+      "appNo": "1020250074548",
+      "date": "2025-06-09",
+      "company": "코웨이",
+      "companyKey": "coway",
+      "applicantRaw": "코웨이 주식회사",
+      "isOurs": false,
+      "scope": "kr",
+      "country": "KR",
+      "kind": "공개",
+      "ipc": "A61H 9/00|A61H 1/02|A47C 27/08",
+      "catKey": "structure",
+      "catLabel": "매트리스 구조/스프링",
+      "newMaterial": false,
+      "title": "베드",
+      "summary": "베드는 매트리스 부, 에어셀 부, 베이스 프레임, 구동부, 연결 라인부 및 고정유닛을 포함한다. 상기 에어셀 부는 상기 매트리스 부에 위치하여 팽창 또는 수축된다. 상기 베이스 프레임은 상기 매트리스 부의 하부에 위치한다. 상기 구동부는 상기 에어셀 부에 제공되는 공압을 발생한다. 상기 연결 라인부는 상기 구동부에서 발생된 공압을 상기 베이스 프레임을 관통",
+      "words": [
+        "매트리스",
+        "프레임",
+        "에어셀"
       ]
     },
     {
@@ -4588,5 +4610,5 @@
     }
   ],
   "droppedNoDate": 0,
-  "totalRows": 212
+  "totalRows": 213
 }
