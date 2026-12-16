@@ -4,7 +4,7 @@
  "symbol": "021240.KS",
  "market": "KOSPI",
  "note": "정수기·매트리스 렌털(비렉스)",
- "generatedAt": "2026-12-16T11:54:41+09:00",
+ "generatedAt": "2026-12-17T02:54:38+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -252,8 +252,7 @@
    ["2026-12-10", 105800.0, 107500.0, 102800.0, 106100.0, 185677],
    ["2026-12-11", 106000.0, 108200.0, 104800.0, 106800.0, 127884],
    ["2026-12-14", 106900.0, 108400.0, 106000.0, 108000.0, 69911],
-   ["2026-12-15", 108300.0, 108400.0, 98800.0, 100100.0, 202830],
-   ["2026-12-16", 99600.0, 101400.0, 97900.0, 98900.0, 32815]
+   ["2026-12-15", 108300.0, 108400.0, 98800.0, 100100.0, 202830]
   ],
   "1wk": [
    ["2021-12-12", 75800.0, 77000.0, 74500.0, 76100.0, 307943],
@@ -518,7 +517,7 @@
    ["2026-11-29", 98400.0, 100300.0, 93600.0, 99600.0, 914338],
    ["2026-12-06", 100500.0, 108500.0, 99300.0, 106800.0, 763514],
    ["2026-12-13", 106900.0, 108400.0, 98800.0, 100100.0, 272741],
-   ["2026-12-16", 99600.0, 101400.0, 97900.0, 98900.0, 32815]
+   ["2026-12-16", 0.0, 0.0, 0.0, 97800.0, 0]
   ],
   "1mo": [
    ["2016-12-31", 88900.0, 93400.0, 85300.0, 87500.0, 2750526],
@@ -641,7 +640,7 @@
    ["2026-09-30", 99600.0, 111800.0, 98200.0, 104000.0, 3635124],
    ["2026-10-31", 104100.0, 110000.0, 94300.0, 99200.0, 3468912],
    ["2026-11-30", 98400.0, 108500.0, 93600.0, 100100.0, 1768017],
-   ["2026-12-16", 99600.0, 101400.0, 97900.0, 98900.0, 32815]
+   ["2026-12-16", 0.0, 0.0, 0.0, 97800.0, 0]
   ]
  },
  "candleFormat": [
@@ -682,13 +681,13 @@
   }
  ],
  "quote": {
-  "now": 98900.0,
-  "prev": 100101.2146,
-  "change": -1201.2146,
-  "changePct": -1.2,
-  "changePctMeta": -1.2,
-  "changePctSeries": -1.1988,
-  "asOf": "2026-12-16 02:34"
+  "now": 97800.0,
+  "prev": 100100.305,
+  "change": -2300.305,
+  "changePct": -2.298,
+  "changePctMeta": -2.298,
+  "changePctSeries": -2.2977,
+  "asOf": "2026-12-16 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,19 +705,19 @@
    "ceo": "Mr. Jang-Won  Seo (CEO, President & Director)"
   },
   "summaryBar": {
-   "dayLow": 97900.0,
-   "dayHigh": 101400.0,
-   "week52Low": 68800.0,
+   "dayLow": 0.0,
+   "dayHigh": 0.0,
+   "week52Low": 0.0,
    "week52High": 111800.0,
-   "marketCap": 6935749328896.0,
-   "volume": 32815,
-   "avgVolume": 178442,
+   "marketCap": 6858607689728.0,
+   "volume": 0,
+   "avgVolume": 177379,
    "avgVolume10": 151593
   },
   "valuation": {
-   "forwardPE": 8.878616,
-   "psr": 1.267168,
-   "dividendYield": 0.038,
+   "forwardPE": 8.779865,
+   "psr": 1.253074,
+   "dividendYield": 0.0405,
    "dividendRate": 4057.0,
    "payoutRatio": 0.3819,
    "beta": 0.55,
@@ -730,28 +729,28 @@
    "ma50": 103152.0
   },
   "holding": {
-   "heldInstitutions": 0.50803,
+   "heldInstitutions": 0.50759,
    "heldInsiders": 0.28668
   }
  },
  "news": [
   {
    "title": "코웨이 주가 하락 중",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsZXNWdFUxa0JfVU85ZER4TVBxODhraFJ3VXpZdWtrb291eDA4QW1yMTFxREphamFfcEFaUjByTkg4Q2RHbDdPdUdqd1dqYU0tUEFwQkRlZ3lsb2lm?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yUjRUVDYtR1NhcXFVNjNrUHJkZXlGZUZqRmdvYkxiTU52bzg4aTVqOEtYTFlvOW1rUnVma1lpa29RS0ptdW9mdmZtc05ReHJFZ2F4M2FzU1VCQklQMy1BZUYwZV9RNThUV0loOHhucmVGbXY4?oc=5",
    "media": "아시아뉴스통신",
    "published": "Wed, 16 Dec 2026 00:36:09 GMT"
-  },
-  {
-   "title": "코웨이 주가 7,900원 하락 후 장마감",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95LVhfOXptRFBEOVRhdHhyNVlWTGIzOHE2TlhnY25nUnhmT1Frc182QVhwV2Fhd2Rfc2VMUTlvemZJeHJfc0VqbGpxdmlQMlNzRC1tN2FZeU5xejB0YklzZDFUbkxodXpmTEk4TFhpNlNhSTBl?oc=5",
-   "media": "아시아뉴스통신",
-   "published": "Tue, 15 Dec 2026 06:47:44 GMT"
   },
   {
    "title": "코웨이 주가 뛰자 넷마블 '지분 확대 셈법' 꼬였다",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PcVpfbHBacTNqcGpLOHE2VFhaM2ZnSlcyZTJPV2tHWS1SS01Bdm05X1FVMXBSNmtmbWtxLUdFNnd3Y3Q5RlhvRHdzTGlEYlE?oc=5",
    "media": "딜사이트",
    "published": "Tue, 13 Oct 2026 07:00:00 GMT"
+  },
+  {
+   "title": "코웨이 주가 7,900원 하락 후 장마감",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95LVhfOXptRFBEOVRhdHhyNVlWTGIzOHE2TlhnY25nUnhmT1Frc182QVhwV2Fhd2Rfc2VMUTlvemZJeHJfc0VqbGpxdmlQMlNzRC1tN2FZeU5xejB0YklzZDFUbkxodXpmTEk4TFhpNlNhSTBl?oc=5",
+   "media": "아시아뉴스통신",
+   "published": "Tue, 15 Dec 2026 06:47:44 GMT"
   },
   {
    "title": "넷마블, 코웨이 지배력 강화…1500억 지분 매입 조기 완료",

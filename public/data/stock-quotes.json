@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generatedAt": "2026-12-16T11:54:34+09:00",
+ "generatedAt": "2026-12-17T02:54:30+09:00",
  "items": [
   {
    "key": "simmons",
@@ -25,15 +25,16 @@
    "exchange": "KOE",
    "longName": "Ace Bed Company Limited",
    "week52High": 39850.0,
-   "week52Low": 28850.0,
-   "now": 30150.0,
-   "prev": 30250.1279,
-   "change": -100.1279,
-   "changePct": -0.331,
-   "changePctMeta": -0.331,
-   "changePctSeries": -0.3306,
-   "asOf": "2026-12-16 02:34",
+   "week52Low": 0.0,
+   "now": 30250.0,
+   "prev": 30600.0,
+   "change": -350.0,
+   "changePct": 0.0,
+   "changePctMeta": 0.0,
+   "changePctSeries": -1.1438,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    32400.0,
     32400.0,
     32400.0,
     32650.0,
@@ -95,9 +96,9 @@
     30850.0,
     30400.0,
     30600.0,
-    30250.0,
-    30150.0
-   ]
+    30250.0
+   ],
+   "quoteWarning": "전일대비가 두 방식에서 다릅니다 (meta +0.00% vs 시계열 -1.14%)"
   },
   {
    "key": "coway",
@@ -112,15 +113,16 @@
    "exchange": "KSC",
    "longName": "COWAY Co., Ltd.",
    "week52High": 111800.0,
-   "week52Low": 68800.0,
-   "now": 98900.0,
-   "prev": 100101.2146,
-   "change": -1201.2146,
-   "changePct": -1.2,
-   "changePctMeta": -1.2,
-   "changePctSeries": -1.1988,
-   "asOf": "2026-12-16 02:34",
+   "week52Low": 0.0,
+   "now": 97800.0,
+   "prev": 100100.305,
+   "change": -2300.305,
+   "changePct": -2.298,
+   "changePctMeta": -2.298,
+   "changePctSeries": -2.2977,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    100500.0,
     101500.0,
     107400.0,
     107500.0,
@@ -182,8 +184,7 @@
     106100.0,
     106800.0,
     108000.0,
-    100100.0,
-    98900.0
+    100100.0
    ]
   },
   {
@@ -198,16 +199,17 @@
    "currency": "KRW",
    "exchange": "KSC",
    "longName": "Fursys Inc.",
-   "week52High": 50800.0,
-   "week52Low": 22350.0,
-   "now": 23650.0,
-   "prev": 23549.9129,
-   "change": 100.0871,
-   "changePct": 0.425,
-   "changePctMeta": 0.425,
-   "changePctSeries": 0.4246,
-   "asOf": "2026-12-16 02:24",
+   "week52High": 50500.0,
+   "week52Low": 0.0,
+   "now": 23500.0,
+   "prev": 23549.9258,
+   "change": -49.9258,
+   "changePct": -0.212,
+   "changePctMeta": -0.212,
+   "changePctSeries": -0.2123,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    27400.0,
     27100.0,
     27000.0,
     26500.0,
@@ -269,8 +271,7 @@
     23600.0,
     23600.0,
     23550.0,
-    23550.0,
-    23650.0
+    23550.0
    ]
   },
   {
@@ -286,15 +287,16 @@
    "exchange": "KSC",
    "longName": "Zinus, Inc",
    "week52High": 13480.0,
-   "week52Low": 5740.0,
-   "now": 6180.0,
-   "prev": 6309.9857,
-   "change": -129.9857,
-   "changePct": -2.06,
-   "changePctMeta": -2.06,
-   "changePctSeries": -2.0602,
-   "asOf": "2026-12-16 02:30",
+   "week52Low": 0.0,
+   "now": 6230.0,
+   "prev": 6310.0109,
+   "change": -80.0109,
+   "changePct": -1.268,
+   "changePctMeta": -1.268,
+   "changePctSeries": -1.2678,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    7690.0,
     7570.0,
     7610.0,
     7520.0,
@@ -356,8 +358,7 @@
     6360.0,
     6180.0,
     6280.0,
-    6310.0,
-    6180.0
+    6310.0
    ]
   },
   {
@@ -373,15 +374,16 @@
    "exchange": "KSC",
    "longName": "Hanssem Co., Ltd.",
    "week52High": 54800.0,
-   "week52Low": 27800.0,
-   "now": 28050.0,
-   "prev": 28200.0241,
-   "change": -150.0241,
-   "changePct": -0.532,
-   "changePctMeta": -0.532,
-   "changePctSeries": -0.5319,
-   "asOf": "2026-12-16 02:34",
+   "week52Low": 0.0,
+   "now": 28250.0,
+   "prev": 28200.0858,
+   "change": 49.9142,
+   "changePct": 0.177,
+   "changePctMeta": 0.177,
+   "changePctSeries": 0.1773,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    39550.0,
     39000.0,
     38950.0,
     39050.0,
@@ -443,8 +445,7 @@
     30300.0,
     29200.0,
     29050.0,
-    28200.0,
-    28050.0
+    28200.0
    ]
   },
   {
@@ -460,15 +461,16 @@
    "exchange": "KSC",
    "longName": "Hyundai Livart Furniture Company Limited",
    "week52High": 9300.0,
-   "week52Low": 4730.0,
-   "now": 4900.0,
-   "prev": 4910.0164,
-   "change": -10.0164,
-   "changePct": -0.204,
-   "changePctMeta": -0.204,
-   "changePctSeries": -0.2037,
-   "asOf": "2026-12-16 02:33",
+   "week52Low": 0.0,
+   "now": 4940.0,
+   "prev": 4909.9999,
+   "change": 30.0001,
+   "changePct": 0.611,
+   "changePctMeta": 0.611,
+   "changePctSeries": 0.611,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    5840.0,
     5740.0,
     5720.0,
     5710.0,
@@ -530,8 +532,7 @@
     4980.0,
     4910.0,
     4950.0,
-    4910.0,
-    4900.0
+    4910.0
    ]
   },
   {
@@ -546,16 +547,17 @@
    "currency": "KRW",
    "exchange": "KSC",
    "longName": "ENEX Co., LTD.",
-   "week52High": 3135.0,
-   "week52Low": 908.0,
-   "now": 1725.0,
-   "prev": 1699.9931,
-   "change": 25.0069,
-   "changePct": 1.471,
-   "changePctMeta": 1.471,
-   "changePctSeries": 1.4706,
-   "asOf": "2026-12-16 02:30",
+   "week52High": 3065.0,
+   "week52Low": 0.0,
+   "now": 1723.0,
+   "prev": 1699.999,
+   "change": 23.001,
+   "changePct": 1.353,
+   "changePctMeta": 1.353,
+   "changePctSeries": 1.3529,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    1696.0,
     1770.0,
     1825.0,
     1683.0,
@@ -617,8 +619,7 @@
     1654.0,
     1600.0,
     1703.0,
-    1700.0,
-    1725.0
+    1700.0
    ]
   },
   {
@@ -634,15 +635,16 @@
    "exchange": "KSC",
    "longName": "Kiswire Ltd.",
    "week52High": 28300.0,
-   "week52Low": 13050.0,
-   "now": 15860.0,
-   "prev": 15970.0335,
-   "change": -110.0335,
-   "changePct": -0.689,
-   "changePctMeta": -0.689,
-   "changePctSeries": -0.6888,
-   "asOf": "2026-12-16 02:34",
+   "week52Low": 0.0,
+   "now": 15950.0,
+   "prev": 15969.9625,
+   "change": -19.9625,
+   "changePct": -0.125,
+   "changePctMeta": -0.125,
+   "changePctSeries": -0.1252,
+   "asOf": "2026-12-16 06:30",
    "spark": [
+    16900.0,
     16880.0,
     16860.0,
     16880.0,
@@ -704,8 +706,7 @@
     16060.0,
     15360.0,
     16010.0,
-    15970.0,
-    15860.0
+    15970.0
    ]
   },
   {
@@ -723,16 +724,14 @@
    "longName": "Somnigroup International Inc.",
    "week52High": 98.56,
    "week52Low": 57.5,
-   "now": 59.44,
-   "prev": 60.9797,
-   "change": -1.5397,
-   "changePct": -2.525,
-   "changePctMeta": -2.525,
-   "changePctSeries": -2.5254,
-   "asOf": "2026-12-15 21:00",
+   "now": 59.065,
+   "prev": 59.4401,
+   "change": -0.3751,
+   "changePct": -0.631,
+   "changePctMeta": -0.631,
+   "changePctSeries": -0.6309,
+   "asOf": "2026-12-16 17:55",
    "spark": [
-    64.21,
-    65.04,
     63.36,
     63.36,
     64.73,
@@ -793,7 +792,9 @@
     64.3,
     61.43,
     63.72,
-    60.98
+    60.98,
+    59.44,
+    59.065
    ]
   }
  ],
