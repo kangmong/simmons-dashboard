@@ -4,12 +4,11 @@
  "symbol": "SGI",
  "market": "NYSE",
  "note": "Tempur·Sealy·Mattress Firm 보유",
- "generatedAt": "2026-12-15T12:30:56+09:00",
+ "generatedAt": "2026-12-16T11:55:15+09:00",
  "currency": "USD",
  "exchange": "NYQ",
  "candles": {
   "1d": [
-   ["2025-12-15", 93.4, 93.86, 92.66, 92.96, 1534000],
    ["2025-12-16", 92.89, 93.89, 90.1, 91.1, 1547400],
    ["2025-12-17", 91.12, 91.66, 88.82, 88.98, 2030600],
    ["2025-12-18", 89.63, 91.73, 89.17, 89.96, 2134300],
@@ -262,7 +261,7 @@
    ["2026-12-14", 64.52, 64.52, 60.79, 60.98, 3062100]
   ],
   "1wk": [
-   ["2021-12-13", 45.28, 47.53, 45.13, 45.66, 12006200],
+   ["2021-12-13", 46.22, 47.53, 45.13, 45.66, 9267500],
    ["2021-12-20", 45.11, 47.12, 43.78, 46.3, 11774500],
    ["2021-12-27", 46.3, 48.11, 46.02, 47.03, 6872200],
    ["2022-01-03", 47.07, 48.97, 44.82, 44.84, 8482000],
@@ -523,7 +522,8 @@
    ["2026-11-23", 59.33, 65.22, 58.92, 64.85, 9309200],
    ["2026-11-30", 64.99, 66.72, 61.61, 64.97, 13144400],
    ["2026-12-07", 64.74, 65.53, 60.76, 63.72, 17214500],
-   ["2026-12-14", 64.52, 64.52, 60.79, 60.98, 3062100]
+   ["2026-12-14", 64.52, 64.52, 60.79, 60.98, 3062100],
+   ["2026-12-15", 61.52, 62.16, 59.28, 59.44, 3369474]
   ],
   "1mo": [
    ["2017-01-01", 17.14, 17.6125, 10.6275, 10.75, 209526800],
@@ -645,8 +645,8 @@
    ["2026-09-01", 63.88, 70.94, 60.99, 62.11, 71152000],
    ["2026-10-01", 62.0, 66.2, 60.08, 63.56, 55222700],
    ["2026-11-01", 64.51, 70.62, 57.5, 63.28, 76271500],
-   ["2026-12-01", 62.66, 66.72, 60.76, 63.72, 26925300],
-   ["2026-12-14", 64.52, 64.52, 60.785, 60.98, 3062101]
+   ["2026-12-01", 62.66, 66.72, 60.76, 60.98, 29987400],
+   ["2026-12-15", 61.52, 62.16, 59.28, 59.44, 3369474]
   ]
  },
  "candleFormat": [
@@ -687,13 +687,13 @@
   }
  ],
  "quote": {
-  "now": 60.98,
-  "prev": 63.72,
-  "change": -2.74,
-  "changePct": -4.3,
-  "changePctMeta": -4.3,
-  "changePctSeries": -4.3001,
-  "asOf": "2026-12-14 21:00"
+  "now": 59.44,
+  "prev": 60.9797,
+  "change": -1.5397,
+  "changePct": -2.525,
+  "changePctMeta": -2.525,
+  "changePctSeries": -2.5254,
+  "asOf": "2026-12-15 21:00"
  },
  "source": "Yahoo Finance",
  "aka": "구 Tempur Sealy International (티커 TPX → 2025-02-18 SGI 로 변경)",
@@ -713,23 +713,23 @@
    "ceo": "Mr. Scott L. Thompson (Chairman of the Board, CEO & President), Mr. H. Clifford Buster III (Chief Executive Officer of Tempur Sealy North America)"
   },
   "summaryBar": {
-   "dayLow": 60.785,
-   "dayHigh": 64.52,
+   "dayLow": 59.28,
+   "dayHigh": 62.16,
    "week52Low": 57.5,
    "week52High": 98.56,
-   "marketCap": 14040640512.0,
-   "volume": 3062101,
-   "avgVolume": 3123023,
-   "avgVolume10": 3035890
+   "marketCap": 13686055936.0,
+   "volume": 3369474,
+   "avgVolume": 3114036,
+   "avgVolume10": 2998740
   },
   "valuation": {
-   "trailingPE": 25.09465,
-   "forwardPE": 17.324799,
-   "pbr": 3.029911,
+   "trailingPE": 24.460903,
+   "forwardPE": 16.887276,
+   "pbr": 2.953394,
    "eps": 2.43,
    "bps": 20.126,
-   "psr": 1.789939,
-   "dividendYield": 0.0107,
+   "psr": 1.744736,
+   "dividendYield": 0.0112,
    "dividendRate": 0.68,
    "payoutRatio": 0.2716,
    "beta": 1.281,
@@ -737,20 +737,13 @@
    "operatingMargin": 0.13907,
    "revenue": 7844199936.0,
    "revenueGrowth": 0.108,
-   "change52w": -0.314544,
-   "ma50": 63.1212
+   "change52w": -0.330626,
+   "ma50": 63.1014
   },
   "holding": {
-   "heldInstitutions": 1.07909,
+   "heldInstitutions": 1.07931,
    "heldInsiders": 0.03084
   }
  },
- "news": [
-  {
-   "title": "Somnigroup International Inc 주가, 52주 최저치 60.07달러 기록",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tUGR0WXhKMFVhemxqUEFyVnY3X28yWmR0cXpJeTR0ZUdyNnVCODU1YWhXSWM5cHhpNzNRa0tuN3JzNTVoU29VWTUtU1dlaE0yMnlzdTQ0VlllMENLczJ5OUFTcG0ydFlXS0NNQjlSeDU?oc=5",
-   "media": "Investing.com 한국어",
-   "published": "Mon, 16 Nov 2026 18:20:00 GMT"
-  }
- ]
+ "news": []
 }

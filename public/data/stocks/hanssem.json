@@ -4,12 +4,11 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-15T12:30:37+09:00",
+ "generatedAt": "2026-12-16T11:54:56+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-15", 46700.0, 46800.0, 46200.0, 46250.0, 28926],
    ["2025-12-16", 46500.0, 46500.0, 45550.0, 46000.0, 35100],
    ["2025-12-17", 46200.0, 46350.0, 45700.0, 46150.0, 28696],
    ["2025-12-18", 46000.0, 46050.0, 45300.0, 45600.0, 19082],
@@ -253,10 +252,11 @@
    ["2026-12-10", 30350.0, 31000.0, 29600.0, 30300.0, 271462],
    ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 57353],
    ["2026-12-14", 29500.0, 29500.0, 28950.0, 29050.0, 16037],
-   ["2026-12-15", 29100.0, 29100.0, 28300.0, 28400.0, 13826]
+   ["2026-12-15", 29100.0, 29100.0, 28150.0, 28200.0, 26747],
+   ["2026-12-16", 28200.0, 28200.0, 27800.0, 28050.0, 5693]
   ],
   "1wk": [
-   ["2021-12-12", 92200.0, 106000.0, 91200.0, 103000.0, 833783],
+   ["2021-12-12", 93300.0, 106000.0, 92900.0, 103000.0, 780519],
    ["2021-12-19", 103500.0, 106000.0, 94900.0, 97700.0, 970203],
    ["2021-12-26", 98100.0, 98300.0, 90300.0, 92600.0, 653323],
    ["2022-01-02", 92300.0, 94400.0, 86600.0, 89000.0, 602011],
@@ -517,8 +517,8 @@
    ["2026-11-22", 31200.0, 32000.0, 29300.0, 30400.0, 102607],
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
    ["2026-12-06", 30000.0, 31000.0, 28600.0, 29200.0, 376147],
-   ["2026-12-13", 29500.0, 29500.0, 28950.0, 29050.0, 16037],
-   ["2026-12-15", 29100.0, 29100.0, 28300.0, 28400.0, 13826]
+   ["2026-12-13", 29500.0, 29500.0, 28150.0, 28200.0, 42784],
+   ["2026-12-16", 28200.0, 28200.0, 27800.0, 28050.0, 5693]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -640,8 +640,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 31000.0, 28600.0, 29200.0, 477061],
-   ["2026-12-15", 29100.0, 29100.0, 28300.0, 28400.0, 13826]
+   ["2026-11-30", 30250.0, 31000.0, 28150.0, 28200.0, 519845],
+   ["2026-12-16", 28200.0, 28200.0, 27800.0, 28050.0, 5693]
   ]
  },
  "candleFormat": [
@@ -682,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 28400.0,
-  "prev": 29051.0337,
-  "change": -651.0337,
-  "changePct": -2.241,
-  "changePctMeta": -2.241,
-  "changePctSeries": -2.2375,
-  "asOf": "2026-12-15 03:10"
+  "now": 28050.0,
+  "prev": 28200.0241,
+  "change": -150.0241,
+  "changePct": -0.532,
+  "changePctMeta": -0.532,
+  "changePctSeries": -0.5319,
+  "asOf": "2026-12-16 02:34"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,18 +706,18 @@
    "ceo": "Eugene  Kim (Chief Executive Officer)"
   },
   "summaryBar": {
-   "dayLow": 28300.0,
-   "dayHigh": 29100.0,
-   "week52Low": 28300.0,
+   "dayLow": 27800.0,
+   "dayHigh": 28200.0,
+   "week52Low": 27800.0,
    "week52High": 54800.0,
-   "marketCap": 466507530240.0,
-   "volume": 13826,
-   "avgVolume": 36183,
-   "avgVolume10": 49309
+   "marketCap": 460758319104.0,
+   "volume": 5693,
+   "avgVolume": 36249,
+   "avgVolume10": 50165
   },
   "valuation": {
-   "forwardPE": 18.737976,
-   "psr": 0.296284,
+   "forwardPE": 18.744276,
+   "psr": 0.292633,
    "dividendYield": 0.2055,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
@@ -726,15 +726,21 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.371892,
-   "ma50": 35965.0
+   "change52w": -0.386956,
+   "ma50": 35734.0
   },
   "holding": {
-   "heldInstitutions": 0.1554,
+   "heldInstitutions": 0.15545,
    "heldInsiders": 0.35727
   }
  },
  "news": [
+  {
+   "title": "\"한샘 주가 반등하려면 꽤 걸릴 것\"…암울한 전망",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oVkN4MTFTRTk4akJXOTlWWUxEYmVScHZRRGJFUlF2ZUdsY2dqWElaWWZxcUoxLUREY2dtYnQtZ3B6RUYtc2ZpbW9oZkt0U2JpUUNLdUJyZlRuUQ?oc=5",
+   "media": "한국경제",
+   "published": "Tue, 15 Dec 2026 06:08:01 GMT"
+  },
   {
    "title": "KB증권 \"한샘 목표주가 하향, 소비 위축·주택시장 침체에 단기 실적 부담 이어질 것\"",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tbklnT1VkN0EzaXRKZjBNbUh4ZldmeS13My1mRkc2SUxfNDlhNmNIMmh2TXo2MVU3NGFlZlVZS1hsb0xLMnlVSk81cHZQZ3NHY2puWXhmeWI3VTVRZHNmaUJ2TWwySTJ0b1ZEMmJGbENObDQ?oc=5",
@@ -752,12 +758,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHdjY3VSTTNSMmxYYV9rWkRtY1BNUXJwQWNoUjZwQnZZNUFBWW52WHM1QktWeU54STQ2d0hUa0QtMjhtUVZrZUJNc21mUV9vS0w1b2tRSXpkUUdwYXZmRzBMN1RCcmNrOTFsSTZfb01uTldoMDl4NzYtVmRoM2FJQw?oc=5",
    "media": "이데일리",
    "published": "Mon, 14 Dec 2026 15:00:03 GMT"
-  },
-  {
-   "title": "한샘·에이블씨엔씨 주가 부진…IMM PE 차입 인수 '부담' 커져",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pZkdJTHFrLUV1Q1VTYk9jb3M3enFBSDlWeVcwbnBOaXFQWHJwNG1wWHZwaEFKX2xuOHFtZ1B5eGsyUXNlclZMVFZXc0FlOTJ4VmVUS1JfTkJnR0FEWm1kWmpYLTFJQXgt0gFuQVVfeXFMT0o3TlU4MndCZjR5NXc5OHJ5anh2U0g4S0REd1JlV09MRjJGcndVbnJzMzhNLW5LNlV2V3ZGclB0YUtUdk9CSEYwelo5dF81V3dUc3lmSGM0WHZjWG8xWUJObjd4TzlCVnpVSTM0aWc?oc=5",
-   "media": "머니투데이",
-   "published": "Wed, 09 Dec 2026 07:55:34 GMT"
   }
  ]
 }

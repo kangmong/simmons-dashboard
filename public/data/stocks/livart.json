@@ -4,12 +4,11 @@
  "symbol": "079430.KS",
  "market": "KOSPI",
  "note": "가구·인테리어",
- "generatedAt": "2026-12-15T12:30:42+09:00",
+ "generatedAt": "2026-12-16T11:55:01+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-15", 6330.0, 6460.0, 6330.0, 6390.0, 31511],
    ["2025-12-16", 6410.0, 6410.0, 6300.0, 6330.0, 25159],
    ["2025-12-17", 6340.0, 6430.0, 6320.0, 6430.0, 42709],
    ["2025-12-18", 6400.0, 6400.0, 6270.0, 6310.0, 36100],
@@ -253,10 +252,11 @@
    ["2026-12-10", 4970.0, 5030.0, 4905.0, 4980.0, 8096],
    ["2026-12-11", 4955.0, 4980.0, 4865.0, 4910.0, 19579],
    ["2026-12-14", 4905.0, 5030.0, 4860.0, 4950.0, 10288],
-   ["2026-12-15", 4930.0, 4950.0, 4860.0, 4905.0, 4959]
+   ["2026-12-15", 4930.0, 4950.0, 4860.0, 4910.0, 8041],
+   ["2026-12-16", 4950.0, 4950.0, 4895.0, 4900.0, 4060]
   ],
   "1wk": [
-   ["2021-12-12", 14800.0, 14900.0, 14350.0, 14750.0, 81510],
+   ["2021-12-12", 14600.0, 14900.0, 14350.0, 14750.0, 66955],
    ["2021-12-19", 14750.0, 14900.0, 14200.0, 14750.0, 98511],
    ["2021-12-26", 14850.0, 15150.0, 14550.0, 15150.0, 153880],
    ["2022-01-02", 15100.0, 15450.0, 14700.0, 15200.0, 150623],
@@ -517,8 +517,8 @@
    ["2026-11-22", 4910.0, 5040.0, 4730.0, 4895.0, 99579],
    ["2026-11-29", 4890.0, 5180.0, 4880.0, 4905.0, 59051],
    ["2026-12-06", 4965.0, 5100.0, 4805.0, 4910.0, 60114],
-   ["2026-12-13", 4905.0, 5030.0, 4860.0, 4950.0, 10288],
-   ["2026-12-15", 4930.0, 4950.0, 4860.0, 4905.0, 4959]
+   ["2026-12-13", 4905.0, 5030.0, 4860.0, 4910.0, 18329],
+   ["2026-12-16", 4950.0, 4950.0, 4895.0, 4900.0, 4060]
   ],
   "1mo": [
    ["2016-12-31", 23650.0, 25300.0, 23000.0, 23450.0, 1196262],
@@ -640,8 +640,8 @@
    ["2026-08-31", 6050.0, 6100.0, 5490.0, 5500.0, 267011],
    ["2026-09-30", 5590.0, 5750.0, 5100.0, 5240.0, 324016],
    ["2026-10-31", 5160.0, 5400.0, 4730.0, 5040.0, 327135],
-   ["2026-11-30", 4990.0, 5100.0, 4805.0, 4910.0, 90981],
-   ["2026-12-15", 4930.0, 4950.0, 4860.0, 4905.0, 4959]
+   ["2026-11-30", 4990.0, 5100.0, 4805.0, 4910.0, 109310],
+   ["2026-12-16", 4950.0, 4950.0, 4895.0, 4900.0, 4060]
   ]
  },
  "candleFormat": [
@@ -682,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 4905.0,
-  "prev": 4949.9955,
-  "change": -44.9955,
-  "changePct": -0.909,
-  "changePctMeta": -0.909,
-  "changePctSeries": -0.9091,
-  "asOf": "2026-12-15 03:09"
+  "now": 4900.0,
+  "prev": 4910.0164,
+  "change": -10.0164,
+  "changePct": -0.204,
+  "changePctMeta": -0.204,
+  "changePctSeries": -0.2037,
+  "asOf": "2026-12-16 02:33"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,18 +706,18 @@
    "ceo": "Mr. Hwa-Eung  Kim (Chief Executive Officer and Director)"
   },
   "summaryBar": {
-   "dayLow": 4860.0,
+   "dayLow": 4895.0,
    "dayHigh": 4950.0,
    "week52Low": 4730.0,
    "week52High": 9300.0,
-   "marketCap": 98660163584.0,
-   "volume": 4959,
-   "avgVolume": 14277,
-   "avgVolume10": 10126
+   "marketCap": 98559590400.0,
+   "volume": 4060,
+   "avgVolume": 14053,
+   "avgVolume10": 10561
   },
   "valuation": {
-   "forwardPE": 8.464193,
-   "psr": 0.069452,
+   "forwardPE": 8.455565,
+   "psr": 0.069381,
    "dividendYield": 0.0265,
    "dividendRate": 130.0,
    "payoutRatio": 0.4676,
@@ -726,11 +726,11 @@
    "operatingMargin": 0.00222,
    "revenue": 1420552175616.0,
    "revenueGrowth": -0.021,
-   "change52w": -0.225352,
-   "ma50": 5156.4
+   "change52w": -0.224329,
+   "ma50": 5142.4
   },
   "holding": {
-   "heldInstitutions": 0.01568,
+   "heldInstitutions": 0.01572,
    "heldInsiders": 0.48835
   }
  },
@@ -742,22 +742,22 @@
    "published": "Tue, 12 May 2026 07:00:00 GMT"
   },
   {
-   "title": "\"현대리바트, 주가 반등 어려워…건설업황 회복 지연\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83Zmx4NmhyaFRySUhaZTJBZ29UWF91cUQxYjZtWmFiY251TGlabldhWlhmbFdTQUpxVVBrTjJBWlN6dkR4YW5TalVIMlY4ZGlUYXpoM2pKVTNoNVpNTXBzUVZ0SFRyZWNjcEE?oc=5",
-   "media": "중기이코노미",
-   "published": "Wed, 04 Nov 2026 08:00:00 GMT"
-  },
-  {
    "title": "\"백화점 그룹사 지원도 역부족\"…리바트·까사·한샘, 수익성 개선 난항",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41N01YdXp6SHZEbUJOTmpsVk5FcXRENTVPcmpCZGZ4UGxXNzkxMkhLVHNOMkFOaG5yMEZuZGMtdndiS0dqU1RrTk52SDRqTGx5OGdXQzNvRzVlWHJW?oc=5",
    "media": "뉴스핌",
-   "published": "Thu, 26 Nov 2026 21:00:00 GMT"
+   "published": "Fri, 27 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "윤기철 대표이사, 현대리바트 주식 보유 보고 의무 해제",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NUjl2Nkk3OGJZS1pIOTItekthUHZXamlEb0lNQmY5YldkdndVd1F6NTg3N2pJV0VFUXc3aE1sT2VIM2QyMi1YN1oyUGlSZHpZekYtRWZiajYtUi1HNGppU0pEVkNCQ2c2aG9lZkwxM2l4U28?oc=5",
    "media": "디지털투데이",
    "published": "Wed, 25 Mar 2026 07:00:00 GMT"
+  },
+  {
+   "title": "현대리바트 1억 투자한 직장인, 6개월 뒤…계좌 보니 한숨만 [윤현주의 主食이 주식]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SRTR2djFMMDFNYncyY0hVd0NwYktxbWxnOFVmaF9RbDhoYU5fNXJlbURYWlpDNGpGaU54cG5aOWZmLWIzaTRTOHVGWFZoaUwwRUdoWVh2STF1UQ?oc=5",
+   "media": "한국경제",
+   "published": "Sat, 09 Nov 2024 08:00:00 GMT"
   }
  ]
 }
