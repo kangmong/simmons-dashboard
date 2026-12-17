@@ -4,12 +4,11 @@
  "symbol": "021240.KS",
  "market": "KOSPI",
  "note": "정수기·매트리스 렌털(비렉스)",
- "generatedAt": "2026-12-17T02:54:38+09:00",
+ "generatedAt": "2026-12-17T23:14:23+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-16", 88100.0, 92600.0, 87950.0, 90000.0, 374538],
    ["2025-12-17", 90300.0, 91000.0, 89200.0, 90000.0, 154706],
    ["2025-12-18", 90500.0, 91000.0, 88300.0, 89700.0, 152697],
    ["2025-12-19", 90400.0, 90700.0, 88200.0, 88700.0, 219717],
@@ -252,10 +251,12 @@
    ["2026-12-10", 105800.0, 107500.0, 102800.0, 106100.0, 185677],
    ["2026-12-11", 106000.0, 108200.0, 104800.0, 106800.0, 127884],
    ["2026-12-14", 106900.0, 108400.0, 106000.0, 108000.0, 69911],
-   ["2026-12-15", 108300.0, 108400.0, 98800.0, 100100.0, 202830]
+   ["2026-12-15", 108300.0, 108400.0, 98800.0, 100100.0, 202830],
+   ["2026-12-16", 99600.0, 101400.0, 96900.0, 97800.0, 108477],
+   ["2026-12-17", 98100.0, 98800.0, 96300.0, 97000.0, 102679]
   ],
   "1wk": [
-   ["2021-12-12", 75800.0, 77000.0, 74500.0, 76100.0, 307943],
+   ["2021-12-12", 76000.0, 76200.0, 74500.0, 76100.0, 157318],
    ["2021-12-19", 74900.0, 78700.0, 74500.0, 77400.0, 550476],
    ["2021-12-26", 77600.0, 78100.0, 74100.0, 74400.0, 457178],
    ["2022-01-02", 73600.0, 75000.0, 71600.0, 73400.0, 714564],
@@ -516,8 +517,8 @@
    ["2026-11-22", 103100.0, 106000.0, 94300.0, 98100.0, 752213],
    ["2026-11-29", 98400.0, 100300.0, 93600.0, 99600.0, 914338],
    ["2026-12-06", 100500.0, 108500.0, 99300.0, 106800.0, 763514],
-   ["2026-12-13", 106900.0, 108400.0, 98800.0, 100100.0, 272741],
-   ["2026-12-16", 0.0, 0.0, 0.0, 97800.0, 0]
+   ["2026-12-13", 106900.0, 108400.0, 96900.0, 97800.0, 381218],
+   ["2026-12-17", 98100.0, 98800.0, 96300.0, 97000.0, 102679]
   ],
   "1mo": [
    ["2016-12-31", 88900.0, 93400.0, 85300.0, 87500.0, 2750526],
@@ -639,8 +640,8 @@
    ["2026-08-31", 96000.0, 109200.0, 93500.0, 99400.0, 4054815],
    ["2026-09-30", 99600.0, 111800.0, 98200.0, 104000.0, 3635124],
    ["2026-10-31", 104100.0, 110000.0, 94300.0, 99200.0, 3468912],
-   ["2026-11-30", 98400.0, 108500.0, 93600.0, 100100.0, 1768017],
-   ["2026-12-16", 0.0, 0.0, 0.0, 97800.0, 0]
+   ["2026-11-30", 98400.0, 108500.0, 93600.0, 97800.0, 1876494],
+   ["2026-12-17", 98100.0, 98800.0, 96300.0, 97000.0, 102679]
   ]
  },
  "candleFormat": [
@@ -681,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 97800.0,
-  "prev": 100100.305,
-  "change": -2300.305,
-  "changePct": -2.298,
-  "changePctMeta": -2.298,
-  "changePctSeries": -2.2977,
-  "asOf": "2026-12-16 06:30"
+  "now": 97000.0,
+  "prev": 97800.004,
+  "change": -800.004,
+  "changePct": -0.818,
+  "changePctMeta": -0.818,
+  "changePctSeries": -0.818,
+  "asOf": "2026-12-17 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -705,19 +706,19 @@
    "ceo": "Mr. Jang-Won  Seo (CEO, President & Director)"
   },
   "summaryBar": {
-   "dayLow": 0.0,
-   "dayHigh": 0.0,
-   "week52Low": 0.0,
+   "dayLow": 96300.0,
+   "dayHigh": 98800.0,
+   "week52Low": 68800.0,
    "week52High": 111800.0,
-   "marketCap": 6858607689728.0,
-   "volume": 0,
-   "avgVolume": 177379,
-   "avgVolume10": 151593
+   "marketCap": 6802504679424.0,
+   "volume": 102679,
+   "avgVolume": 176228,
+   "avgVolume10": 142358
   },
   "valuation": {
-   "forwardPE": 8.779865,
-   "psr": 1.253074,
-   "dividendYield": 0.0405,
+   "forwardPE": 8.708046,
+   "psr": 1.242824,
+   "dividendYield": 0.0415,
    "dividendRate": 4057.0,
    "payoutRatio": 0.3819,
    "beta": 0.55,
@@ -725,38 +726,38 @@
    "operatingMargin": 0.17295,
    "revenue": 5473425686528.0,
    "revenueGrowth": 0.137,
-   "change52w": 0.112222,
-   "ma50": 103152.0
+   "change52w": 0.090301,
+   "ma50": 103092.0
   },
   "holding": {
-   "heldInstitutions": 0.50759,
+   "heldInstitutions": 0.50792,
    "heldInsiders": 0.28668
   }
  },
  "news": [
   {
-   "title": "코웨이 주가 하락 중",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yUjRUVDYtR1NhcXFVNjNrUHJkZXlGZUZqRmdvYkxiTU52bzg4aTVqOEtYTFlvOW1rUnVma1lpa29RS0ptdW9mdmZtc05ReHJFZ2F4M2FzU1VCQklQMy1BZUYwZV9RNThUV0loOHhucmVGbXY4?oc=5",
+   "title": "코웨이 주가 800원 하락 후 장마감",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iajc1Z2dTRWtaS1d3YzVzc3hoandLb2hHbW5HMWNDYndDZmJmNmgyMEZxNTY5NzhQME9CS1BBTDdpZlh6bmJzVF93YW1fVWV5OFNILTB3dDZSOWoyTUZ1NGJiYTdEbktkdzNnWS1PSE0zd1dZ?oc=5",
    "media": "아시아뉴스통신",
-   "published": "Wed, 16 Dec 2026 00:36:09 GMT"
+   "published": "Thu, 17 Dec 2026 06:47:56 GMT"
+  },
+  {
+   "title": "코웨이 주가 하락 중",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIZDlGeml6cklIOVB1a1VpSXBudlBoNS1WT29yNkUyLUxBekFmLWJ2RDBVYXZtd2lxTHRBSm1RczNManZaVXl6STBfMzV3UTBwajRRZXlRZWs0WTVzR2tKY0dGdWJxaXJwUnNaUlRZclZlT005?oc=5",
+   "media": "아시아뉴스통신",
+   "published": "Thu, 17 Dec 2026 00:35:19 GMT"
+  },
+  {
+   "title": "[금융트렌드] 코웨이 주가는 견고한 우상향? 주가 흐름·변동 요인 분석",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwNHFINkNEY2NpV2RUeGI4amEzOE1WLU5Nb2V1ZkdERmFYTkhEa2p6RU4yQ2RZUXp6aFhXVkJKaElzcVRsY0h3SThQdFZGU214M2hSQS16aFZSQ2I2cExrT1poeTV6eG_SAWtBVV95cUxPdEQ2a0xXNXJVbWYwREJwamtEVHVBazNWTGx0aHNkVEt0cVpaakR1SlVQU09nYWdzaDhtWWc0dFhmcXY3U3ZPVUpVT3ZJOHBzTF9tQ280RndlMm9yeHpkVlJjTjg4VV9keUdLbw?oc=5",
+   "media": "핸드메이커",
+   "published": "Thu, 12 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "코웨이 주가 뛰자 넷마블 '지분 확대 셈법' 꼬였다",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PcVpfbHBacTNqcGpLOHE2VFhaM2ZnSlcyZTJPV2tHWS1SS01Bdm05X1FVMXBSNmtmbWtxLUdFNnd3Y3Q5RlhvRHdzTGlEYlE?oc=5",
    "media": "딜사이트",
    "published": "Tue, 13 Oct 2026 07:00:00 GMT"
-  },
-  {
-   "title": "코웨이 주가 7,900원 하락 후 장마감",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95LVhfOXptRFBEOVRhdHhyNVlWTGIzOHE2TlhnY25nUnhmT1Frc182QVhwV2Fhd2Rfc2VMUTlvemZJeHJfc0VqbGpxdmlQMlNzRC1tN2FZeU5xejB0YklzZDFUbkxodXpmTEk4TFhpNlNhSTBl?oc=5",
-   "media": "아시아뉴스통신",
-   "published": "Tue, 15 Dec 2026 06:47:44 GMT"
-  },
-  {
-   "title": "넷마블, 코웨이 지배력 강화…1500억 지분 매입 조기 완료",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NWmFCYWN3emxqMXZjOVJSeTB5TGVpVkZqRVk1eFgyZjh3cVdMRmFhTURoOFpxb2l6UmhhMzZvNUNTWGRkZkNKNzhpbG9VeV9oeFdXbDdNQ3pwMFFh?oc=5",
-   "media": "뉴스핌",
-   "published": "Mon, 07 Dec 2026 08:45:00 GMT"
   }
  ]
 }

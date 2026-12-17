@@ -4,12 +4,11 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-17T02:54:52+09:00",
+ "generatedAt": "2026-12-17T23:14:38+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-16", 46500.0, 46500.0, 45550.0, 46000.0, 35100],
    ["2025-12-17", 46200.0, 46350.0, 45700.0, 46150.0, 28696],
    ["2025-12-18", 46000.0, 46050.0, 45300.0, 45600.0, 19082],
    ["2025-12-19", 46000.0, 46650.0, 45900.0, 46650.0, 28301],
@@ -252,10 +251,12 @@
    ["2026-12-10", 30350.0, 31000.0, 29600.0, 30300.0, 271462],
    ["2026-12-11", 30000.0, 30000.0, 28600.0, 29200.0, 57353],
    ["2026-12-14", 29500.0, 29500.0, 28950.0, 29050.0, 16037],
-   ["2026-12-15", 29100.0, 29100.0, 28150.0, 28200.0, 26747]
+   ["2026-12-15", 29100.0, 29100.0, 28150.0, 28200.0, 26747],
+   ["2026-12-16", 28200.0, 28300.0, 27800.0, 28250.0, 11914],
+   ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 83144]
   ],
   "1wk": [
-   ["2021-12-12", 93300.0, 106000.0, 92900.0, 103000.0, 780519],
+   ["2021-12-12", 97300.0, 106000.0, 96500.0, 103000.0, 536051],
    ["2021-12-19", 103500.0, 106000.0, 94900.0, 97700.0, 970203],
    ["2021-12-26", 98100.0, 98300.0, 90300.0, 92600.0, 653323],
    ["2022-01-02", 92300.0, 94400.0, 86600.0, 89000.0, 602011],
@@ -516,8 +517,8 @@
    ["2026-11-22", 31200.0, 32000.0, 29300.0, 30400.0, 102607],
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
    ["2026-12-06", 30000.0, 31000.0, 28600.0, 29200.0, 376147],
-   ["2026-12-13", 29500.0, 29500.0, 28150.0, 28200.0, 42784],
-   ["2026-12-16", 0.0, 0.0, 0.0, 28250.0, 0]
+   ["2026-12-13", 29500.0, 29500.0, 27800.0, 28250.0, 54698],
+   ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 83144]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -639,8 +640,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 31000.0, 28150.0, 28200.0, 519845],
-   ["2026-12-16", 0.0, 0.0, 0.0, 28250.0, 0]
+   ["2026-11-30", 30250.0, 31000.0, 27800.0, 28250.0, 531759],
+   ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 83144]
   ]
  },
  "candleFormat": [
@@ -681,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 28250.0,
-  "prev": 28200.0858,
-  "change": 49.9142,
-  "changePct": 0.177,
-  "changePctMeta": 0.177,
-  "changePctSeries": 0.1773,
-  "asOf": "2026-12-16 06:30"
+  "now": 28550.0,
+  "prev": 28249.9852,
+  "change": 300.0148,
+  "changePct": 1.062,
+  "changePctMeta": 1.062,
+  "changePctSeries": 1.0619,
+  "asOf": "2026-12-17 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -705,19 +706,19 @@
    "ceo": "Eugene  Kim (Chief Executive Officer)"
   },
   "summaryBar": {
-   "dayLow": 0.0,
-   "dayHigh": 0.0,
-   "week52Low": 0.0,
+   "dayLow": 27800.0,
+   "dayHigh": 28700.0,
+   "week52Low": 27800.0,
    "week52High": 54800.0,
-   "marketCap": 464043606016.0,
-   "volume": 0,
-   "avgVolume": 36531,
-   "avgVolume10": 50165
+   "marketCap": 468971487232.0,
+   "volume": 83144,
+   "avgVolume": 36398,
+   "avgVolume10": 47172
   },
   "valuation": {
-   "forwardPE": 18.877926,
-   "psr": 0.294719,
-   "dividendYield": 0.2128,
+   "forwardPE": 19.0784,
+   "psr": 0.297849,
+   "dividendYield": 0.2124,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
    "beta": 0.8,
@@ -725,11 +726,11 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.388949,
-   "ma50": 35734.0
+   "change52w": -0.380482,
+   "ma50": 35498.0
   },
   "holding": {
-   "heldInstitutions": 0.15543,
+   "heldInstitutions": 0.15545,
    "heldInsiders": 0.35727
   }
  },
@@ -741,22 +742,22 @@
    "published": "Tue, 15 Dec 2026 06:08:01 GMT"
   },
   {
+   "title": "[표] 12월 17일 애프터마켓 상승 종목 및 최근 동향",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNNzdwLVNfVzBQY1Y2QnV5S1VYbFVYYXFXVWZnMW9MRDlBTHhXOUdrQ1JFYXZoSElNRnlIeXJXaFR3c0lTaVpXQkNxeE1xbDNWX0wwQ2NVVmtyVkkx?oc=5",
+   "media": "뉴스핌",
+   "published": "Thu, 17 Dec 2026 09:03:00 GMT"
+  },
+  {
+   "title": "한샘, 300억 원 자기주식 취득 신탁계약 체결…취득예정 1,061,947주",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NZF9jcFJXWGJ2dkN4YkVVLWFPbHQzazNGcEJ4dlBYX253dUdMVkhmMDlnUnc3VGtLd2o5d1FPR1lCT1BKOXNBYWs5ZC12WWd1QXJudnp4aXBYVnlWVDNreWY0dFJ5SEo3MU5sWQ?oc=5",
+   "media": "파이낸스투데이",
+   "published": "Thu, 17 Dec 2026 07:42:46 GMT"
+  },
+  {
    "title": "KB증권 \"한샘 목표주가 하향, 소비 위축·주택시장 침체에 단기 실적 부담 이어질 것\"",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tbklnT1VkN0EzaXRKZjBNbUh4ZldmeS13My1mRkc2SUxfNDlhNmNIMmh2TXo2MVU3NGFlZlVZS1hsb0xLMnlVSk81cHZQZ3NHY2puWXhmeWI3VTVRZHNmaUJ2TWwySTJ0b1ZEMmJGbENObDQ?oc=5",
    "media": "비즈니스포스트",
    "published": "Tue, 15 Dec 2026 01:40:09 GMT"
-  },
-  {
-   "title": "한샘, '지역사회공헌 인정제' 6년 연속 선정",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mcXg1NVpoNUZJbDRZMGJuR2dCSHVpbGl3ZHZyajR1dnFJVWFLXzRwM1M3bjE4YVZlcmZrblQ0SmMyUEQybjhDNXpDQTRkWDlIblg5UGpUSlJfbkhm?oc=5",
-   "media": "뉴스핌",
-   "published": "Tue, 15 Dec 2026 00:34:00 GMT"
-  },
-  {
-   "title": "“반등장에 또 혼자 삽질”…코스피 22% 뛸 때 37% 빠진 한샘[종목e슈]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHdjY3VSTTNSMmxYYV9rWkRtY1BNUXJwQWNoUjZwQnZZNUFBWW52WHM1QktWeU54STQ2d0hUa0QtMjhtUVZrZUJNc21mUV9vS0w1b2tRSXpkUUdwYXZmRzBMN1RCcmNrOTFsSTZfb01uTldoMDl4NzYtVmRoM2FJQw?oc=5",
-   "media": "이데일리",
-   "published": "Mon, 14 Dec 2026 15:00:03 GMT"
   }
  ]
 }

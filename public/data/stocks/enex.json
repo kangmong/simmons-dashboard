@@ -4,12 +4,11 @@
  "symbol": "011090.KS",
  "market": "KOSPI",
  "note": "주방·가구",
- "generatedAt": "2026-12-17T02:55:01+09:00",
+ "generatedAt": "2026-12-17T23:14:47+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-16", 3130.0, 3135.0, 2995.0, 3050.0, 111906],
    ["2025-12-17", 3050.0, 3050.0, 2925.0, 2995.0, 86610],
    ["2025-12-18", 3065.0, 3065.0, 2915.0, 2950.0, 68717],
    ["2025-12-19", 2955.0, 2975.0, 2870.0, 2900.0, 77090],
@@ -252,10 +251,12 @@
    ["2026-12-10", 1568.0, 1750.0, 1568.0, 1654.0, 136365],
    ["2026-12-11", 1654.0, 1654.0, 1555.0, 1600.0, 41771],
    ["2026-12-14", 1610.0, 1750.0, 1602.0, 1703.0, 81752],
-   ["2026-12-15", 1703.0, 1725.0, 1688.0, 1700.0, 22952]
+   ["2026-12-15", 1703.0, 1725.0, 1688.0, 1700.0, 22952],
+   ["2026-12-16", 1662.0, 1731.0, 1604.0, 1723.0, 34647],
+   ["2026-12-17", 1690.0, 1745.0, 1624.0, 1720.0, 21724]
   ],
   "1wk": [
-   ["2021-12-12", 13350.0, 13400.0, 12600.0, 13000.0, 266861],
+   ["2021-12-12", 12825.0, 13075.0, 12600.0, 13000.0, 130604],
    ["2021-12-19", 13075.0, 13600.0, 12325.0, 13000.0, 1071912],
    ["2021-12-26", 13025.0, 13575.0, 12825.0, 13125.0, 785505],
    ["2022-01-02", 13125.0, 14175.0, 12925.0, 13525.0, 1971889],
@@ -516,8 +517,8 @@
    ["2026-11-22", 1616.0, 1695.0, 1499.0, 1610.0, 366065],
    ["2026-11-29", 1611.0, 1783.0, 1500.0, 1565.0, 259333],
    ["2026-12-06", 1564.0, 1750.0, 1478.0, 1600.0, 278575],
-   ["2026-12-13", 1610.0, 1750.0, 1602.0, 1700.0, 104704],
-   ["2026-12-16", 0.0, 0.0, 0.0, 1723.0, 0]
+   ["2026-12-13", 1610.0, 1750.0, 1602.0, 1723.0, 139351],
+   ["2026-12-17", 1690.0, 1745.0, 1624.0, 1720.0, 21724]
   ],
   "1mo": [
    ["2016-12-31", 11700.0, 12750.0, 10675.0, 11300.0, 790862],
@@ -639,8 +640,8 @@
    ["2026-08-31", 1500.0, 1944.0, 1117.0, 1425.0, 7842156],
    ["2026-09-30", 1420.0, 1990.0, 1255.0, 1725.0, 2576478],
    ["2026-10-31", 1720.0, 1820.0, 1497.0, 1649.0, 1766242],
-   ["2026-11-30", 1675.0, 1783.0, 1478.0, 1700.0, 584991],
-   ["2026-12-16", 0.0, 0.0, 0.0, 1723.0, 0]
+   ["2026-11-30", 1675.0, 1783.0, 1478.0, 1723.0, 619638],
+   ["2026-12-17", 1690.0, 1745.0, 1624.0, 1720.0, 21724]
   ]
  },
  "candleFormat": [
@@ -681,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 1723.0,
-  "prev": 1699.999,
-  "change": 23.001,
-  "changePct": 1.353,
-  "changePctMeta": 1.353,
-  "changePctSeries": 1.3529,
-  "asOf": "2026-12-16 06:30"
+  "now": 1720.0,
+  "prev": 1722.998,
+  "change": -2.998,
+  "changePct": -0.174,
+  "changePctMeta": -0.174,
+  "changePctSeries": -0.1741,
+  "asOf": "2026-12-17 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,17 +707,17 @@
    "ceo": "Mr. Jin-Gyu  Park (Chairman & CEO)"
   },
   "summaryBar": {
-   "dayLow": 0.0,
-   "dayHigh": 0.0,
-   "week52Low": 0.0,
+   "dayLow": 1624.0,
+   "dayHigh": 1745.0,
+   "week52Low": 908.0,
    "week52High": 3065.0,
-   "marketCap": 20429703168.0,
-   "volume": 0,
-   "avgVolume": 97665,
-   "avgVolume10": 53023
+   "marketCap": 20394133504.0,
+   "volume": 21724,
+   "avgVolume": 92974,
+   "avgVolume10": 50936
   },
   "valuation": {
-   "psr": 0.11174,
+   "psr": 0.111546,
    "dividendYield": 0.0,
    "payoutRatio": 0.0,
    "beta": 0.234,
@@ -724,8 +725,8 @@
    "operatingMargin": -0.05504,
    "revenue": 182832300032.0,
    "revenueGrowth": -0.124,
-   "change52w": -0.432387,
-   "ma50": 1661.14
+   "change52w": -0.415932,
+   "ma50": 1664.82
   },
   "holding": {
    "heldInstitutions": 0.00031,
@@ -734,10 +735,16 @@
  },
  "news": [
   {
-   "title": "에넥스 조기상 이사, 보통주 5000주 보유… 지분율 0.04%",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04UHIwVjVZLVkzQlBVZ0FjTlQtUHp3VGxCMVhpX0c3WnJHT0R6OVM4aDN0cDFHMTJnR2tGdlFmYkNEMWhyRzVfMmRXMWJNX05zVVFlbjQxQkhwd1d6TE9OSHZNLWZCS211alViSQ?oc=5",
-   "media": "파이낸스투데이",
-   "published": "Mon, 14 Dec 2026 06:55:16 GMT"
+   "title": "에넥스 10%이상주주 박진규 사내이사, 소유 주식 수량 55만3235주 감소…소유 지분율 4.66%p 하락",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03YllmUVpfWlIybEwyM3VmMVk3ZXY1bW0xRXVKendKZnlvSXBVZkJkVVFXLXA4NjJrY0dtWHBpbmxmTHN6NGNTSWZ3X3F3THdjWlVIMkFhRjdVNGhKRF9JLWVQaG53c3hjWTZLaTdBZnhBU3JBVWdnalRSSQ?oc=5",
+   "media": "디지털투데이",
+   "published": "Thu, 17 Dec 2026 08:32:09 GMT"
+  },
+  {
+   "title": "박진규 사내이사, 에넥스 주식 55만3235주 ↓…지분율 16.82%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pN3lrWnRnQlVuNGdjdXlVdHpNZWNMY2lLLTdBMmdHTkxTSVVHZ1VXWUpQOUdrdEF1NGJ6MUZWMGdacGxRaFFhZENmSkxkSUt3OEJfZjBNS2dJZDRWbTdVcGszYlJLZ3pmRzlHb2wzS0dWZ2s?oc=5",
+   "media": "데이터투자",
+   "published": "Thu, 17 Dec 2026 07:49:32 GMT"
   },
   {
    "title": "에넥스, 개미들 '애국기업 살리기'에 주가 급등…\"본업 경쟁력으로 보답\"",
@@ -746,16 +753,10 @@
    "published": "Wed, 15 Jul 2026 07:00:00 GMT"
   },
   {
-   "title": "에넥스, 액면병합 뒤에도 주가 부진…자본잠식 바이오사 20억 투자 논란",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVkFya2lvLXJIaFd0MUtGX0ZMWUZCX1p4d055VjJQU1lKeFhoaUU5S2l6VVhnakhxNkdqa2tlWW5sUVk3SzdlbjdfWXdiY2JzR1pNd3VUVlZZd2J0Nk5yYk02eS0zNmhq?oc=5",
-   "media": "녹색경제신문",
-   "published": "Fri, 12 Jun 2026 07:00:00 GMT"
-  },
-  {
-   "title": "[특징주] 에넥스, 시총 미달 관리종목 지정 우려에…25% 급락",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGFvMlV5anlOSXR6am54QmpUUUVINXhhZlhIVmRBU3lNSEJVQkRDNWtrY2Z1eGlpajh5Y2dpSWhMOFVYanpzZ0p4a0VDcUF0d2VSSlFMWEdfeldDUUM0SUo4dGxPS3NUaEVXWjdMTkRqNHZUVFJCYVdFZmUxcGREa3owS2RvNmNa0gGcAUFVX3lxTE5EeGJFdU5hdDh2WEd5N0R2T3NnYVdFSU9nOEs1Vld1OFVEUzRhdW51MnRLUXhnQ09NdWhOaFl0QUFlb19oeVVtamlqNW9QLXJmQjFwaWw4SnlLcFFSS3hrR0VZOFJPQnQ1UE9YbTZwbUxCbFBTSHFLSWFQcTEtbWt1MjFvaEQwaDV1MXNERV9DOGpiZkk5QTBwbDFYZg?oc=5",
-   "media": "Chosunbiz",
-   "published": "Mon, 31 Aug 2026 07:00:00 GMT"
+   "title": "에넥스 조기상 이사, 보통주 5000주 보유… 지분율 0.04%",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04UHIwVjVZLVkzQlBVZ0FjTlQtUHp3VGxCMVhpX0c3WnJHT0R6OVM4aDN0cDFHMTJnR2tGdlFmYkNEMWhyRzVfMmRXMWJNX05zVVFlbjQxQkhwd1d6TE9OSHZNLWZCS211alViSQ?oc=5",
+   "media": "파이낸스투데이",
+   "published": "Mon, 14 Dec 2026 06:55:16 GMT"
   }
  ]
 }

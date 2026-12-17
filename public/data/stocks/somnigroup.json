@@ -4,12 +4,11 @@
  "symbol": "SGI",
  "market": "NYSE",
  "note": "Tempur·Sealy·Mattress Firm 보유",
- "generatedAt": "2026-12-17T02:55:11+09:00",
+ "generatedAt": "2026-12-17T23:14:56+09:00",
  "currency": "USD",
  "exchange": "NYQ",
  "candles": {
   "1d": [
-   ["2025-12-16", 92.89, 93.89, 90.1, 91.1, 1547400],
    ["2025-12-17", 91.12, 91.66, 88.82, 88.98, 2030600],
    ["2025-12-18", 89.63, 91.73, 89.17, 89.96, 2134300],
    ["2025-12-19", 89.44, 90.53, 89.38, 89.87, 3557300],
@@ -260,7 +259,7 @@
    ["2026-12-11", 62.7, 65.53, 62.7, 63.72, 3598900],
    ["2026-12-14", 64.52, 64.52, 60.79, 60.98, 3062100],
    ["2026-12-15", 61.52, 62.21, 59.24, 59.44, 3369500],
-   ["2026-12-16", 58.86, 59.19, 57.84, 59.065, 855083]
+   ["2026-12-16", 58.86, 59.29, 57.5, 57.63, 3272500]
   ],
   "1wk": [
    ["2021-12-13", 47.39, 47.53, 45.13, 45.66, 6788500],
@@ -524,8 +523,8 @@
    ["2026-11-23", 59.33, 65.22, 58.92, 64.85, 9309200],
    ["2026-11-30", 64.99, 66.72, 61.61, 64.97, 13144400],
    ["2026-12-07", 64.74, 65.53, 60.76, 63.72, 17214500],
-   ["2026-12-14", 64.52, 64.52, 59.24, 59.44, 6431600],
-   ["2026-12-16", 58.86, 59.19, 57.84, 59.065, 855083]
+   ["2026-12-14", 64.52, 64.52, 57.5, 57.63, 9704100],
+   ["2026-12-16", 58.86, 59.28, 57.51, 57.63, 3272470]
   ],
   "1mo": [
    ["2017-01-01", 17.14, 17.6125, 10.6275, 10.75, 209526800],
@@ -647,8 +646,8 @@
    ["2026-09-01", 63.88, 70.94, 60.99, 62.11, 71152000],
    ["2026-10-01", 62.0, 66.2, 60.08, 63.56, 55222700],
    ["2026-11-01", 64.51, 70.62, 57.5, 63.28, 76271500],
-   ["2026-12-01", 62.66, 66.72, 60.76, 60.98, 29987400],
-   ["2026-12-16", 58.86, 59.19, 57.84, 59.065, 855090]
+   ["2026-12-01", 62.66, 66.72, 57.5, 57.63, 36629400],
+   ["2026-12-16", 58.86, 59.28, 57.51, 57.63, 3272470]
   ]
  },
  "candleFormat": [
@@ -689,13 +688,13 @@
   }
  ],
  "quote": {
-  "now": 59.065,
-  "prev": 59.4401,
-  "change": -0.3751,
-  "changePct": -0.631,
-  "changePctMeta": -0.631,
-  "changePctSeries": -0.6309,
-  "asOf": "2026-12-16 17:55"
+  "now": 57.63,
+  "prev": 59.4399,
+  "change": -1.8099,
+  "changePct": -3.045,
+  "changePctMeta": -3.045,
+  "changePctSeries": -3.0451,
+  "asOf": "2026-12-16 21:00"
  },
  "source": "Yahoo Finance",
  "aka": "구 Tempur Sealy International (티커 TPX → 2025-02-18 SGI 로 변경)",
@@ -715,23 +714,23 @@
    "ceo": "Mr. Scott L. Thompson (Chairman of the Board, CEO & President), Mr. H. Clifford Buster III (Chief Executive Officer of Tempur Sealy North America)"
   },
   "summaryBar": {
-   "dayLow": 57.84,
-   "dayHigh": 59.19,
+   "dayLow": 57.51,
+   "dayHigh": 59.28,
    "week52Low": 57.5,
    "week52High": 98.56,
-   "marketCap": 13599712256.0,
-   "volume": 855090,
-   "avgVolume": 3109709,
-   "avgVolume10": 2998740
+   "marketCap": 13269304320.0,
+   "volume": 3272470,
+   "avgVolume": 3117660,
+   "avgVolume10": 3171120
   },
   "valuation": {
-   "trailingPE": 24.306583,
-   "forwardPE": 16.780735,
-   "pbr": 2.934761,
+   "trailingPE": 23.71605,
+   "forwardPE": 16.373043,
+   "pbr": 2.86346,
    "eps": 2.43,
    "bps": 20.126,
-   "psr": 1.733728,
-   "dividendYield": 0.0112,
+   "psr": 1.691607,
+   "dividendYield": 0.0118,
    "dividendRate": 0.68,
    "payoutRatio": 0.2716,
    "beta": 1.281,
@@ -739,13 +738,20 @@
    "operatingMargin": 0.13907,
    "revenue": 7844199936.0,
    "revenueGrowth": 0.108,
-   "change52w": -0.314677,
-   "ma50": 63.1014
+   "change52w": -0.359382,
+   "ma50": 62.9422
   },
   "holding": {
    "heldInstitutions": 1.07931,
    "heldInsiders": 0.03084
   }
  },
- "news": []
+ "news": [
+  {
+   "title": "Stanley Druckenmiller and 8 Other Big Funds Bought Somnigroup International. It’s 38% Below Its High. Bargain or Trap?",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd3pLM3o3OHNPeWdSYVlaZUZUaTlrNV9lUFFtU01xMXFVVGw5Yi13Nk14MzR6cGdodXgzM0FZSU04QzV0WTBEaGpBYkstZXR0dGdwa3hocVNzZnktcHFydkJTOE5PQjVEM0ZJV1Q2Wld3a0dheDRUaElJWWxjM1FVZmh4RmQtbmVsZ2VXTlpiUldjWlprakJCcGlJOVJucW1EcmNKWWFrbzhnU3U2ZUwyQUp1NGJzcU5hN2VKOGd2UXM1Y0FEdHpuejVDZUhUNjh3dDNwanBSeU5DZw?oc=5",
+   "media": "TIKR.com",
+   "published": "Thu, 17 Dec 2026 13:31:18 GMT"
+  }
+ ]
 }

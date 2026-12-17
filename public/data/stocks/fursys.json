@@ -4,12 +4,11 @@
  "symbol": "016800.KS",
  "market": "KOSPI",
  "note": "가구. 시디즈·일룸 계열",
- "generatedAt": "2026-12-17T02:54:42+09:00",
+ "generatedAt": "2026-12-17T23:14:28+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-16", 49300.0, 50800.0, 49050.0, 50300.0, 2043],
    ["2025-12-17", 49800.0, 50500.0, 49000.0, 50000.0, 5041],
    ["2025-12-18", 49850.0, 50500.0, 49100.0, 49650.0, 2907],
    ["2025-12-19", 50100.0, 50300.0, 49400.0, 50100.0, 545],
@@ -252,10 +251,12 @@
    ["2026-12-10", 23650.0, 24500.0, 23500.0, 23600.0, 319],
    ["2026-12-11", 23750.0, 23750.0, 22800.0, 23600.0, 514],
    ["2026-12-14", 23700.0, 23700.0, 23150.0, 23550.0, 117],
-   ["2026-12-15", 23650.0, 23650.0, 23350.0, 23550.0, 257]
+   ["2026-12-15", 23650.0, 23650.0, 23350.0, 23550.0, 257],
+   ["2026-12-16", 22950.0, 23700.0, 22950.0, 23500.0, 347],
+   ["2026-12-17", 23500.0, 29000.0, 23350.0, 29000.0, 3246]
   ],
   "1wk": [
-   ["2021-12-12", 36050.0, 36450.0, 35700.0, 36100.0, 3313],
+   ["2021-12-12", 36450.0, 36450.0, 35700.0, 36100.0, 1319],
    ["2021-12-19", 36150.0, 37800.0, 35600.0, 36200.0, 4720],
    ["2021-12-26", 36250.0, 36450.0, 35400.0, 35800.0, 3741],
    ["2022-01-02", 35600.0, 35900.0, 34550.0, 34850.0, 7386],
@@ -516,8 +517,8 @@
    ["2026-11-22", 24550.0, 24600.0, 23350.0, 24450.0, 3297],
    ["2026-11-29", 24750.0, 24750.0, 23500.0, 23950.0, 3008],
    ["2026-12-06", 24650.0, 24650.0, 22700.0, 23600.0, 5091],
-   ["2026-12-13", 23700.0, 23700.0, 23150.0, 23550.0, 374],
-   ["2026-12-16", 0.0, 0.0, 0.0, 23500.0, 0]
+   ["2026-12-13", 23700.0, 23700.0, 22950.0, 23500.0, 721],
+   ["2026-12-17", 23500.0, 29000.0, 23350.0, 29000.0, 3246]
   ],
   "1mo": [
    ["2016-12-31", 32750.0, 33000.0, 31750.0, 32250.0, 30446],
@@ -639,8 +640,8 @@
    ["2026-08-31", 27800.0, 28300.0, 23650.0, 24100.0, 15871],
    ["2026-09-30", 24350.0, 28700.0, 22350.0, 23850.0, 18180],
    ["2026-10-31", 24200.0, 25200.0, 23350.0, 23750.0, 15352],
-   ["2026-11-30", 23800.0, 24650.0, 22700.0, 23550.0, 7978],
-   ["2026-12-16", 0.0, 0.0, 0.0, 23500.0, 0]
+   ["2026-11-30", 23800.0, 24650.0, 22700.0, 23500.0, 8325],
+   ["2026-12-17", 23500.0, 29000.0, 23350.0, 29000.0, 3246]
   ]
  },
  "candleFormat": [
@@ -681,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 23500.0,
-  "prev": 23549.9258,
-  "change": -49.9258,
-  "changePct": -0.212,
-  "changePctMeta": -0.212,
-  "changePctSeries": -0.2123,
-  "asOf": "2026-12-16 06:30"
+  "now": 29000.0,
+  "prev": 23500.0486,
+  "change": 5499.9514,
+  "changePct": 23.404,
+  "changePctMeta": 23.404,
+  "changePctSeries": 23.4043,
+  "asOf": "2026-12-17 06:32"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,18 +707,18 @@
    "ceo": "Mr. Jong-Tae  Lee (Chief Executive Officer, President and Representative Director)"
   },
   "summaryBar": {
-   "dayLow": 0.0,
-   "dayHigh": 0.0,
-   "week52Low": 0.0,
+   "dayLow": 23350.0,
+   "dayHigh": 29000.0,
+   "week52Low": 22350.0,
    "week52High": 50500.0,
-   "marketCap": 210300370944.0,
-   "volume": 0,
-   "avgVolume": 826,
-   "avgVolume10": 760
+   "marketCap": 259519610880.0,
+   "volume": 3246,
+   "avgVolume": 795,
+   "avgVolume10": 638
   },
   "valuation": {
-   "psr": 0.561671,
-   "dividendYield": 0.0425,
+   "psr": 0.693126,
+   "dividendYield": 0.0426,
    "dividendRate": 1000.0,
    "payoutRatio": 0.3487,
    "beta": 0.275,
@@ -725,8 +726,8 @@
    "operatingMargin": 0.00288,
    "revenue": 374419259392.0,
    "revenueGrowth": 0.213,
-   "change52w": -0.529,
-   "ma50": 24023.0
+   "change52w": -0.526687,
+   "ma50": 24007.0
   },
   "holding": {
    "heldInstitutions": 0.16492,
@@ -747,16 +748,16 @@
    "published": "Wed, 29 Jul 2026 07:00:00 GMT"
   },
   {
-   "title": "퍼시스 016800 주간 리포트 | 리틀빗",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuSDdMYVcyeUFFVXdtSjJUdjAzUmpXYUl3dmtoNC0xQkt6aGNOY3hMTllqdDNXVG4yVzNVWmFIUHh0eVlVT2dNVkJDamR2MEtabHdvRlNGQUc5UC1FdlhWZE54a1NMZVppa2JTa2lfUU1Jdw?oc=5",
-   "media": "데일리바이트(DAILY BYTE)",
-   "published": "Sun, 21 Jun 2026 07:32:09 GMT"
-  },
-  {
    "title": "[자사주 점검] 퍼시스, 주주 친화 행보에 자사주 소각 기대",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16WVF1Z092c1NkRFhGb08yVHprRDI2bGE2aTRUdmc5SkQ3Y2pPU0dwcUJFWEZaYXM2R0ZmbVFmZHp0M2xPZmUyZHFYV1ZMSTZESFNNdG1mVmZGNjkzOWdEQl9WMjJJbGxQeWhnOXJCd0E?oc=5",
    "media": "연합인포맥스",
    "published": "Sun, 19 Apr 2026 07:00:00 GMT"
+  },
+  {
+   "title": "퍼시스 016800 주간 리포트 | 리틀빗",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuSDdMYVcyeUFFVXdtSjJUdjAzUmpXYUl3dmtoNC0xQkt6aGNOY3hMTllqdDNXVG4yVzNVWmFIUHh0eVlVT2dNVkJDamR2MEtabHdvRlNGQUc5UC1FdlhWZE54a1NMZVppa2JTa2lfUU1Jdw?oc=5",
+   "media": "데일리바이트(DAILY BYTE)",
+   "published": "Sun, 21 Jun 2026 07:32:09 GMT"
   }
  ]
 }
