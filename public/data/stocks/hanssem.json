@@ -4,12 +4,11 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-17T23:14:38+09:00",
+ "generatedAt": "2026-12-18T22:47:14+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-17", 46200.0, 46350.0, 45700.0, 46150.0, 28696],
    ["2025-12-18", 46000.0, 46050.0, 45300.0, 45600.0, 19082],
    ["2025-12-19", 46000.0, 46650.0, 45900.0, 46650.0, 28301],
    ["2025-12-22", 46950.0, 49500.0, 46700.0, 49500.0, 104650],
@@ -253,10 +252,10 @@
    ["2026-12-14", 29500.0, 29500.0, 28950.0, 29050.0, 16037],
    ["2026-12-15", 29100.0, 29100.0, 28150.0, 28200.0, 26747],
    ["2026-12-16", 28200.0, 28300.0, 27800.0, 28250.0, 11914],
-   ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 83144]
+   ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 80386],
+   ["2026-12-18", 33000.0, 36100.0, 31600.0, 34800.0, 256585]
   ],
   "1wk": [
-   ["2021-12-12", 97300.0, 106000.0, 96500.0, 103000.0, 536051],
    ["2021-12-19", 103500.0, 106000.0, 94900.0, 97700.0, 970203],
    ["2021-12-26", 98100.0, 98300.0, 90300.0, 92600.0, 653323],
    ["2022-01-02", 92300.0, 94400.0, 86600.0, 89000.0, 602011],
@@ -517,8 +516,8 @@
    ["2026-11-22", 31200.0, 32000.0, 29300.0, 30400.0, 102607],
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
    ["2026-12-06", 30000.0, 31000.0, 28600.0, 29200.0, 376147],
-   ["2026-12-13", 29500.0, 29500.0, 27800.0, 28250.0, 54698],
-   ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 83144]
+   ["2026-12-13", 29500.0, 29500.0, 27800.0, 28550.0, 135084],
+   ["2026-12-18", 33000.0, 36100.0, 31600.0, 34800.0, 256585]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -640,8 +639,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 31000.0, 27800.0, 28250.0, 531759],
-   ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 83144]
+   ["2026-11-30", 30250.0, 31000.0, 27800.0, 28550.0, 612145],
+   ["2026-12-18", 33000.0, 36100.0, 31600.0, 34800.0, 256585]
   ]
  },
  "candleFormat": [
@@ -682,13 +681,13 @@
   }
  ],
  "quote": {
-  "now": 28550.0,
-  "prev": 28249.9852,
-  "change": 300.0148,
-  "changePct": 1.062,
-  "changePctMeta": 1.062,
-  "changePctSeries": 1.0619,
-  "asOf": "2026-12-17 06:30"
+  "now": 34800.0,
+  "prev": 28550.098,
+  "change": 6249.902,
+  "changePct": 21.891,
+  "changePctMeta": 21.891,
+  "changePctSeries": 21.8914,
+  "asOf": "2026-12-18 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,18 +705,18 @@
    "ceo": "Eugene  Kim (Chief Executive Officer)"
   },
   "summaryBar": {
-   "dayLow": 27800.0,
-   "dayHigh": 28700.0,
+   "dayLow": 31600.0,
+   "dayHigh": 36100.0,
    "week52Low": 27800.0,
    "week52High": 54800.0,
-   "marketCap": 468971487232.0,
-   "volume": 83144,
-   "avgVolume": 36398,
-   "avgVolume10": 47172
+   "marketCap": 571635990528.0,
+   "volume": 256585,
+   "avgVolume": 37259,
+   "avgVolume10": 52864
   },
   "valuation": {
-   "forwardPE": 19.0784,
-   "psr": 0.297849,
+   "forwardPE": 23.434326,
+   "psr": 0.363052,
    "dividendYield": 0.2124,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
@@ -726,15 +725,27 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.380482,
-   "ma50": 35498.0
+   "change52w": -0.387996,
+   "ma50": 35259.0
   },
   "holding": {
-   "heldInstitutions": 0.15545,
+   "heldInstitutions": 0.15544,
    "heldInsiders": 0.35727
   }
  },
  "news": [
+  {
+   "title": "한샘, 자사주 35% 보유하고도 300억 추가 매입",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zTl9va3FYQUI3WjZCUFFXT0VUSVgzUDNzQkZ2NnlHNGxrN1NhdHNWalBneHF2ekxpZkgwY3RQX0t5aDRYM1BWUW1ZejlVT00?oc=5",
+   "media": "딜사이트",
+   "published": "Fri, 18 Dec 2026 04:44:03 GMT"
+  },
+  {
+   "title": "[장중수급포착] 한샘, 외국인/기관 동시 순매수… 주가 +21.72%",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IdGRtam1JRWVrYWxBZEVNM3kwWVZodDVwTmhBcDR1clllVEJjTVVjR2NPelE1X1d6dGNDeTJKNlVnalNMNHkxd1ZlQU5fZlRMVHVrSmtwZjdMNFE4?oc=5",
+   "media": "뉴스핌",
+   "published": "Fri, 18 Dec 2026 05:35:00 GMT"
+  },
   {
    "title": "\"한샘 주가 반등하려면 꽤 걸릴 것\"…암울한 전망",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oVkN4MTFTRTk4akJXOTlWWUxEYmVScHZRRGJFUlF2ZUdsY2dqWElaWWZxcUoxLUREY2dtYnQtZ3B6RUYtc2ZpbW9oZkt0U2JpUUNLdUJyZlRuUQ?oc=5",
@@ -742,22 +753,10 @@
    "published": "Tue, 15 Dec 2026 06:08:01 GMT"
   },
   {
-   "title": "[표] 12월 17일 애프터마켓 상승 종목 및 최근 동향",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNNzdwLVNfVzBQY1Y2QnV5S1VYbFVYYXFXVWZnMW9MRDlBTHhXOUdrQ1JFYXZoSElNRnlIeXJXaFR3c0lTaVpXQkNxeE1xbDNWX0wwQ2NVVmtyVkkx?oc=5",
-   "media": "뉴스핌",
-   "published": "Thu, 17 Dec 2026 09:03:00 GMT"
-  },
-  {
-   "title": "한샘, 300억 원 자기주식 취득 신탁계약 체결…취득예정 1,061,947주",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NZF9jcFJXWGJ2dkN4YkVVLWFPbHQzazNGcEJ4dlBYX253dUdMVkhmMDlnUnc3VGtLd2o5d1FPR1lCT1BKOXNBYWs5ZC12WWd1QXJudnp4aXBYVnlWVDNreWY0dFJ5SEo3MU5sWQ?oc=5",
-   "media": "파이낸스투데이",
-   "published": "Thu, 17 Dec 2026 07:42:46 GMT"
-  },
-  {
-   "title": "KB증권 \"한샘 목표주가 하향, 소비 위축·주택시장 침체에 단기 실적 부담 이어질 것\"",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tbklnT1VkN0EzaXRKZjBNbUh4ZldmeS13My1mRkc2SUxfNDlhNmNIMmh2TXo2MVU3NGFlZlVZS1hsb0xLMnlVSk81cHZQZ3NHY2puWXhmeWI3VTVRZHNmaUJ2TWwySTJ0b1ZEMmJGbENObDQ?oc=5",
-   "media": "비즈니스포스트",
-   "published": "Tue, 15 Dec 2026 01:40:09 GMT"
+   "title": "[ET특징주]한샘, 300억 자사주 취득 결정에 상승세",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BVEZ6a3JMV1JGbnNvSEM4UERFbHp2Z0U3VnRWV1hKcDFzZVRWRlpLTlZOTk1vaTROalR2dnNJMEFFb0EtanY3bGRkT2FvQQ?oc=5",
+   "media": "전자신문",
+   "published": "Fri, 18 Dec 2026 06:23:03 GMT"
   }
  ]
 }
