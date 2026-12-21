@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "hero": {
     "title": "일일 국제원자재가격 (KOIMA)",
     "subtitle": "주요 글로벌 {item} 가격의 최근 흐름과 변동 요인을 분석하여, 향후 방향성과 구매 의사결정에 필요한 인사이트를 제공합니다.",
@@ -102,17 +102,6 @@
       "detail": "상하이 재고가 급감하면서 구리 가격이 급등하여 1t당 1만 4790달러를 돌파했다.",
       "source": "뉴스 (뉴스 자동 수집)",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yUnlyMWpvTVZlOU5OcTFjUWhiR2JEb1NRd0tKdTdXM1VKb3Y3Yk40bW15V2NJSzF5Z0RReTluSlhBeUY4cXN6SVVTZ1FHcUdEVWd4X3FfcFRqb1o5d292XzJoN3RVWEdLVzVqaTdQVEFDR2xKaGlN?oc=5",
-      "auto": true
-    },
-    {
-      "date": "2026-09-28",
-      "cats": [
-        "petchem"
-      ],
-      "label": "TPC 그룹 공장 가동 중단",
-      "detail": "TPC 그룹의 공장 가동 중단과 나프타 비용 상승으로 미국 라피네이트 시장의 압박이 가중되었다.",
-      "source": "뉴스 (뉴스 자동 수집)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcjQxYUhha3ZuTDRpdVVVMVRWUDhTVXlPZVlSNXNUZTBTaVRnNzFYS0JUbEtIMzQ0QVhSRXVJMnB5NE93TUVSVVBsMU1JTmRLckxnZjlWOTFMZUpjRXd0V1VlZy1RcTQzaW5wM0lvSE9icXlHRFJVanItbDVjRVNvQWp5T0Z4aWR4NGl2MlI3QmdxMkpqbW5uZlg1dkNiSkxHemd5NDZha3RfV2hEcFdaaDhNOHBzYW1leFZNRUhn?oc=5",
       "auto": true
     },
     {
@@ -311,6 +300,50 @@
       "detail": "콩고에서 코발트 수출이 다시 중단되었으며, 중국과 서방 간의 광물 확보 경쟁이 심화되고 있다.",
       "source": "뉴스 (뉴스 자동 수집)",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWFlPOGNVTGFlcEc1Z1ZUZXVpWkNBdjFoamhVbjlBZTVMTG14SUc5SlpJMm1ZOW80SmNNRUprOXRHNWNZVnZULVNYbFR3WmRiclZNR3l0QWx1UQ?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-08",
+      "cats": [
+        "petchem"
+      ],
+      "label": "산업부 나프타 수요 100% 확보",
+      "detail": "산업통상자원부는 연말연초 원유 수요 대비 85%, 나프타는 100%를 확보했다고 밝혔다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mLXBNRjNFT0JBVUc1QmNIOG5hUGw2Q2hZM3hYR1ltc2xtYW42S2NlVW9WTFJXTW5MWVZFbmszeDdfbmtpTUdZWVluX3diQzBMZ1YyRHZkaHRmeDTSAWBBVV95cUxOZnNodWF2Vjg2VG4tekQtbTh3Um5yandLMk9FVi1WOVNzQ1UtMVRqV0FfbkItbGdrZUo2ZjYtNFY4dlFCV3gxeWFReXhtNHFqV3dVdHZlMzhqdzlKVjVPSkY?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10",
+      "cats": [
+        "textile"
+      ],
+      "label": "USDA 12월 전망 발표",
+      "detail": "미국 농무부(USDA)가 12월 전망에서 옥수수 수출 전망을 낮추고 면화 가격을 상향 조정했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUEFiN2cwTjQ2bktFLWNBTW1hYUFuYmFhbVl1cEZsQTJacTZleUpaRkI5aTRtTTJLdGpQR29wb1JHN3pzUXV2aUpBRHByMHBuVHU5T25FZmltVHliNXcyNWFpYlVTUXJLRzVySUhOV2YzVUZnblZweEF0MTRUTWlRY1lmNFY1N1JlOGRRUHFVbEg?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-11-23",
+      "cats": [
+        "steel"
+      ],
+      "label": "아르셀로미탈 유럽 판재류 가격 인상",
+      "detail": "아르셀로미탈이 유럽 지역의 판재류 철강 가격을 인상했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY3Bzd1NWUC01OTBib2prcllvWHdNaWtYVldjUEJEd0lUYW82allyMXBxWGNhcEY2M24xSWw4czNtNFh1OFlkODVYcVc2djV5ZzlNQ2UtUWtVSUQ5U3Q2MzlWcEJMdzZwRFRnaXQ1YUF6QzNoalpfcVVNd3VYWm8tbzVB0gGHAUFVX3lxTE53Xzg5eTdwQWxRMHlCU3hKMTRmU25kUkdVNkRuRTRacExxdEJGQlFUNER3UG0tZFJlLWh5Zmw3SWZESzJtZEdsemJRUkVNdjVjLUpzaV90OE82QkpGY1M5YXNZaVNveGc4WGp5ZEdzLWZQdnRBTFdDYkhGLUFYalVmdkJnSGZsWQ?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-16",
+      "cats": [
+        "rare"
+      ],
+      "label": "민주콩고 구리·코발트 기업 45곳 수출 제한",
+      "detail": "민주콩고가 구리 및 코발트 관련 기업 45곳의 수출을 무더기로 제한하면서 중국의 공급 부담 우려가 커지고 있다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jczB0Qk9YTmxoQ0lxQy02ZVU5OFVic0w1Z3RYQVRpTTg4eUQxcUg2NVdEbkpRalQtekNqa2ZQWHoxWGhBMmQxWFYzbkxlNk1PSHdUVmRXZWFMYjdXWUxTcG9GVQ?oc=5",
       "auto": true
     }
   ],
