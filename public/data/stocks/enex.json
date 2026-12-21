@@ -4,13 +4,11 @@
  "symbol": "011090.KS",
  "market": "KOSPI",
  "note": "주방·가구",
- "generatedAt": "2026-12-18T22:47:24+09:00",
+ "generatedAt": "2026-12-22T01:48:48+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-18", 3065.0, 3065.0, 2915.0, 2950.0, 68717],
-   ["2025-12-19", 2955.0, 2975.0, 2870.0, 2900.0, 77090],
    ["2025-12-22", 2915.0, 2950.0, 2885.0, 2930.0, 45308],
    ["2025-12-23", 2930.0, 2975.0, 2785.0, 2840.0, 149691],
    ["2025-12-24", 2815.0, 2885.0, 2815.0, 2845.0, 41212],
@@ -253,10 +251,10 @@
    ["2026-12-15", 1703.0, 1725.0, 1688.0, 1700.0, 22952],
    ["2026-12-16", 1662.0, 1731.0, 1604.0, 1723.0, 34647],
    ["2026-12-17", 1690.0, 1745.0, 1624.0, 1720.0, 21709],
-   ["2026-12-18", 1719.0, 1745.0, 1708.0, 1727.0, 23255]
+   ["2026-12-18", 1719.0, 1745.0, 1708.0, 1727.0, 22251]
   ],
   "1wk": [
-   ["2021-12-19", 13075.0, 13600.0, 12325.0, 13000.0, 1071912],
+   ["2021-12-19", 12375.0, 13600.0, 12325.0, 13000.0, 964076],
    ["2021-12-26", 13025.0, 13575.0, 12825.0, 13125.0, 785505],
    ["2022-01-02", 13125.0, 14175.0, 12925.0, 13525.0, 1971889],
    ["2022-01-09", 13550.0, 13600.0, 12025.0, 12075.0, 979842],
@@ -516,8 +514,8 @@
    ["2026-11-22", 1616.0, 1695.0, 1499.0, 1610.0, 366065],
    ["2026-11-29", 1611.0, 1783.0, 1500.0, 1565.0, 259333],
    ["2026-12-06", 1564.0, 1750.0, 1478.0, 1600.0, 278575],
-   ["2026-12-13", 1610.0, 1750.0, 1602.0, 1720.0, 161060],
-   ["2026-12-18", 1719.0, 1745.0, 1708.0, 1727.0, 23255]
+   ["2026-12-13", 1610.0, 1750.0, 1602.0, 1727.0, 183311],
+   ["2026-12-21", 1727.0, 1815.0, 1727.0, 1771.0, 66248]
   ],
   "1mo": [
    ["2016-12-31", 11700.0, 12750.0, 10675.0, 11300.0, 790862],
@@ -639,8 +637,8 @@
    ["2026-08-31", 1500.0, 1944.0, 1117.0, 1425.0, 7842156],
    ["2026-09-30", 1420.0, 1990.0, 1255.0, 1725.0, 2576478],
    ["2026-10-31", 1720.0, 1820.0, 1497.0, 1649.0, 1766242],
-   ["2026-11-30", 1675.0, 1783.0, 1478.0, 1720.0, 641347],
-   ["2026-12-18", 1719.0, 1745.0, 1708.0, 1727.0, 23255]
+   ["2026-11-30", 1675.0, 1783.0, 1478.0, 1727.0, 663598],
+   ["2026-12-21", 1727.0, 1815.0, 1727.0, 1771.0, 66248]
   ]
  },
  "candleFormat": [
@@ -681,13 +679,13 @@
   }
  ],
  "quote": {
-  "now": 1727.0,
-  "prev": 1719.9996,
-  "change": 7.0004,
-  "changePct": 0.407,
-  "changePctMeta": 0.407,
-  "changePctSeries": 0.407,
-  "asOf": "2026-12-18 06:30"
+  "now": 1771.0,
+  "prev": 1726.9961,
+  "change": 44.0039,
+  "changePct": 2.548,
+  "changePctMeta": 2.548,
+  "changePctSeries": 2.5478,
+  "asOf": "2026-12-21 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,17 +704,17 @@
    "ceo": "Mr. Jin-Gyu  Park (Chairman & CEO)"
   },
   "summaryBar": {
-   "dayLow": 1708.0,
-   "dayHigh": 1745.0,
+   "dayLow": 1727.0,
+   "dayHigh": 1815.0,
    "week52Low": 908.0,
    "week52High": 3005.0,
-   "marketCap": 20477132800.0,
-   "volume": 23255,
-   "avgVolume": 90799,
-   "avgVolume10": 48985
+   "marketCap": 20998842368.0,
+   "volume": 66248,
+   "avgVolume": 89907,
+   "avgVolume10": 46188
   },
   "valuation": {
-   "psr": 0.112,
+   "psr": 0.114853,
    "dividendYield": 0.0,
    "payoutRatio": 0.0,
    "beta": 0.234,
@@ -724,8 +722,8 @@
    "operatingMargin": -0.05504,
    "revenue": 182832300032.0,
    "revenueGrowth": -0.124,
-   "change52w": -0.406897,
-   "ma50": 1667.62
+   "change52w": -0.41058,
+   "ma50": 1670.56
   },
   "holding": {
    "heldInstitutions": 0.00031,
@@ -734,28 +732,28 @@
  },
  "news": [
   {
+   "title": "에넥스, 개미들 '애국기업 살리기'에 주가 급등…\"본업 경쟁력으로 보답\"",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sSGloR1NwQWFoaUxrVWNnTXhPMDVVajhsRk4ta1BWYU5DLU1qRTA5TTFGQkZOZ2dGX045S2U5MGdhS2haZERVSURuV19GdGg4?oc=5",
+   "media": "톱데일리",
+   "published": "Wed, 15 Jul 2026 07:00:00 GMT"
+  },
+  {
    "title": "에넥스 10%이상주주 이엑스마일스톤조합, 소유 주식 수량 131만1595주 보고…소유 지분율 11.06%",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SMEtFSnJMbm1YTXdzUnJ0bEhKcldlcWs3ZzY0dkVfQ2dvazBvbXZWQ2tJUTMtTVViUlhkVHRjVkw5ekpJMkVHeC11clNzSDJBVTg4N0FSQmRxN09tUGFsNVpRNGNlVWdmQThHNFd2cDNTS3hzOV9NNzNOVQ?oc=5",
    "media": "디지털투데이",
    "published": "Fri, 18 Dec 2026 07:41:03 GMT"
   },
   {
-   "title": "에넥스, 이엑스마일스톤조합 지분 11.06% 확보…보통주 1,311,595주 보유",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YcjNldi1iNVVvdDdfQVFESVYtdjJTX2s4eV95SzZuZjVmU19aX3UwSlNmM01DVnZjek9uS3lETXhWZEZ5MzJXOHJRQnZrdjRNeURCOW12aGxwVHF2LVQtT0FTNVJRWl9YRkZj?oc=5",
-   "media": "파이낸스투데이",
-   "published": "Fri, 18 Dec 2026 07:05:09 GMT"
+   "title": "에넥스, 액면병합 뒤에도 주가 부진…자본잠식 바이오사 20억 투자 논란",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVkFya2lvLXJIaFd0MUtGX0ZMWUZCX1p4d055VjJQU1lKeFhoaUU5S2l6VVhnakhxNkdqa2tlWW5sUVk3SzdlbjdfWXdiY2JzR1pNd3VUVlZZd2J0Nk5yYk02eS0zNmhq?oc=5",
+   "media": "녹색경제신문",
+   "published": "Fri, 12 Jun 2026 07:00:00 GMT"
   },
   {
-   "title": "이엑스마일스톤조합, 에넥스 주식 131만1595주 ↑…지분율 11.06%",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yakFUUVZkTXZTTW5wbHlJRzFpc0c4dkIzTHhCZWFtUndIdVhJSzkzWk5TVmNQWElWQkRNNzVpQWRYa0VodHdTUm1lbW1ZMUlHRno0TmVKQ3NkczV0ZjFtSG03OU5rdlNTUExlS0xCTXpwcms?oc=5",
-   "media": "데이터투자",
-   "published": "Fri, 18 Dec 2026 07:02:35 GMT"
-  },
-  {
-   "title": "에넥스, 개미들 '애국기업 살리기'에 주가 급등…\"본업 경쟁력으로 보답\"",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sSGloR1NwQWFoaUxrVWNnTXhPMDVVajhsRk4ta1BWYU5DLU1qRTA5TTFGQkZOZ2dGX045S2U5MGdhS2haZERVSURuV19GdGg4?oc=5",
-   "media": "톱데일리",
-   "published": "Wed, 15 Jul 2026 07:00:00 GMT"
+   "title": "상폐 위기 에넥스, 임원진 자사주 매입 총력…반전 카드 될까",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HWXdPdzU3bmNSUHBLWlNObVFKSG5La0lYTFd4VjlReXJIaEszWVFJMzhwTW9TTDJnc0JFN2RxS2FuNUg4UTdEaW41aGlHRmFwcEh5R0Q4S1NFbnRE?oc=5",
+   "media": "뉴스핌",
+   "published": "Thu, 25 Jun 2026 07:00:00 GMT"
   }
  ]
 }

@@ -4,13 +4,11 @@
  "symbol": "002240.KS",
  "market": "KOSPI",
  "note": "경강선(Hard Drawn Steel Wire) 생산 — 침대 스프링용 강선 포함",
- "generatedAt": "2026-12-18T22:47:29+09:00",
+ "generatedAt": "2026-12-22T01:48:52+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-18", 20050.0, 20500.0, 19700.0, 20200.0, 21769],
-   ["2025-12-19", 20500.0, 20850.0, 20100.0, 20150.0, 26480],
    ["2025-12-22", 20150.0, 20850.0, 20150.0, 20500.0, 20568],
    ["2025-12-23", 20250.0, 21050.0, 20250.0, 20500.0, 75381],
    ["2025-12-24", 20500.0, 21050.0, 20500.0, 20900.0, 61951],
@@ -256,7 +254,7 @@
    ["2026-12-18", 15950.0, 15970.0, 15740.0, 15860.0, 25225]
   ],
   "1wk": [
-   ["2021-12-19", 17419.2656, 17887.7539, 16397.1074, 16652.6484, 288257],
+   ["2021-12-19", 17035.957, 17887.7539, 16397.1074, 16652.6484, 230942],
    ["2021-12-26", 16695.2383, 16865.5977, 16184.1592, 16567.4688, 260542],
    ["2022-01-02", 16652.6484, 18909.9121, 16567.4688, 18271.0645, 645805],
    ["2022-01-09", 18313.6543, 18739.5527, 17802.5742, 18143.293, 239936],
@@ -516,8 +514,8 @@
    ["2026-11-22", 13930.0, 14000.0, 13050.0, 13770.0, 77140],
    ["2026-11-29", 13800.0, 17600.0, 13660.0, 17110.0, 1768085],
    ["2026-12-06", 16410.0, 16920.0, 15360.0, 15360.0, 489973],
-   ["2026-12-13", 15690.0, 16350.0, 15600.0, 16120.0, 754475],
-   ["2026-12-18", 15950.0, 15970.0, 15740.0, 15860.0, 25225]
+   ["2026-12-13", 15690.0, 16350.0, 15600.0, 15860.0, 779700],
+   ["2026-12-21", 15910.0, 16470.0, 15910.0, 16400.0, 37083]
   ],
   "1mo": [
    ["2016-12-31", 26763.3926, 29129.7695, 26496.7578, 26863.3809, 266551],
@@ -639,8 +637,8 @@
    ["2026-08-31", 17510.0, 17720.0, 16490.0, 16550.0, 463322],
    ["2026-09-30", 19170.0, 19380.0, 14180.0, 14310.0, 956094],
    ["2026-10-31", 14210.0, 15350.0, 13050.0, 13820.0, 386198],
-   ["2026-11-30", 13840.0, 17600.0, 13660.0, 16120.0, 2998415],
-   ["2026-12-18", 15950.0, 15970.0, 15740.0, 15860.0, 25225]
+   ["2026-11-30", 13840.0, 17600.0, 13660.0, 15860.0, 3023640],
+   ["2026-12-21", 15910.0, 16470.0, 15910.0, 16400.0, 37083]
   ]
  },
  "candleFormat": [
@@ -681,13 +679,13 @@
   }
  ],
  "quote": {
-  "now": 15860.0,
-  "prev": 16120.0159,
-  "change": -260.0159,
-  "changePct": -1.613,
-  "changePctMeta": -1.613,
-  "changePctSeries": -1.6129,
-  "asOf": "2026-12-18 06:30"
+  "now": 16400.0,
+  "prev": 15859.9681,
+  "change": 540.0319,
+  "changePct": 3.405,
+  "changePctMeta": 3.405,
+  "changePctSeries": 3.4048,
+  "asOf": "2026-12-21 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -704,17 +702,17 @@
    "shares": 26983910
   },
   "summaryBar": {
-   "dayLow": 15740.0,
-   "dayHigh": 15970.0,
+   "dayLow": 15910.0,
+   "dayHigh": 16470.0,
    "week52Low": 13050.0,
    "week52High": 28300.0,
-   "marketCap": 427964825600.0,
-   "volume": 25225,
-   "avgVolume": 73477,
-   "avgVolume10": 170329
+   "marketCap": 442536132608.0,
+   "volume": 37083,
+   "avgVolume": 73732,
+   "avgVolume10": 126967
   },
   "valuation": {
-   "psr": 0.234236,
+   "psr": 0.242211,
    "dividendYield": 0.0219,
    "dividendRate": 350.0,
    "payoutRatio": 4.4872,
@@ -723,8 +721,8 @@
    "operatingMargin": 0.00507,
    "revenue": 1827066740736.0,
    "revenueGrowth": 0.046,
-   "change52w": -0.2,
-   "ma50": 15104.6
+   "change52w": -0.226341,
+   "ma50": 15091.6
   },
   "holding": {
    "heldInstitutions": 0.00866,
@@ -733,22 +731,22 @@
  },
  "news": [
   {
+   "title": "고려제강 사실상지배주주 홍영철 회장, 소유 주식 수량 97만2000주 감소…소유 지분율 3.60%p 하락",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Da1dfaFRPbHJoLXdQYzRSWU5wMDhYU1VnX1lyQW8wRUQ5bmN4b0ZIWVk0bEpyREZGNUh3SUVZZFFNV3dNS0htdzUtMm0wTzVvNGFmSzFQaFF1TFRjZldYcGk3Mk1sOWNweE1Yb2tvMFlFSUtYbjgxU0F4TQ?oc=5",
+   "media": "디지털투데이",
+   "published": "Mon, 21 Dec 2026 06:02:01 GMT"
+  },
+  {
+   "title": "고려제강, 최대주주 홍석표 등 주식 27만주 감소…친인척 홍영철 포항공대 기부 영향",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12M0VMTGRvRmpnNHZjSXJoaUlMTUp3SXhsTVlaSVE4a05CVFViZ0tPaXJaNWJoNnpOdy1sWFh3YjhDSWFTeXcxb094WmVJaDNBYlNHLWFEUF96YTRMcUEtS0gyQmxqX19ZSXgwaXVaTlo0YlBxWkhoNHRWWQ?oc=5",
+   "media": "디지털투데이",
+   "published": "Mon, 21 Dec 2026 06:02:02 GMT"
+  },
+  {
    "title": "키스트론, 고려제강 주식 처분액 111억 원으로 정정…처분일 12월17일",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GU296UEVJdXJWRlRWODNDbDV0bWdXVTRGaVhrM3h0NGE0cUtBTnlaSnhvcDIyWF9YX1pNNmNHcGstaWpXUGpKYnN2MGpMd09YM1VOWm01aktQcTh4bmMxdEdRVENaVVVnVkpLMw?oc=5",
    "media": "파이낸스투데이",
    "published": "Thu, 17 Dec 2026 08:41:19 GMT"
-  },
-  {
-   "title": "고려제강 10%이상주주 키스와이어홀딩스, 소유 주식 수량 57만8080주 증가…소유 지분율 2.14%p 상승",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56UkJ0UWNVcndYTWw0N0tJWXNFLUJ5Qm5yaHNFT3NzWmhMbVFOYnUxQkZycWtoN1BVeHU4Yko5Y0VWdHhLM21fdGNtUklFMnJpN3FQaEtNaXFtMnpaeXByNHhaM21sRk1QekJ3WjBiVGlCNXJueU8tTVJIbw?oc=5",
-   "media": "디지털투데이",
-   "published": "Thu, 17 Dec 2026 09:20:03 GMT"
-  },
-  {
-   "title": "홍영철 고려제강 회장, 보유주식 97만2000주 증여 계획…지분 13.24%→9.64%",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MN3VQbktXXzRVZE9QRzljLWI5V1RmckJ2ZmdoVWZvZXl1YXZqYk5UeTJjdGE3TGMzTjFnUWR1Tkk3WmJ0bVREUUd2eC1hbW9kMTRlN2IzMWtuWFBmYVJLV3R2Qm1aY3E2Z2VEVg?oc=5",
-   "media": "페로타임즈",
-   "published": "Fri, 20 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "고려제강 주가 19%대 급등…장중 1만6650원 거래",
