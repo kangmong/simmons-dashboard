@@ -4,12 +4,11 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-22T23:56:36+09:00",
+ "generatedAt": "2026-12-23T23:49:48+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-22", 46950.0, 49500.0, 46700.0, 49500.0, 104650],
    ["2025-12-23", 54800.0, 54800.0, 47600.0, 49250.0, 400047],
    ["2025-12-24", 48600.0, 48650.0, 46650.0, 48350.0, 87955],
    ["2025-12-26", 48450.0, 49300.0, 48300.0, 48500.0, 94975],
@@ -253,10 +252,11 @@
    ["2026-12-17", 28500.0, 28700.0, 27800.0, 28550.0, 80386],
    ["2026-12-18", 33000.0, 36100.0, 31600.0, 34800.0, 247401],
    ["2026-12-21", 34200.0, 34850.0, 33400.0, 34000.0, 55284],
-   ["2026-12-22", 34100.0, 36750.0, 34100.0, 36350.0, 67013]
+   ["2026-12-22", 34100.0, 36750.0, 34100.0, 36350.0, 66568],
+   ["2026-12-23", 36500.0, 38100.0, 35900.0, 37800.0, 48978]
   ],
   "1wk": [
-   ["2021-12-19", 99800.0, 100500.0, 94900.0, 97700.0, 449792],
+   ["2021-12-19", 98600.0, 98800.0, 94900.0, 97700.0, 320311],
    ["2021-12-26", 98100.0, 98300.0, 90300.0, 92600.0, 653323],
    ["2022-01-02", 92300.0, 94400.0, 86600.0, 89000.0, 602011],
    ["2022-01-09", 89100.0, 89100.0, 84500.0, 84900.0, 465490],
@@ -517,8 +517,8 @@
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
    ["2026-12-06", 30000.0, 31000.0, 28600.0, 29200.0, 376147],
    ["2026-12-13", 29500.0, 36100.0, 27800.0, 34800.0, 382485],
-   ["2026-12-20", 34200.0, 34850.0, 33400.0, 34000.0, 55284],
-   ["2026-12-22", 34100.0, 36750.0, 34100.0, 36350.0, 67013]
+   ["2026-12-20", 34200.0, 36750.0, 33400.0, 36350.0, 121852],
+   ["2026-12-23", 36500.0, 38100.0, 35900.0, 37800.0, 48978]
   ],
   "1mo": [
    ["2016-12-31", 199000.0, 215500.0, 190500.0, 208500.0, 1004372],
@@ -640,8 +640,8 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 36100.0, 27800.0, 34800.0, 859546],
-   ["2026-12-22", 34100.0, 36750.0, 34100.0, 36350.0, 67013]
+   ["2026-11-30", 30250.0, 36750.0, 27800.0, 36350.0, 981398],
+   ["2026-12-23", 36500.0, 38100.0, 35900.0, 37800.0, 48978]
   ]
  },
  "candleFormat": [
@@ -682,13 +682,13 @@
   }
  ],
  "quote": {
-  "now": 36350.0,
-  "prev": 33999.9252,
-  "change": 2350.0748,
-  "changePct": 6.912,
-  "changePctMeta": 6.912,
-  "changePctSeries": 6.9118,
-  "asOf": "2026-12-22 06:30"
+  "now": 37800.0,
+  "prev": 36349.9986,
+  "change": 1450.0014,
+  "changePct": 3.989,
+  "changePctMeta": 3.989,
+  "changePctSeries": 3.989,
+  "asOf": "2026-12-23 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,19 +706,19 @@
    "ceo": "Eugene  Kim (Chief Executive Officer)"
   },
   "summaryBar": {
-   "dayLow": 34100.0,
-   "dayHigh": 36750.0,
+   "dayLow": 35900.0,
+   "dayHigh": 38100.0,
    "week52Low": 27800.0,
-   "week52High": 54800.0,
-   "marketCap": 597096792064.0,
-   "volume": 67013,
-   "avgVolume": 41639,
-   "avgVolume10": 79712
+   "week52High": 52500.0,
+   "marketCap": 620914999296.0,
+   "volume": 48978,
+   "avgVolume": 42399,
+   "avgVolume10": 84943
   },
   "valuation": {
-   "forwardPE": 24.478096,
-   "psr": 0.379223,
-   "dividendYield": 0.2124,
+   "forwardPE": 25.454527,
+   "psr": 0.39435,
+   "dividendYield": 0.1651,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
    "beta": 0.8,
@@ -726,15 +726,21 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.309645,
-   "ma50": 34998.0
+   "change52w": -0.24819,
+   "ma50": 34912.0
   },
   "holding": {
-   "heldInstitutions": 0.15628,
+   "heldInstitutions": 0.15626,
    "heldInsiders": 0.35727
   }
  },
  "news": [
+  {
+   "title": "한샘 주가 21.9% 상승 배경…자진상폐 시나리오 가능성 점검-미래",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMFBnLU9FOEZOTTh6Z2VMWnYxdWMzMFNHYnpkRnZGV1hpMGxoMDRaNnBNT2kxSnpNcGx3WXZjRENHM3BfNFp6eFFRQUlHRWJURlRIUGRHNXFzZ3R1M1diYW5rTXZfdDJMaDBOLW9HbGJESlJpbmc?oc=5",
+   "media": "인포스탁데일리",
+   "published": "Mon, 21 Dec 2026 01:50:24 GMT"
+  },
   {
    "title": "\"한샘 최근 주가급등, 상장폐지 시나리오 가능성\"",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jZVFJX2ZlNkp6bzdBX0ZvRGRnRUhoa0RYczJiWjlTdDhKem9HWEpkOXNXNlQ4ejJZc1c2QzRFaEVRMnZiaU12UV9neUpOR2YzYkRyR3RfcGk2ME5Yb2JQamlxcWN0RlAxbWc?oc=5",
@@ -748,16 +754,10 @@
    "published": "Tue, 22 Dec 2026 02:30:00 GMT"
   },
   {
-   "title": "한샘 주가 21.9% 상승 배경…자진상폐 시나리오 가능성 점검-미래",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMFBnLU9FOEZOTTh6Z2VMWnYxdWMzMFNHYnpkRnZGV1hpMGxoMDRaNnBNT2kxSnpNcGx3WXZjRENHM3BfNFp6eFFRQUlHRWJURlRIUGRHNXFzZ3R1M1diYW5rTXZfdDJMaDBOLW9HbGJESlJpbmc?oc=5",
-   "media": "인포스탁데일리",
-   "published": "Mon, 21 Dec 2026 01:50:24 GMT"
-  },
-  {
-   "title": "한샘 자사주 40% 육박⋯'자진 상폐' 가능성에 투자 셈법 복잡",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fQWJEbDR2Q2NEdFMwNEExRFo1anlFQ2plc2xKbXdFeWY0SUM2STlkck44bEdmTTBhbnoyVndOTnNrMWFNaTFUcUs1Yw?oc=5",
-   "media": "아이뉴스24",
-   "published": "Tue, 22 Dec 2026 07:46:21 GMT"
+   "title": "한샘, 자사주 35% 보유하고도 300억 추가 매입",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zTl9va3FYQUI3WjZCUFFXT0VUSVgzUDNzQkZ2NnlHNGxrN1NhdHNWalBneHF2ekxpZkgwY3RQX0t5aDRYM1BWUW1ZejlVT00?oc=5",
+   "media": "딜사이트",
+   "published": "Fri, 18 Dec 2026 04:44:03 GMT"
   }
  ]
 }

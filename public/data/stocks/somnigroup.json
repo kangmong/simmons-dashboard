@@ -4,12 +4,11 @@
  "symbol": "SGI",
  "market": "NYSE",
  "note": "Tempur·Sealy·Mattress Firm 보유",
- "generatedAt": "2026-12-22T23:56:55+09:00",
+ "generatedAt": "2026-12-23T23:50:07+09:00",
  "currency": "USD",
  "exchange": "NYQ",
  "candles": {
   "1d": [
-   ["2025-12-22", 89.36, 90.2, 88.85, 90.0, 1421500],
    ["2025-12-23", 89.92, 90.49, 89.46, 89.79, 1005500],
    ["2025-12-24", 89.9, 90.53, 89.07, 90.05, 580500],
    ["2025-12-26", 90.1, 91.93, 90.1, 91.75, 1051400],
@@ -260,10 +259,10 @@
    ["2026-12-17", 57.01, 58.36, 57.01, 57.79, 2391900],
    ["2026-12-18", 58.07, 60.34, 57.73, 59.44, 6107000],
    ["2026-12-21", 59.33, 60.43, 58.74, 58.93, 2183500],
-   ["2026-12-22", 58.42, 58.95, 58.14, 58.2, 535535]
+   ["2026-12-23", 58.42, 58.64, 58.24, 58.64, 44302]
   ],
   "1wk": [
-   ["2021-12-20", 45.62, 47.12, 45.62, 46.3, 6886400],
+   ["2021-12-20", 46.65, 47.12, 46.27, 46.3, 2590300],
    ["2021-12-27", 46.3, 48.11, 46.02, 47.03, 6872200],
    ["2022-01-03", 47.07, 48.97, 44.82, 44.84, 8482000],
    ["2022-01-10", 44.22, 45.0, 41.44, 42.09, 8073500],
@@ -525,7 +524,7 @@
    ["2026-12-07", 64.74, 65.53, 60.76, 63.72, 17214500],
    ["2026-12-14", 64.52, 64.52, 57.01, 59.44, 18203000],
    ["2026-12-21", 59.33, 60.43, 58.74, 58.93, 2183500],
-   ["2026-12-22", 58.42, 58.95, 58.14, 58.2, 535535]
+   ["2026-12-23", 58.42, 58.64, 58.24, 58.64, 44302]
   ],
   "1mo": [
    ["2017-01-01", 17.14, 17.6125, 10.6275, 10.75, 209526800],
@@ -647,8 +646,8 @@
    ["2026-09-01", 63.88, 70.94, 60.99, 62.11, 71152000],
    ["2026-10-01", 62.0, 66.2, 60.08, 63.56, 55222700],
    ["2026-11-01", 64.51, 70.62, 57.5, 63.28, 76271500],
-   ["2026-12-01", 62.66, 66.72, 57.01, 59.44, 45128300],
-   ["2026-12-22", 58.42, 58.95, 58.14, 58.2, 535535]
+   ["2026-12-01", 62.66, 66.72, 57.01, 58.93, 47311800],
+   ["2026-12-23", 58.42, 58.64, 58.24, 58.64, 44302]
   ]
  },
  "candleFormat": [
@@ -689,16 +688,17 @@
   }
  ],
  "quote": {
-  "now": 58.2,
-  "prev": 58.9301,
-  "change": -0.7301,
-  "changePct": -1.239,
-  "changePctMeta": -1.239,
-  "changePctSeries": -1.2388,
-  "asOf": "2026-12-22 14:56"
+  "now": 58.64,
+  "prev": 58.2,
+  "change": 0.44,
+  "changePct": 0.756,
+  "changePctMeta": 0.756,
+  "changePctSeries": -0.4921,
+  "asOf": "2026-12-23 14:49"
  },
  "source": "Yahoo Finance",
  "aka": "구 Tempur Sealy International (티커 TPX → 2025-02-18 SGI 로 변경)",
+ "quoteWarning": "전일대비가 두 방식에서 다릅니다 (meta +0.76% vs 시계열 -0.49%)",
  "profile": {
   "identity": {
    "longName": "Somnigroup International Inc.",
@@ -715,22 +715,22 @@
    "ceo": "Mr. Scott L. Thompson (Chairman of the Board, CEO & President), Mr. H. Clifford Buster III (Chief Executive Officer of Tempur Sealy North America)"
   },
   "summaryBar": {
-   "dayLow": 58.14,
-   "dayHigh": 58.95,
+   "dayLow": 58.24,
+   "dayHigh": 58.64,
    "week52Low": 57.01,
    "week52High": 98.56,
-   "marketCap": 13400546304.0,
-   "volume": 535535,
-   "avgVolume": 3113898,
+   "marketCap": 13501855744.0,
+   "volume": 44302,
+   "avgVolume": 3111851,
    "avgVolume10": 3410900
   },
   "valuation": {
-   "trailingPE": 23.28,
-   "forwardPE": 16.534985,
-   "pbr": 2.891782,
+   "trailingPE": 23.456,
+   "forwardPE": 16.65999,
+   "pbr": 2.913644,
    "eps": 2.5,
    "bps": 20.126,
-   "psr": 1.708338,
+   "psr": 1.721253,
    "dividendYield": 0.0118,
    "dividendRate": 0.68,
    "payoutRatio": 0.2716,
@@ -739,21 +739,15 @@
    "operatingMargin": 0.13907,
    "revenue": 7844199936.0,
    "revenueGrowth": 0.108,
-   "change52w": -0.343691,
+   "change52w": -0.345586,
    "ma50": 62.7396
   },
   "holding": {
-   "heldInstitutions": 1.07931,
+   "heldInstitutions": 1.07929,
    "heldInsiders": 0.03084
   }
  },
  "news": [
-  {
-   "title": "Somnigroup 주가, 52주 최저치 57.05달러 기록",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yV1FRQkNmT1Z1QTZWQmZvZ2Z0YUJkVU5oaExhRVJET19zZXJiUnI0NDNYVlUxNUZDc1NDRUN3bGFSYm9VdWhfN0lmWlFCU2dsM1k3QzhRdldveng5dy1OU1BRR2l2cFVmYWh4U2VtUXQ?oc=5",
-   "media": "Investing.com 한국어",
-   "published": "Thu, 17 Dec 2026 14:33:00 GMT"
-  },
   {
    "title": "Stanley Druckenmiller and 8 Other Big Funds Bought Somnigroup International. It’s 38% Below Its High. Bargain or Trap?",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd3pLM3o3OHNPeWdSYVlaZUZUaTlrNV9lUFFtU01xMXFVVGw5Yi13Nk14MzR6cGdodXgzM0FZSU04QzV0WTBEaGpBYkstZXR0dGdwa3hocVNzZnktcHFydkJTOE5PQjVEM0ZJV1Q2Wld3a0dheDRUaElJWWxjM1FVZmh4RmQtbmVsZ2VXTlpiUldjWlprakJCcGlJOVJucW1EcmNKWWFrbzhnU3U2ZUwyQUp1NGJzcU5hN2VKOGd2UXM1Y0FEdHpuejVDZUhUNjh3dDNwanBSeU5DZw?oc=5",
