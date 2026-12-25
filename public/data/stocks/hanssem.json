@@ -4,7 +4,7 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2026-12-24T23:47:40+09:00",
+ "generatedAt": "2026-12-25T23:42:05+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -253,7 +253,7 @@
    ["2026-12-21", 34200.0, 34850.0, 33400.0, 34000.0, 55284],
    ["2026-12-22", 34100.0, 36750.0, 34100.0, 36350.0, 66568],
    ["2026-12-23", 36500.0, 38100.0, 35900.0, 37800.0, 48978],
-   ["2026-12-24", 38000.0, 39450.0, 37200.0, 37200.0, 39741]
+   ["2026-12-24", 38000.0, 39450.0, 37200.0, 37200.0, 38720]
   ],
   "1wk": [
    ["2021-12-19", 97000.0, 98400.0, 96100.0, 97700.0, 121370],
@@ -517,7 +517,7 @@
    ["2026-11-29", 30200.0, 31000.0, 29150.0, 29800.0, 117189],
    ["2026-12-06", 30000.0, 31000.0, 28600.0, 29200.0, 376147],
    ["2026-12-13", 29500.0, 36100.0, 27800.0, 34800.0, 382485],
-   ["2026-12-20", 34200.0, 38100.0, 33400.0, 37800.0, 170830],
+   ["2026-12-20", 34200.0, 39450.0, 33400.0, 37200.0, 209550],
    ["2026-12-24", 38000.0, 39450.0, 37200.0, 37200.0, 39741]
   ],
   "1mo": [
@@ -640,7 +640,7 @@
    ["2026-08-31", 38750.0, 41000.0, 36650.0, 39050.0, 526853],
    ["2026-09-30", 39500.0, 41350.0, 37300.0, 39800.0, 804360],
    ["2026-10-31", 39500.0, 41900.0, 29300.0, 30300.0, 663170],
-   ["2026-11-30", 30250.0, 38100.0, 27800.0, 37800.0, 1030376],
+   ["2026-11-30", 30250.0, 39450.0, 27800.0, 37200.0, 1069096],
    ["2026-12-24", 38000.0, 39450.0, 37200.0, 37200.0, 39741]
   ]
  },
@@ -712,13 +712,13 @@
    "week52High": 52500.0,
    "marketCap": 611059171328.0,
    "volume": 39741,
-   "avgVolume": 42507,
-   "avgVolume10": 88213
+   "avgVolume": 42446,
+   "avgVolume10": 64938
   },
   "valuation": {
    "forwardPE": 25.050486,
    "psr": 0.388091,
-   "dividendYield": 0.1587,
+   "dividendYield": 0.1613,
    "dividendRate": 6000.0,
    "payoutRatio": 1.5544,
    "beta": 0.8,
@@ -726,8 +726,8 @@
    "operatingMargin": 0.01689,
    "revenue": 1574527434752.0,
    "revenueGrowth": -0.19,
-   "change52w": -0.220619,
-   "ma50": 34857.0
+   "change52w": -0.23299,
+   "ma50": 34800.0
   },
   "holding": {
    "heldInstitutions": 0.15624,
@@ -754,10 +754,10 @@
    "published": "Tue, 22 Dec 2026 02:30:00 GMT"
   },
   {
-   "title": "[Why] 한샘, 매출은 5년째 감소하는데… 일주일 새 주가 30% 오른 이유는",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3l1NFBOSjRBbWMwVkdOU0Y0eUI0N2VSR29NUlBQOVVPVVJfMGVFTTVJWk1IdnhrMFBSY1V4bDZudXFSdjUzWVNzWUxudmUtbXpvcUN6OV80R0lyRjVNdEJEN1N2WmlXSzB5S1JfS1NCN3lxVGQ4aWx4RW9qemRkT1pvalpwT1JhSEHSAZ4BQVVfeXFMTmhBeXVaTUQ1X0oxU3YyQnRHa0pXUmVtd24ydWFFOF9YdTcyQlhwV2xYZGRnMXFVc1ZxTENXVmRfTDV3YzV4c085THN5OVUwcVpsdmRFODk4c2thb2dXbXJ0NlNBWkZqMEZQaHJZZ0M1c0wtX2dJUlpYeWtkMWhmR0VOZVF2R053MG1wQ3NIRExyZmI1Q2MtS2JGM25Yamc?oc=5",
-   "media": "Chosunbiz",
-   "published": "Thu, 24 Dec 2026 01:31:51 GMT"
+   "title": "\"한샘 주가 반등하려면 꽤 걸릴 것\"…암울한 전망",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oVkN4MTFTRTk4akJXOTlWWUxEYmVScHZRRGJFUlF2ZUdsY2dqWElaWWZxcUoxLUREY2dtYnQtZ3B6RUYtc2ZpbW9oZkt0U2JpUUNLdUJyZlRuUQ?oc=5",
+   "media": "한국경제",
+   "published": "Tue, 15 Dec 2026 06:08:01 GMT"
   }
  ]
 }
