@@ -1899,8 +1899,10 @@ def _brand_pool(section, brands, query_fn, hl, gl):
         lang = hl.split("-")[0]
         this_year = datetime.date.today().year
         collected, media = [], {}
+        # 풀이 이미 충분히 쌓여 있으면 올해(와 연초엔 작년)만 새로 받는다 — 구글 뉴스 호출을 줄여 차단을 피한다.
+        first = 2023 if len(prev) < 20 * len(brands) / 4 else (this_year - 1 if datetime.date.today().month <= 2 else this_year)
         for brand in brands:
-            for yr in range(2023, this_year + 1):
+            for yr in range(first, this_year + 1):
                 q = "%s after:%d-01-01 before:%d-01-01" % (query_fn(brand), yr, yr + 1)
                 try:
                     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q)

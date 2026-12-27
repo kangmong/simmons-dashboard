@@ -107,8 +107,8 @@ def report(out=None):
 
     d = json.load(io.open(out, encoding="utf-8"))
     secs = d.get("sections", {})
-    bad = [(n, (s or {}).get("reason", "")) for n, s in secs.items()
-           if isinstance(s, dict) and s.get("status") not in ("ok", None)]
+    bad = [(n, (s or {}).get("reason", "") or (s or {}).get("carriedOver", "")) for n, s in secs.items()
+           if isinstance(s, dict) and (s.get("status") not in ("ok", None) or s.get("carriedOver"))]
     ok_n = len(secs) - len(bad)
 
     say("## %s 수집 결과" % ("✅" if not bad else "⚠️"))
@@ -179,6 +179,22 @@ def main():
     if bad:
         for n in bad:
             print("[collect] 실패 %s: %s" % (n, sections[n].get("reason")))
+
+    # ★ 실패한 수집기는 지난번 '정상' 값을 그대로 둔다(일시 차단·접속 실패가 화면을 비우지 않게).
+    #   carriedOver 표시를 남겨 --report 가 실패로 알린다.
+    if bad and os.path.isfile(out):
+        try:
+            old_secs = json.load(io.open(out, encoding="utf-8")).get("sections") or {}
+            for n in bad:
+                o = old_secs.get(n)
+                if isinstance(o, dict) and o.get("status") == "ok":
+                    why = sections[n].get("reason") or sections[n].get("status") or "실패"
+                    keep = dict(o)
+                    keep["carriedOver"] = "수집 실패로 지난 값 유지: %s" % str(why)[:120]
+                    sections[n] = keep
+                    print("[collect] %s 실패 → 지난 정상 값 유지(%s)" % (n, why))
+        except Exception as e:  # noqa: BLE001
+            print("[collect] 지난 값 유지 처리 실패(무시): %s" % e)
 
     # 전부 실패했으면 기존 파일을 덮어쓰지 않는다(멀쩡한 데이터를 잃지 않게).
     if not ok:
