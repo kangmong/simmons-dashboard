@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "hero": {
     "title": "일일 국제원자재가격 (KOIMA)",
     "subtitle": "주요 글로벌 {item} 가격의 최근 흐름과 변동 요인을 분석하여, 향후 방향성과 구매 의사결정에 필요한 인사이트를 제공합니다.",
@@ -105,17 +105,6 @@
       "auto": true
     },
     {
-      "date": "2026-10-15",
-      "cats": [
-        "textile"
-      ],
-      "label": "미국 농무부 면화 조면 발표",
-      "detail": "2026년 10월 15일 기준 미국 농무부의 면화 조면량이 1,653,100 러닝 베일을 기록했다.",
-      "source": "뉴스 (뉴스 자동 수집)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMElsSG5YcUVGRGRNcXhHWjVPaEhuZFFlcU1uQTkwcEhyRUF5RHhoVUx5Rnhocmtxd0dIYUF3QnpwMVFRUWFMak5tbjhrVjlyY0ktOVNyZXIwdUN3enBwOG5IUndHUTVBYVBKc1Y3eklvYlNwVms3YWtvY3pVSDBjWDNHQmgteE5OMzVwZ1pn?oc=5",
-      "auto": true
-    },
-    {
       "date": "2026-10-23",
       "cats": [
         "nonferrous"
@@ -124,28 +113,6 @@
       "detail": "LME 구리 재고가 27만2,950톤으로 증가하면서 구리 가격이 5주 만의 최저 수준으로 하락했다.",
       "source": "뉴스 (뉴스 자동 수집)",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9DZVR5bFhtTWtZYlEtdVFOSmltZW1qNDZUOXRONGk2dnZkcTk2dUYtQjhiQ1JLRmQwcEp1bDRicW5fVjc3?oc=5",
-      "auto": true
-    },
-    {
-      "date": "2026-10-09",
-      "cats": [
-        "rare"
-      ],
-      "label": "콩고 ARECOMS의 코발트 수출 통제 강화",
-      "detail": "ARECOMS는 코발트 가격을 뒷받침하기 위해 콩고의 코발트 수출 통제를 강화했다.",
-      "source": "뉴스 (뉴스 자동 수집)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQW5KbjI2ZDVOTWdldkpNQ0JaRW9sWEFjWUR4V1pMeFdtR2lzelh4aVhHNUItdnpGQTR5REFtSHhHWmVKWjFZTHhOS3FxYTRTVWNURVlybGRJckhXamZkRDNJd2FTQXpRODk1M3ZLUkYxQTNEUFVyVUFDb0YwVVhKcTJyZ0puMjNWRmc5bm55Zkg5bHpWWUZBTw?oc=5",
-      "auto": true
-    },
-    {
-      "date": "2026-10-09",
-      "cats": [
-        "petchem"
-      ],
-      "label": "쉘, 카타르 펄 GTL 공장 가동 재개",
-      "detail": "쉘이 카타르 펄 GTL 공장 가동을 재개하면서 나프타 공급이 돌아왔다.",
-      "source": "뉴스 (뉴스 자동 수집)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmxIUTQzeE5nU2dKMG1DeTFjWTlBdGlMdG5JOUUtZnpGcXVUSU1ZQWFoVkx4TU9fcU9JRUROcHRsaV9WaFo2dUVIMUVvZTl3OEMxT0VDQjJrSUlQRzcwVldfRHNrdXlFWXRRN29yaDgyek5PZDIxemJQZ1pKMmtDMFZYNFJuRGRBREdoU3lHZXNoZTFQSzl5bHBGUTNwLWVXa2JsTThBdHZ3NjVPWE5xYnlPNXZNZ1JYWWpHQ0huYw?oc=5",
       "auto": true
     },
     {
@@ -344,6 +311,50 @@
       "detail": "민주콩고가 구리 및 코발트 관련 기업 45곳의 수출을 무더기로 제한하면서 중국의 공급 부담 우려가 커지고 있다.",
       "source": "뉴스 (뉴스 자동 수집)",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jczB0Qk9YTmxoQ0lxQy02ZVU5OFVic0w1Z3RYQVRpTTg4eUQxcUg2NVdEbkpRalQtekNqa2ZQWHoxWGhBMmQxWFYzbkxlNk1PSHdUVmRXZWFMYjdXWUxTcG9GVQ?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-22",
+      "cats": [
+        "petchem"
+      ],
+      "label": "11월 생산자물가 발표",
+      "detail": "11월 생산자물가가 넉 달 만에 하락한 가운데 나프타 가격이 12% 하락하고 돼지고기 값이 7.1% 하락했다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40WHVXYlBFaGtHODFqV0RqaEJGWHJzYVVHNllXMGltT1dHQkN0cE9FcFNORjVrd0pkSVQ2M2ZDdGNPb29lRGp5X3lHaGM4YUJlQ2NlN05YQQ?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11",
+      "cats": [
+        "textile"
+      ],
+      "label": "미 농무부 면화 생산량 감축 발표",
+      "detail": "미 농무부(USDA)가 면화 생산량을 감축하고 옥수수 재고를 상향 조정했습니다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXh2RlhCZ0NyQ0Q4QW9zYXRmdEJDUW5Gd1RuZG5BVW03M3JMR2ZfMlZoYlhMNm9RNWZJOXVyN0lrMXA5Q1VrV251c1F0Wmw2M1o0bkhkY0lkeXQ0QWt1R1IyUnVyUzhpYWpEWXVqNnNSYkZCRGthNFZWcDZtWm9PcUJfcTFRNmoyZmd2YUZBdw?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-24",
+      "cats": [
+        "steel"
+      ],
+      "label": "중국 전기로 가동률 50% 기록",
+      "detail": "중국 전기로 가동률이 50%에 그쳤으며 저탄소 철강 가격 프리미엄이 없고 전기료 부담이 큰 것으로 나타났다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85clNKRFdCdWpjbmNoTVZoNG9KYjlvOE9iZ0FRVks5WFk1d3ZTQWwtUU90Z0JqUzREcHdPU2ZoWUxiV0ppNlAtdktrMlhFYmQ4cUdIa3BCX05ncE1MSnByakVIOXI0a3ZHVFE?oc=5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21",
+      "cats": [
+        "rare"
+      ],
+      "label": "콩고 코발트 수출 전면 중단",
+      "detail": "콩고의 코발트 수출 전면 중단으로 국제 가격이 이틀 새 30% 급등하였으며 국내 배터리 업계는 LMR 개발을 가속화하고 있다.",
+      "source": "뉴스 (뉴스 자동 수집)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBla0RiZklXd2Qwanp0OUdZeFR2MHNhdTdIcUUyRE0ySmV3TlNLelYxNzJFQzVFdk9zMkZuVnR0cERtdjVGYkwwY2NDNHJSbVlLVGZnVUstaGU2d05VZ193X3VXLUNzMUd1?oc=5",
       "auto": true
     }
   ],
