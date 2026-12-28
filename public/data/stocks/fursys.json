@@ -4,13 +4,11 @@
  "symbol": "016800.KS",
  "market": "KOSPI",
  "note": "가구. 시디즈·일룸 계열",
- "generatedAt": "2026-12-25T23:41:56+09:00",
+ "generatedAt": "2026-12-29T02:40:36+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-24", 49250.0, 49500.0, 48850.0, 49500.0, 243],
-   ["2025-12-26", 49300.0, 49500.0, 48500.0, 49500.0, 598],
    ["2025-12-29", 49200.0, 49200.0, 47400.0, 47550.0, 635],
    ["2025-12-30", 47550.0, 47850.0, 45150.0, 46550.0, 1977],
    ["2026-01-02", 46250.0, 47600.0, 44000.0, 44800.0, 6238],
@@ -256,8 +254,7 @@
    ["2026-12-24", 27150.0, 28200.0, 27150.0, 27700.0, 3725]
   ],
   "1wk": [
-   ["2021-12-19", 36150.0, 36350.0, 35900.0, 36200.0, 552],
-   ["2021-12-26", 36250.0, 36450.0, 35400.0, 35800.0, 3741],
+   ["2021-12-26", 35800.0, 36450.0, 35400.0, 35800.0, 3397],
    ["2022-01-02", 35600.0, 35900.0, 34550.0, 34850.0, 7386],
    ["2022-01-09", 35200.0, 35450.0, 34300.0, 35150.0, 7646],
    ["2022-01-16", 35050.0, 37050.0, 34350.0, 35100.0, 22500],
@@ -518,7 +515,7 @@
    ["2026-12-06", 24650.0, 24650.0, 22700.0, 23600.0, 5091],
    ["2026-12-13", 23700.0, 29000.0, 22950.0, 25650.0, 7008],
    ["2026-12-20", 25450.0, 28200.0, 25050.0, 27700.0, 12674],
-   ["2026-12-24", 27150.0, 28200.0, 27150.0, 27700.0, 3732]
+   ["2026-12-28", 0.0, 0.0, 0.0, 27400.0, 0]
   ],
   "1mo": [
    ["2016-12-31", 32750.0, 33000.0, 31750.0, 32250.0, 30446],
@@ -641,7 +638,7 @@
    ["2026-09-30", 24350.0, 28700.0, 22350.0, 23850.0, 18180],
    ["2026-10-31", 24200.0, 25200.0, 23350.0, 23750.0, 15352],
    ["2026-11-30", 23800.0, 29000.0, 22700.0, 27700.0, 27286],
-   ["2026-12-24", 27150.0, 28200.0, 27150.0, 27700.0, 3732]
+   ["2026-12-28", 0.0, 0.0, 0.0, 27400.0, 0]
   ]
  },
  "candleFormat": [
@@ -682,13 +679,13 @@
   }
  ],
  "quote": {
-  "now": 27700.0,
-  "prev": 27149.9422,
-  "change": 550.0578,
-  "changePct": 2.026,
-  "changePctMeta": 2.026,
-  "changePctSeries": 2.0258,
-  "asOf": "2026-12-24 06:30"
+  "now": 27400.0,
+  "prev": 27699.9909,
+  "change": -299.9909,
+  "changePct": -1.083,
+  "changePctMeta": -1.083,
+  "changePctSeries": -1.083,
+  "asOf": "2026-12-28 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -707,17 +704,17 @@
    "ceo": "Mr. Jong-Tae  Lee (Chief Executive Officer, President and Representative Director)"
   },
   "summaryBar": {
-   "dayLow": 27150.0,
-   "dayHigh": 28200.0,
-   "week52Low": 22350.0,
-   "week52High": 49500.0,
-   "marketCap": 247885971456.0,
-   "volume": 3732,
+   "dayLow": 0.0,
+   "dayHigh": 0.0,
+   "week52Low": 0.0,
+   "week52High": 49200.0,
+   "marketCap": 245201289216.0,
+   "volume": 0,
    "avgVolume": 1015,
    "avgVolume10": 2019
   },
   "valuation": {
-   "psr": 0.662055,
+   "psr": 0.654884,
    "dividendYield": 0.0361,
    "dividendRate": 1000.0,
    "payoutRatio": 0.3487,
@@ -726,11 +723,11 @@
    "operatingMargin": 0.00288,
    "revenue": 374419259392.0,
    "revenueGrowth": 0.213,
-   "change52w": -0.440404,
+   "change52w": -0.417455,
    "ma50": 24369.0
   },
   "holding": {
-   "heldInstitutions": 0.16491,
+   "heldInstitutions": 0.16493,
    "heldInsiders": 0.54573
   }
  },
@@ -742,16 +739,16 @@
    "published": "Wed, 22 Jul 2026 07:00:00 GMT"
   },
   {
-   "title": "본업 경쟁력 흔들리는 퍼시스…부동산 투자로 돌파구 찾나",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NRWFiMkJFX09GVURINnVoaXVxMzhXc0IwSlpSYXZyd3Q5NDNlYXM4TUo3SkNTWW9xMHpkM0thRHRweWRWcW9YVHdnaW1JTmJoOVB4Wi1HSHNXLXhs?oc=5",
-   "media": "뉴스핌",
-   "published": "Mon, 09 Nov 2026 08:00:00 GMT"
-  },
-  {
    "title": "적자 속 퍼시스가 택한 '오피스 구독'…단기 부담 불가피",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iNXNMTHZkQTZzcHFzVDdGS3NjZUtlVjRZSzBEQkJQMjVRXzVxdTNnWXBRNDlRSWY0SHlDM3VWXzRVb1hERFFJX19qMy1JQzVFSUZ3WVJFS2JON2lveVhScQ?oc=5",
    "media": "뉴스토마토",
    "published": "Wed, 29 Jul 2026 07:00:00 GMT"
+  },
+  {
+   "title": "본업 경쟁력 흔들리는 퍼시스…부동산 투자로 돌파구 찾나",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NRWFiMkJFX09GVURINnVoaXVxMzhXc0IwSlpSYXZyd3Q5NDNlYXM4TUo3SkNTWW9xMHpkM0thRHRweWRWcW9YVHdnaW1JTmJoOVB4Wi1HSHNXLXhs?oc=5",
+   "media": "뉴스핌",
+   "published": "Mon, 09 Nov 2026 08:00:00 GMT"
   },
   {
    "title": "[자사주 점검] 퍼시스, 주주 친화 행보에 자사주 소각 기대",

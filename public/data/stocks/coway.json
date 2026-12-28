@@ -4,13 +4,11 @@
  "symbol": "021240.KS",
  "market": "KOSPI",
  "note": "정수기·매트리스 렌털(비렉스)",
- "generatedAt": "2026-12-25T23:41:51+09:00",
+ "generatedAt": "2026-12-29T02:40:31+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-24", 88700.0, 90000.0, 88300.0, 88900.0, 65141],
-   ["2025-12-26", 88600.0, 89200.0, 87100.0, 87500.0, 57817],
    ["2025-12-29", 85800.0, 87100.0, 84600.0, 86700.0, 94462],
    ["2025-12-30", 86000.0, 87500.0, 85700.0, 86900.0, 135185],
    ["2026-01-02", 87000.0, 87400.0, 85500.0, 85500.0, 191035],
@@ -256,8 +254,7 @@
    ["2026-12-24", 97800.0, 98000.0, 95000.0, 95000.0, 85296]
   ],
   "1wk": [
-   ["2021-12-19", 76900.0, 77800.0, 76600.0, 77400.0, 59756],
-   ["2021-12-26", 77600.0, 78100.0, 74100.0, 74400.0, 457178],
+   ["2021-12-26", 77200.0, 78100.0, 74100.0, 74400.0, 404143],
    ["2022-01-02", 73600.0, 75000.0, 71600.0, 73400.0, 714564],
    ["2022-01-09", 74300.0, 76200.0, 72500.0, 73300.0, 720583],
    ["2022-01-16", 73300.0, 74500.0, 70300.0, 72000.0, 566139],
@@ -518,7 +515,7 @@
    ["2026-12-06", 100500.0, 108500.0, 99300.0, 106800.0, 763514],
    ["2026-12-13", 106900.0, 108400.0, 96300.0, 97000.0, 658551],
    ["2026-12-20", 98700.0, 99000.0, 93900.0, 95000.0, 379945],
-   ["2026-12-24", 97800.0, 98000.0, 95000.0, 95000.0, 97295]
+   ["2026-12-28", 0.0, 0.0, 0.0, 95000.0, 0]
   ],
   "1mo": [
    ["2016-12-31", 88900.0, 93400.0, 85300.0, 87500.0, 2750526],
@@ -641,7 +638,7 @@
    ["2026-09-30", 99600.0, 111800.0, 98200.0, 104000.0, 3635124],
    ["2026-10-31", 104100.0, 110000.0, 94300.0, 99200.0, 3468912],
    ["2026-11-30", 98400.0, 108500.0, 93600.0, 95000.0, 2533772],
-   ["2026-12-24", 97800.0, 98000.0, 95000.0, 95000.0, 97295]
+   ["2026-12-28", 0.0, 0.0, 0.0, 95000.0, 0]
   ]
  },
  "candleFormat": [
@@ -683,14 +680,15 @@
  ],
  "quote": {
   "now": 95000.0,
-  "prev": 96800.4891,
-  "change": -1800.4891,
-  "changePct": -1.86,
-  "changePctMeta": -1.86,
+  "prev": 96800.0,
+  "change": -1800.0,
+  "changePct": 0.0,
+  "changePctMeta": 0.0,
   "changePctSeries": -1.8595,
-  "asOf": "2026-12-24 06:30"
+  "asOf": "2026-12-28 06:30"
  },
  "source": "Yahoo Finance",
+ "quoteWarning": "전일대비가 두 방식에서 다릅니다 (meta +0.00% vs 시계열 -1.86%)",
  "profile": {
   "identity": {
    "longName": "COWAY Co., Ltd.",
@@ -706,13 +704,13 @@
    "ceo": "Mr. Jang-Won  Seo (CEO, President & Director)"
   },
   "summaryBar": {
-   "dayLow": 95000.0,
-   "dayHigh": 98000.0,
-   "week52Low": 68800.0,
+   "dayLow": 0.0,
+   "dayHigh": 0.0,
+   "week52Low": 0.0,
    "week52High": 111800.0,
    "marketCap": 6662246629376.0,
-   "volume": 97295,
-   "avgVolume": 163368,
+   "volume": 0,
+   "avgVolume": 163813,
    "avgVolume10": 116638
   },
   "valuation": {
@@ -726,20 +724,20 @@
    "operatingMargin": 0.17295,
    "revenue": 5473425686528.0,
    "revenueGrowth": 0.137,
-   "change52w": 0.085714,
+   "change52w": 0.095732,
    "ma50": 102324.0
   },
   "holding": {
-   "heldInstitutions": 0.50871,
+   "heldInstitutions": 0.50909,
    "heldInsiders": 0.28668
   }
  },
  "news": [
   {
    "title": "코웨이 주가 상승 중",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cWc3MTNOYy1icHpZOWRSMGhyQnIyVC03aFFMelQ4bEg5NWFoRWRDM1hHSkozZGd4MFJNYUFmNFFjTG9TUWhaNFVzR2hBSlZXeC1MUmRpcXBJV2xCY2liLWlxYm9ZcjlUUElWOVp5akNScDVO?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4d1R0QVJhYzJzMm9SQ3dYWTIwcUhXc3AzOFZMZVlNeTF2LURTMUpHeDYyNnN0MG91dUJVVlVsai1LQkF1d2xqZmtpQWhXb29EYW1haW14LXhzaFdlc0NQaUtlb2J0elZJYkh1bDVnY1BEZUJ3?oc=5",
    "media": "아시아뉴스통신",
-   "published": "Thu, 24 Dec 2026 00:35:03 GMT"
+   "published": "Mon, 28 Dec 2026 00:35:02 GMT"
   },
   {
    "title": "[금융트렌드] 코웨이 주가는 견고한 우상향? 주가 흐름·변동 요인 분석",
@@ -755,8 +753,8 @@
   },
   {
    "title": "코웨이 주가 상승이 부담…넷마블 지배력 비용도 뛴다",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MZUN3N2Jfczhwc3lWWTNhSnd2eXhkZ1Rvc3NQM2pYQ0xBaHV1cldKcy1qUjBjUlRTbXNlX3dKbXlCM3JxVmwtQkE4V3lNbXBqMkt1MUUzTk5odF8xcWoySGFhRi1PaF8xemFxaml3SU91UQ?oc=5",
-   "media": "KB Think",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54ZU1oMTVWb29pTll5cEpOYjQ2SnJQOG9RMVhXNEx6bDVDY2tLRzdUYTdYZ2pNaEFUWVFQOUpYRXRacGFuVHpUZnlTUVJvTDR5MkNfOGtFNmhhY3VhdXhva0ZMSzRXNnpsTFJadmNEVlA?oc=5",
+   "media": "연합인포맥스",
    "published": "Thu, 20 Aug 2026 07:00:00 GMT"
   }
  ]
