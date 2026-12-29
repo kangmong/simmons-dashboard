@@ -10523,7 +10523,7 @@
     "best": false,
     "text": "Birdfy Cam Curator Pet & Animal Tech",
     "url": "https://www.ces.tech/ces-innovation-awards/2027/birdfy-cam-curator/",
-    "image": "https://www.ces.tech/media/hq5ez2xv/v2_2027_birdfycamcurator-birdfy-cam-curator.jpg"
+    "image": "https://www.ces.tech/media/c3qn1ugk/v2_2027_birdfycamcurator-birdfy-cam-curator_updated-image-1m-png-1.png"
    },
    {
     "company": "FutureBleep Technology Limited",
@@ -10704,14 +10704,14 @@
    },
    {
     "company": "Kolmar Korea",
-    "product": "ChromaFlow™ (2)",
+    "product": "ChromaFlow™",
     "cats": [
      "Beauty Tech",
      "Artificial Intelligence"
     ],
     "best": true,
-    "text": "ChromaFlow™ (2) Beauty Tech Artificial Intelligence",
-    "url": "https://www.ces.tech/ces-innovation-awards/2027/chromaflow-2/",
+    "text": "ChromaFlow™ Beauty Tech Artificial Intelligence",
+    "url": "https://www.ces.tech/ces-innovation-awards/2027/chromaflow/",
     "image": "https://www.ces.tech/media/ie3fspvr/v2_2027_chromaflow-chroma-flow_260814_1.jpg"
    },
    {
@@ -14293,5 +14293,5 @@
    "tech": "airable"
   }
  },
- "checkedAt": "2026-12-22"
+ "checkedAt": "2026-12-29"
 }
