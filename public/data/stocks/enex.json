@@ -4,12 +4,11 @@
  "symbol": "011090.KS",
  "market": "KOSPI",
  "note": "주방·가구",
- "generatedAt": "2026-12-30T00:44:25+09:00",
+ "generatedAt": "2026-12-31T00:00:58+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-29", 2770.0, 2850.0, 2590.0, 2685.0, 80840],
    ["2025-12-30", 2655.0, 3005.0, 2655.0, 2730.0, 360588],
    ["2026-01-02", 2730.0, 2825.0, 2700.0, 2750.0, 68949],
    ["2026-01-05", 2775.0, 2845.0, 2700.0, 2745.0, 41412],
@@ -252,10 +251,11 @@
    ["2026-12-22", 1772.0, 1795.0, 1731.0, 1795.0, 27802],
    ["2026-12-23", 1796.0, 1836.0, 1788.0, 1797.0, 39409],
    ["2026-12-24", 1796.0, 1819.0, 1755.0, 1782.0, 57904],
-   ["2026-12-28", 1782.0, 1783.0, 1705.0, 1755.0, 5647]
+   ["2026-12-28", 1782.0, 1783.0, 1705.0, 1755.0, 5647],
+   ["2026-12-29", 1756.0, 1759.0, 1702.0, 1759.0, 25406]
   ],
   "1wk": [
-   ["2021-12-26", 12825.0, 13425.0, 12825.0, 13125.0, 364055],
+   ["2021-12-26", 13050.0, 13425.0, 12875.0, 13125.0, 278212],
    ["2022-01-02", 13125.0, 14175.0, 12925.0, 13525.0, 1971889],
    ["2022-01-09", 13550.0, 13600.0, 12025.0, 12075.0, 979842],
    ["2022-01-16", 11975.0, 12750.0, 10675.0, 10700.0, 684638],
@@ -516,8 +516,8 @@
    ["2026-12-06", 1564.0, 1750.0, 1478.0, 1600.0, 278575],
    ["2026-12-13", 1610.0, 1750.0, 1602.0, 1727.0, 183311],
    ["2026-12-20", 1727.0, 1836.0, 1727.0, 1782.0, 191363],
-   ["2026-12-27", 1782.0, 1783.0, 1705.0, 1755.0, 5647],
-   ["2026-12-29", 1756.0, 1759.0, 1702.0, 1759.0, 25460]
+   ["2026-12-27", 1782.0, 1783.0, 1702.0, 1759.0, 31053],
+   ["2026-12-30", 1759.0, 1830.0, 1756.0, 1805.0, 56506]
   ],
   "1mo": [
    ["2016-12-31", 11700.0, 12750.0, 10675.0, 11300.0, 790862],
@@ -639,8 +639,8 @@
    ["2026-08-31", 1500.0, 1944.0, 1117.0, 1425.0, 7842156],
    ["2026-09-30", 1420.0, 1990.0, 1255.0, 1725.0, 2576478],
    ["2026-10-31", 1720.0, 1820.0, 1497.0, 1649.0, 1766242],
-   ["2026-11-30", 1675.0, 1836.0, 1478.0, 1782.0, 854961],
-   ["2026-12-29", 1756.0, 1759.0, 1702.0, 1759.0, 25460]
+   ["2026-11-30", 1675.0, 1836.0, 1478.0, 1759.0, 886014],
+   ["2026-12-30", 1759.0, 1830.0, 1756.0, 1805.0, 56506]
   ]
  },
  "candleFormat": [
@@ -681,13 +681,13 @@
   }
  ],
  "quote": {
-  "now": 1759.0,
-  "prev": 1754.9986,
-  "change": 4.0014,
-  "changePct": 0.228,
-  "changePctMeta": 0.228,
-  "changePctSeries": 0.2279,
-  "asOf": "2026-12-29 06:30"
+  "now": 1805.0,
+  "prev": 1759.0021,
+  "change": 45.9979,
+  "changePct": 2.615,
+  "changePctMeta": 2.615,
+  "changePctSeries": 2.6151,
+  "asOf": "2026-12-30 06:30"
  },
  "source": "Yahoo Finance",
  "profile": {
@@ -706,17 +706,17 @@
    "ceo": "Mr. Jin-Gyu  Park (Chairman & CEO)"
   },
   "summaryBar": {
-   "dayLow": 1702.0,
-   "dayHigh": 1759.0,
+   "dayLow": 1756.0,
+   "dayHigh": 1830.0,
    "week52Low": 908.0,
-   "week52High": 3005.0,
-   "marketCap": 20856557568.0,
-   "volume": 25460,
-   "avgVolume": 86661,
-   "avgVolume10": 38032
+   "week52High": 2875.0,
+   "marketCap": 21401982976.0,
+   "volume": 56506,
+   "avgVolume": 85716,
+   "avgVolume10": 32397
   },
   "valuation": {
-   "psr": 0.114075,
+   "psr": 0.117058,
    "dividendYield": 0.0,
    "payoutRatio": 0.0,
    "beta": 0.234,
@@ -724,8 +724,8 @@
    "operatingMargin": -0.05504,
    "revenue": 182832300032.0,
    "revenueGrowth": -0.124,
-   "change52w": -0.357143,
-   "ma50": 1672.22
+   "change52w": -0.355678,
+   "ma50": 1672.44
   },
   "holding": {
    "heldInstitutions": 0.00028,
@@ -734,28 +734,28 @@
  },
  "news": [
   {
+   "title": "에넥스, 운영자금 10억원 조달 위해 제3자배정 유상증자 결정",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GTFFvTEN2c0hFMXF0aVZWNUpyQnNfNHVkM2JDeTQydGp2WXp1QVFoVzg4Umo5WUdaMkhSOEd5Zm8yLUI1eE5NUWtUWHBVakpLTHphdUQtb3c0eDZaNVA4NGt5UU9hNnRIYXlDOEw0bUs4dmJBVmVYVTdoMA?oc=5",
+   "media": "디지털투데이",
+   "published": "Wed, 30 Dec 2026 08:20:02 GMT"
+  },
+  {
+   "title": "에넥스, 운영자금 10억원 규모 제3자배정 유상증자 결정",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Qbjk1cDREYkVYNTU2LXVYeDBOV1ctOEhNVVJSYXRKa3JGN2ZSWmVBV19Ga1R1cHlEQWhhMk80YnNoTmhHVDJIODMtVlJ4a09QWkhwVk5BVG5nem0xLW13X2w2N1NGUTE5SUVqQ3BNam1DM0NMVnQxNXZWMA?oc=5",
+   "media": "디지털투데이",
+   "published": "Wed, 30 Dec 2026 08:20:03 GMT"
+  },
+  {
+   "title": "김경남 이사, 에넥스 주식 5000주 ↑…지분율 0.04%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13dk5hR2w5U2U5SFo0aGtsWFgwUWtHeGtMZkRJQ0tLNmZISXJfQnZJVVBfZUNCSkhRakdyV1AtWENKRGc1Q2twU0ZTcXFRTTNDUGxBcTVBU2RHQ2d0WEI5YXhqOXVtSktXbE4ySnQwenNyZXM?oc=5",
+   "media": "데이터투자",
+   "published": "Wed, 30 Dec 2026 07:40:52 GMT"
+  },
+  {
    "title": "에넥스, 개미들 '애국기업 살리기'에 주가 급등…\"본업 경쟁력으로 보답\"",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sSGloR1NwQWFoaUxrVWNnTXhPMDVVajhsRk4ta1BWYU5DLU1qRTA5TTFGQkZOZ2dGX045S2U5MGdhS2haZERVSURuV19GdGg4?oc=5",
    "media": "톱데일리",
    "published": "Wed, 15 Jul 2026 07:00:00 GMT"
-  },
-  {
-   "title": "에넥스, 액면병합 뒤에도 주가 부진…자본잠식 바이오사 20억 투자 논란",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVkFya2lvLXJIaFd0MUtGX0ZMWUZCX1p4d055VjJQU1lKeFhoaUU5S2l6VVhnakhxNkdqa2tlWW5sUVk3SzdlbjdfWXdiY2JzR1pNd3VUVlZZd2J0Nk5yYk02eS0zNmhq?oc=5",
-   "media": "녹색경제신문",
-   "published": "Fri, 12 Jun 2026 07:00:00 GMT"
-  },
-  {
-   "title": "에넥스 주가 장중 24%대 내려, 매각 난항에 관리종목 지정 가능성 커져",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56dF9rUHBIcWR2VEFHS2Nha2o3cFhIQktjRXBkOEQ2QkhrRHVsVjlwU2pwdExlMVNzUDZaWkZSRm92RkhBbWNNTFBZQzNPUG95bUt2ZzMzbWluNFdmT1FjZTNuOXROTHZ4NVpOOV9kemZYVHM?oc=5",
-   "media": "비즈니스포스트",
-   "published": "Mon, 31 Aug 2026 07:00:00 GMT"
-  },
-  {
-   "title": "\"돈쭐 내주자\" 응원 쏟아지더니…주가 폭등 '상한가' 터졌다 [종목+]",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aNWxEYXRUSTN5V0NZSVQ1TEExM2I5N2xHY2xUcUFJVDJsazlZMmtHazIwXzBGVnZkYUpVOXQwT2o3elRHX1dKb3VOeTNRaWtVQUZLbS1FUXd6QQ?oc=5",
-   "media": "한국경제",
-   "published": "Tue, 14 Jul 2026 07:00:00 GMT"
   }
  ]
 }

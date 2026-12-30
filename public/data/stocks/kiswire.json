@@ -4,12 +4,11 @@
  "symbol": "002240.KS",
  "market": "KOSPI",
  "note": "경강선(Hard Drawn Steel Wire) 생산 — 침대 스프링용 강선 포함",
- "generatedAt": "2026-12-30T00:44:30+09:00",
+ "generatedAt": "2026-12-31T00:01:03+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
   "1d": [
-   ["2025-12-29", 18853.875, 19033.8652, 18538.8945, 18898.873, 76410],
    ["2025-12-30", 18853.875, 19348.8457, 18763.8809, 19258.8516, 43129],
    ["2026-01-02", 19393.8438, 19438.8398, 18988.8672, 19033.8652, 31917],
    ["2026-01-05", 19438.8398, 19843.8164, 19123.8594, 19528.834, 35156],
@@ -252,10 +251,11 @@
    ["2026-12-22", 14822.1152, 15047.1025, 14642.126, 15002.1045, 54064],
    ["2026-12-23", 14930.1094, 15254.0898, 14849.1143, 15227.0918, 60131],
    ["2026-12-24", 15254.0898, 15254.0898, 14966.1074, 15011.1045, 37583],
-   ["2026-12-28", 14948.1084, 15173.0947, 14894.1113, 14939.1084, 33692]
+   ["2026-12-28", 14948.1084, 15173.0947, 14894.1113, 14939.1084, 33692],
+   ["2026-12-29", 15290.0, 15290.0, 14600.0, 14670.0, 50906]
   ],
   "1wk": [
-   ["2021-12-26", 14871.5029, 15178.1318, 14564.874, 14909.832, 138537],
+   ["2021-12-26", 15178.1318, 15178.1318, 14871.5029, 14909.832, 58398],
    ["2022-01-02", 14986.4893, 17017.9062, 14909.832, 16442.9766, 717605],
    ["2022-01-09", 16481.3047, 16864.5918, 16021.3613, 16327.9902, 266612],
    ["2022-01-16", 16481.3047, 16519.6328, 15178.1318, 15561.418, 251047],
@@ -516,8 +516,8 @@
    ["2026-12-06", 14768.1191, 15227.0918, 13823.1758, 13823.1758, 544444],
    ["2026-12-13", 14120.1572, 14714.1221, 14039.1621, 14273.1484, 866382],
    ["2026-12-20", 14318.1455, 15254.0898, 14318.1455, 15011.1045, 192983],
-   ["2026-12-27", 14948.1084, 15173.0947, 14894.1113, 14939.1084, 33692],
-   ["2026-12-29", 15290.0, 15290.0, 14600.0, 14670.0, 52389]
+   ["2026-12-27", 14948.1084, 15290.0, 14600.0, 14670.0, 84598],
+   ["2026-12-30", 14860.0, 14910.0, 14710.0, 14770.0, 16351]
   ],
   "1mo": [
    ["2016-12-31", 24085.6172, 26215.2285, 23845.6602, 24175.5996, 296186],
@@ -639,8 +639,8 @@
    ["2026-08-31", 15758.0596, 15947.0488, 14840.1143, 14894.1113, 514823],
    ["2026-09-30", 17251.9707, 17440.959, 12761.2383, 12878.2314, 1062382],
    ["2026-10-31", 12788.2373, 13814.1758, 11744.2998, 12437.2578, 429126],
-   ["2026-11-30", 12455.2568, 15839.0547, 12293.2666, 14939.1084, 3586468],
-   ["2026-12-29", 15290.0, 15290.0, 14600.0, 14670.0, 52389]
+   ["2026-11-30", 12455.2568, 15839.0547, 12293.2666, 14670.0, 3637374],
+   ["2026-12-30", 14860.0, 14910.0, 14710.0, 14770.0, 16351]
   ]
  },
  "candleFormat": [
@@ -681,16 +681,15 @@
   }
  ],
  "quote": {
-  "now": 14670.0,
-  "prev": 14624.0804,
-  "change": 45.9196,
-  "changePct": 0.314,
-  "changePctMeta": 0.314,
-  "changePctSeries": -1.8014,
-  "asOf": "2026-12-29 06:30"
+  "now": 14770.0,
+  "prev": 14669.9509,
+  "change": 100.0491,
+  "changePct": 0.682,
+  "changePctMeta": 0.682,
+  "changePctSeries": 0.6817,
+  "asOf": "2026-12-30 06:30"
  },
  "source": "Yahoo Finance",
- "quoteWarning": "전일대비가 두 방식에서 다릅니다 (meta +0.31% vs 시계열 -1.80%)",
  "profile": {
   "identity": {
    "longName": "Kiswire Ltd.",
@@ -702,21 +701,21 @@
    "sector": "Basic Materials",
    "city": "Busan",
    "country": "South Korea",
-   "shares": 29983910
+   "shares": 29983911
   },
   "summaryBar": {
-   "dayLow": 14600.0,
-   "dayHigh": 15290.0,
+   "dayLow": 14710.0,
+   "dayHigh": 14910.0,
    "week52Low": 11744.3,
    "week52High": 25468.48,
-   "marketCap": 439863967744.0,
-   "volume": 52389,
-   "avgVolume": 83424,
-   "avgVolume10": 114642
+   "marketCap": 442862370816.0,
+   "volume": 16351,
+   "avgVolume": 84080,
+   "avgVolume10": 113141
   },
   "valuation": {
-   "psr": 0.240749,
-   "dividendYield": 0.0211,
+   "psr": 0.24239,
+   "dividendYield": 0.0215,
    "dividendRate": 314.98,
    "payoutRatio": 4.4872,
    "beta": 0.804,
@@ -724,15 +723,21 @@
    "operatingMargin": 0.00507,
    "revenue": 1827066740736.0,
    "revenueGrowth": 0.046,
-   "change52w": -0.224299,
-   "ma50": 13643.006
+   "change52w": -0.238272,
+   "ma50": 13646.264
   },
   "holding": {
-   "heldInstitutions": 0.00851,
+   "heldInstitutions": 0.00922,
    "heldInsiders": 0.67726
   }
  },
  "news": [
+  {
+   "title": "씽크풀 : [실적속보]고려제강, 올해 3Q 매출액 4618억(+4.6%) 영업이익 -39.9억(적자전환) (연결)",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TOFRKaUpZeUloVlIxanVTazNFTTFGM0wwdjQzRHFQTWJVWmM0STVna1dHRldhWjloWC0yM3FpNUdJdms5VlFJNGdjUl8zNU13NFRsR05tWFVKcHcxUnJNQnJSdmplUzM4?oc=5",
+   "media": "ThinkPool",
+   "published": "Tue, 29 Dec 2026 09:52:10 GMT"
+  },
   {
    "title": "홍영철 고려제강 회장, 보유주식 97만2000주 증여 계획…지분 13.24%→9.64%",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MN3VQbktXXzRVZE9QRzljLWI5V1RmckJ2ZmdoVWZvZXl1YXZqYk5UeTJjdGE3TGMzTjFnUWR1Tkk3WmJ0bVREUUd2eC1hbW9kMTRlN2IzMWtuWFBmYVJLV3R2Qm1aY3E2Z2VEVg?oc=5",
@@ -750,12 +755,6 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mZnAxcE1TVGs2MkhSUzE5VWJhNUxuTkduRmhQVDBhR3Q2VVBGREM5ellCbzBoN1p5eWlNdmZjOEdELThJRGdWa1RzYnBZZFRfVWNGdV83TXdMR2dyU1VCa21wcjd6eE5wVHRSdg?oc=5",
    "media": "와이드경제",
    "published": "Wed, 02 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "고려제강 사실상지배주주 홍영철 회장, 소유 주식 수량 97만2000주 감소…소유 지분율 3.60%p 하락",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Da1dfaFRPbHJoLXdQYzRSWU5wMDhYU1VnX1lyQW8wRUQ5bmN4b0ZIWVk0bEpyREZGNUh3SUVZZFFNV3dNS0htdzUtMm0wTzVvNGFmSzFQaFF1TFRjZldYcGk3Mk1sOWNweE1Yb2tvMFlFSUtYbjgxU0F4TQ?oc=5",
-   "media": "디지털투데이",
-   "published": "Mon, 21 Dec 2026 06:02:01 GMT"
   }
  ]
 }
