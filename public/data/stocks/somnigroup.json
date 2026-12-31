@@ -4,12 +4,11 @@
  "symbol": "SGI",
  "market": "NYSE",
  "note": "Tempur·Sealy·Mattress Firm 보유",
- "generatedAt": "2026-12-31T00:01:08+09:00",
+ "generatedAt": "2027-01-01T00:14:33+09:00",
  "currency": "USD",
  "exchange": "NYQ",
  "candles": {
   "1d": [
-   ["2025-12-30", 90.83, 91.08, 90.0, 90.31, 628400],
    ["2025-12-31", 90.56, 90.84, 89.08, 89.28, 785100],
    ["2026-01-02", 89.32, 89.76, 88.41, 88.74, 1294900],
    ["2026-01-05", 88.46, 89.71, 88.0, 89.7, 1717800],
@@ -260,10 +259,11 @@
    ["2026-12-24", 58.95, 59.63, 58.51, 58.85, 1259400],
    ["2026-12-28", 58.33, 58.84, 57.92, 58.54, 1803400],
    ["2026-12-29", 58.15, 58.58, 57.6, 58.01, 2018400],
-   ["2026-12-30", 57.91, 58.055, 57.0733, 57.227, 48993]
+   ["2026-12-30", 57.91, 58.06, 56.92, 57.35, 2259700],
+   ["2026-12-31", 56.91, 57.2, 56.115, 56.135, 264323]
   ],
   "1wk": [
-   ["2021-12-27", 47.7, 48.05, 46.68, 47.03, 1759800],
+   ["2021-12-27", 46.91, 47.27, 46.68, 47.03, 882900],
    ["2022-01-03", 47.07, 48.97, 44.82, 44.84, 8482000],
    ["2022-01-10", 44.22, 45.0, 41.44, 42.09, 8073500],
    ["2022-01-17", 41.21, 41.69, 38.49, 38.71, 11801400],
@@ -524,8 +524,8 @@
    ["2026-12-07", 64.74, 65.53, 60.76, 63.72, 17214500],
    ["2026-12-14", 64.52, 64.52, 57.01, 59.44, 18203000],
    ["2026-12-21", 59.33, 60.43, 57.63, 58.85, 7066400],
-   ["2026-12-28", 58.33, 58.84, 57.6, 58.01, 3821800],
-   ["2026-12-30", 57.91, 58.055, 57.0733, 57.227, 48993]
+   ["2026-12-28", 58.33, 58.84, 56.92, 57.35, 6081500],
+   ["2026-12-31", 56.91, 57.2, 56.115, 56.135, 264323]
   ],
   "1mo": [
    ["2017-01-01", 17.14, 17.6125, 10.6275, 10.75, 209526800],
@@ -647,8 +647,8 @@
    ["2026-09-01", 63.88, 70.94, 60.99, 62.11, 71152000],
    ["2026-10-01", 62.0, 66.2, 60.08, 63.56, 55222700],
    ["2026-11-01", 64.51, 70.62, 57.5, 63.28, 76271500],
-   ["2026-12-01", 62.66, 66.72, 57.01, 58.01, 56016500],
-   ["2026-12-30", 57.91, 58.055, 57.0733, 57.227, 48993]
+   ["2026-12-01", 62.66, 66.72, 56.92, 57.35, 58276200],
+   ["2026-12-31", 56.91, 57.2, 56.115, 56.135, 264323]
   ]
  },
  "candleFormat": [
@@ -689,13 +689,13 @@
   }
  ],
  "quote": {
-  "now": 57.227,
-  "prev": 58.0066,
-  "change": -0.7796,
-  "changePct": -1.344,
-  "changePctMeta": -1.344,
-  "changePctSeries": -1.3498,
-  "asOf": "2026-12-30 15:00"
+  "now": 56.135,
+  "prev": 57.3503,
+  "change": -1.2153,
+  "changePct": -2.119,
+  "changePctMeta": -2.119,
+  "changePctSeries": -2.1186,
+  "asOf": "2026-12-31 15:14"
  },
  "source": "Yahoo Finance",
  "aka": "구 Tempur Sealy International (티커 TPX → 2025-02-18 SGI 로 변경)",
@@ -715,23 +715,23 @@
    "ceo": "Mr. Scott L. Thompson (Chairman of the Board, CEO & President), Mr. H. Clifford Buster III (Chief Executive Officer of Tempur Sealy North America)"
   },
   "summaryBar": {
-   "dayLow": 57.0733,
-   "dayHigh": 58.055,
-   "week52Low": 57.01,
+   "dayLow": 56.115,
+   "dayHigh": 57.2,
+   "week52Low": 56.115,
    "week52High": 98.56,
-   "marketCap": 13176513536.0,
-   "volume": 48993,
-   "avgVolume": 3024366,
-   "avgVolume10": 2602910
+   "marketCap": 12925079552.0,
+   "volume": 264623,
+   "avgVolume": 3012228,
+   "avgVolume10": 2491930
   },
   "valuation": {
-   "trailingPE": 23.550205,
-   "forwardPE": 16.258549,
-   "pbr": 2.843437,
+   "trailingPE": 23.100822,
+   "forwardPE": 15.948304,
+   "pbr": 2.789178,
    "eps": 2.43,
    "bps": 20.126,
-   "psr": 1.679778,
-   "dividendYield": 0.0117,
+   "psr": 1.647724,
+   "dividendYield": 0.0119,
    "dividendRate": 0.68,
    "payoutRatio": 0.2716,
    "beta": 1.281,
@@ -739,11 +739,11 @@
    "operatingMargin": 0.13907,
    "revenue": 7844199936.0,
    "revenueGrowth": 0.108,
-   "change52w": -0.350246,
-   "ma50": 62.2752
+   "change52w": -0.35373,
+   "ma50": 62.1662
   },
   "holding": {
-   "heldInstitutions": 1.07974,
+   "heldInstitutions": 1.07978,
    "heldInsiders": 0.03084
   }
  },
@@ -753,6 +753,18 @@
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd3pLM3o3OHNPeWdSYVlaZUZUaTlrNV9lUFFtU01xMXFVVGw5Yi13Nk14MzR6cGdodXgzM0FZSU04QzV0WTBEaGpBYkstZXR0dGdwa3hocVNzZnktcHFydkJTOE5PQjVEM0ZJV1Q2Wld3a0dheDRUaElJWWxjM1FVZmh4RmQtbmVsZ2VXTlpiUldjWlprakJCcGlJOVJucW1EcmNKWWFrbzhnU3U2ZUwyQUp1NGJzcU5hN2VKOGd2UXM1Y0FEdHpuejVDZUhUNjh3dDNwanBSeU5DZw?oc=5",
    "media": "TIKR.com",
    "published": "Thu, 17 Dec 2026 13:31:18 GMT"
+  },
+  {
+   "title": "SGI 주가, 57.0달러로 52주 신저가",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WVTQxLWNlTEFvN1pYVlA5M0RDZ2V4dENwc0lqdHc4Y01rLUVhNnJtV2Jqc1F4ZDY2aElEdTlwQ2xPc3dyT2g1UGhRZUtFejB3VmZ1NlBJVDlndjdTMzBZSHRPRUNZNkFZOUJ6Q1cxVHI?oc=5",
+   "media": "Investing.com 한국어",
+   "published": "Wed, 30 Dec 2026 15:44:00 GMT"
+  },
+  {
+   "title": "솜니그룹인터내셔널 SGI(SOMNIGROUP INTERNATIONAL INC) | 투자지표",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rNjdTZTJrRzJWNFNfYVlkUEFLU21DWnUxQWE5VUQwMVdoNGkzMVN5aUhHSFoxdHFWOEtaUDNmeU55eU1iYzNEZFduNTdPMlhTWkFlVHM1ZjFWOFpGZjRqVQ?oc=5",
+   "media": "초이스스탁US",
+   "published": "Wed, 26 Feb 2025 20:11:11 GMT"
   }
  ]
 }
