@@ -4,7 +4,7 @@
  "symbol": "016800.KS",
  "market": "KOSPI",
  "note": "가구. 시디즈·일룸 계열",
- "generatedAt": "2027-01-01T00:14:03+09:00",
+ "generatedAt": "2027-01-02T00:46:18+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -713,7 +713,7 @@
    "week52High": 47600.0,
    "marketCap": 238937014272.0,
    "volume": 425,
-   "avgVolume": 1020,
+   "avgVolume": 1023,
    "avgVolume10": 2174
   },
   "valuation": {
@@ -754,10 +754,10 @@
    "published": "Mon, 09 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "[자사주 점검] 퍼시스, 주주 친화 행보에 자사주 소각 기대",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16WVF1Z092c1NkRFhGb08yVHprRDI2bGE2aTRUdmc5SkQ3Y2pPU0dwcUJFWEZaYXM2R0ZmbVFmZHp0M2xPZmUyZHFYV1ZMSTZESFNNdG1mVmZGNjkzOWdEQl9WMjJJbGxQeWhnOXJCd0E?oc=5",
-   "media": "연합인포맥스",
-   "published": "Sun, 19 Apr 2026 07:00:00 GMT"
+   "title": "퍼시스 016800 주간 리포트 | 리틀빗",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuSDdMYVcyeUFFVXdtSjJUdjAzUmpXYUl3dmtoNC0xQkt6aGNOY3hMTllqdDNXVG4yVzNVWmFIUHh0eVlVT2dNVkJDamR2MEtabHdvRlNGQUc5UC1FdlhWZE54a1NMZVppa2JTa2lfUU1Jdw?oc=5",
+   "media": "데일리바이트",
+   "published": "Sun, 21 Jun 2026 07:32:09 GMT"
   }
  ]
 }

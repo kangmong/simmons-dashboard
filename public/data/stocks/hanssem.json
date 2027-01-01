@@ -4,7 +4,7 @@
  "symbol": "009240.KS",
  "market": "KOSPI",
  "note": "종합 인테리어·가구",
- "generatedAt": "2027-01-01T00:14:13+09:00",
+ "generatedAt": "2027-01-02T00:46:28+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -712,7 +712,7 @@
    "week52High": 52500.0,
    "marketCap": 611059171328.0,
    "volume": 17536,
-   "avgVolume": 42085,
+   "avgVolume": 42416,
    "avgVolume10": 62190
   },
   "valuation": {
@@ -730,7 +730,7 @@
    "ma50": 34689.0
   },
   "holding": {
-   "heldInstitutions": 0.15631,
+   "heldInstitutions": 0.15568,
    "heldInsiders": 0.35727
   }
  },

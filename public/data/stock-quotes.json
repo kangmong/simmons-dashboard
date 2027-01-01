@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "generatedAt": "2027-01-01T00:13:51+09:00",
+ "generatedAt": "2027-01-02T00:46:05+09:00",
  "items": [
   {
    "key": "simmons",
@@ -722,14 +722,14 @@
    "exchange": "NYQ",
    "longName": "Somnigroup International Inc.",
    "week52High": 98.56,
-   "week52Low": 56.115,
-   "now": 56.135,
+   "week52Low": 55.59,
+   "now": 56.33,
    "prev": 57.3503,
-   "change": -1.2153,
-   "changePct": -2.119,
-   "changePctMeta": -2.119,
-   "changePctSeries": -2.1186,
-   "asOf": "2026-12-31 15:14",
+   "change": -1.0203,
+   "changePct": -1.779,
+   "changePctMeta": -1.779,
+   "changePctSeries": -1.7786,
+   "asOf": "2026-12-31 21:00",
    "spark": [
     61.97,
     62.29,
@@ -793,7 +793,7 @@
     58.54,
     58.01,
     57.35,
-    56.135
+    56.33
    ]
   }
  ],

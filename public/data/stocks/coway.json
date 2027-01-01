@@ -4,7 +4,7 @@
  "symbol": "021240.KS",
  "market": "KOSPI",
  "note": "정수기·매트리스 렌털(비렉스)",
- "generatedAt": "2027-01-01T00:13:58+09:00",
+ "generatedAt": "2027-01-02T00:46:13+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -712,7 +712,7 @@
    "week52High": 111800.0,
    "marketCap": 6592117866496.0,
    "volume": 138555,
-   "avgVolume": 159987,
+   "avgVolume": 161057,
    "avgVolume10": 104720
   },
   "valuation": {
@@ -730,16 +730,16 @@
    "ma50": 101514.0
   },
   "holding": {
-   "heldInstitutions": 0.51159,
+   "heldInstitutions": 0.38145,
    "heldInsiders": 0.28668
   }
  },
  "news": [
   {
-   "title": "코웨이 주가 400원 하락 후 장마감",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ydE1HNnhQX3hhaWlSeTEwT2pLaWp5S0s4cnVhdXhGOHdKaTdjVjZQdzhpX1gwUnJVVVhRZG5mS2QtLVk3TXZNVkthVUtZQlZQbjJpLTl1Y05rbmV1d2tHWEpsWkdXdVA3ZGJ2SFp5RlpQRjQz?oc=5",
+   "title": "코웨이 주가 상승 중",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UenY3d3JFUENyTjJMN1l4bERlNUc2Si1Jb0dzNi1MSmp0QXpUNVdHVzZXMEJ6SWQ5NU9NbkNwcDV2RHNpNWg4WGxQblZTWW5hZmdleHFCd3hleXRUOVVKblpOMlJ3dVIzVlVvcXc3V2wwRC1q?oc=5",
    "media": "아시아뉴스통신",
-   "published": "Wed, 30 Dec 2026 07:17:49 GMT"
+   "published": "Wed, 30 Dec 2026 00:34:41 GMT"
   },
   {
    "title": "[금융트렌드] 코웨이 주가는 견고한 우상향? 주가 흐름·변동 요인 분석",

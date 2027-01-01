@@ -4,7 +4,7 @@
  "symbol": "002240.KS",
  "market": "KOSPI",
  "note": "경강선(Hard Drawn Steel Wire) 생산 — 침대 스프링용 강선 포함",
- "generatedAt": "2027-01-01T00:14:27+09:00",
+ "generatedAt": "2027-01-02T00:46:42+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -711,7 +711,7 @@
    "week52High": 25468.48,
    "marketCap": 442862370816.0,
    "volume": 16351,
-   "avgVolume": 82968,
+   "avgVolume": 80932,
    "avgVolume10": 110099
   },
   "valuation": {
@@ -724,7 +724,7 @@
    "operatingMargin": 0.00507,
    "revenue": 1827066740736.0,
    "revenueGrowth": 0.046,
-   "change52w": -0.23308,
+   "change52w": -0.224015,
    "ma50": 13658.0
   },
   "holding": {

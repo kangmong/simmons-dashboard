@@ -4,7 +4,7 @@
  "symbol": "003800.KQ",
  "market": "KOSDAQ",
  "note": "침대 전문. 국내 매트리스 상장사 중 비교 기준",
- "generatedAt": "2027-01-01T00:13:54+09:00",
+ "generatedAt": "2027-01-02T00:46:08+09:00",
  "currency": "KRW",
  "exchange": "KOE",
  "candles": {
@@ -713,7 +713,7 @@
    "week52High": 39850.0,
    "marketCap": 315652669440.0,
    "volume": 1622,
-   "avgVolume": 2922,
+   "avgVolume": 2931,
    "avgVolume10": 4274
   },
   "valuation": {
@@ -754,10 +754,10 @@
    "published": "Wed, 04 Feb 2026 08:00:00 GMT"
   },
   {
-   "title": "[저PBR 돋보기] 에이스침대, '만년 저평가' 이유는",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSkNjWUMzWXNHT1hjOWUzZlQ1TG9CUWZNUWVHR0xTam9pSjZPcmpJRHMxcmFrZGJUa2dtN3I4bTBINlVYdVoyQnQ0ZG1iaEdFX3o2dzJCaGVZc1VVUVE?oc=5",
-   "media": "뉴스톱",
-   "published": "Tue, 22 Jul 2025 07:00:00 GMT"
+   "title": "에이스침대 주가 20%↑...초강세, 무슨 일?",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDQmpLSGVSd1VUdVFSRDE0aV9CQnZ0R2QzVVdvZ0U3bXRKMlBVa3FQNmotU0ttU0ljZk9nd1dXOFpnRmdoUjNWWUVDZGRCNTRCM25PdDVscHhnUdIBWEFVX3lxTE5GWGwtQm1BMHVGYUpjblNmMUtUU0Rtb2YwQzZ1UkhPaUQ2azV2MGgyMWo1ZDRnUTByczYtN1BKLUZQNWlVZkI4SXlsdTJpVjY3Q3pobUdWTGg?oc=5",
+   "media": "아주경제",
+   "published": "Tue, 17 Aug 2021 07:00:00 GMT"
   }
  ]
 }

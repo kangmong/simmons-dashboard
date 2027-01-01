@@ -4,7 +4,7 @@
  "symbol": "011090.KS",
  "market": "KOSPI",
  "note": "주방·가구",
- "generatedAt": "2027-01-01T00:14:23+09:00",
+ "generatedAt": "2027-01-02T00:46:37+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -713,7 +713,7 @@
    "week52High": 2875.0,
    "marketCap": 21401982976.0,
    "volume": 56506,
-   "avgVolume": 85237,
+   "avgVolume": 84734,
    "avgVolume10": 35701
   },
   "valuation": {
@@ -725,7 +725,7 @@
    "operatingMargin": -0.05504,
    "revenue": 182832300032.0,
    "revenueGrowth": -0.124,
-   "change52w": -0.338828,
+   "change52w": -0.343636,
    "ma50": 1674.22
   },
   "holding": {

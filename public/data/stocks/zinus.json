@@ -4,7 +4,7 @@
  "symbol": "013890.KS",
  "market": "KOSPI",
  "note": "매트리스 수출. 현대백화점그룹 편입",
- "generatedAt": "2027-01-01T00:14:08+09:00",
+ "generatedAt": "2027-01-02T00:46:23+09:00",
  "currency": "KRW",
  "exchange": "KSC",
  "candles": {
@@ -677,7 +677,7 @@
    "week52High": 13480.0,
    "marketCap": 135940030464.0,
    "volume": 2663,
-   "avgVolume": 16740,
+   "avgVolume": 16738,
    "avgVolume10": 13225
   },
   "valuation": {
@@ -701,16 +701,16 @@
  },
  "news": [
   {
-   "title": "[증권言言] 한화투자증권 \"현대百, 지누스 회복에 실적 개선 기대\"",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MbnZvQW9MUzZoSTN5c3NUZzVxRDljUHliZVRPOS1CcVBNSDVHaTlPMG0tTUE3blpTOHhac0ZWQVA0aG9uN05GZFdXNG9sWmNtOTR0UTlwU0loMVlES2dmdVRtaHVCSEItbDZR?oc=5",
-   "media": "마일드경제",
-   "published": "Wed, 30 Dec 2026 10:38:00 GMT"
-  },
-  {
    "title": "[기업 이모저모] 현대百 적자회사 지누스 지분 사들인 큰손들",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oSzZVbkt0UGlvYlVKandubFNtVndOTmhzSXd4eVVKc0RTOXF6aWxXWTAxX2ZsZlkzbUZRMGVmakZiRTVweG1uNFh6UkxyejFycDhZdTFaWjBOeFljUXA5clozRmJubTVZTjBBTHVrT3U?oc=5",
    "media": "연합인포맥스",
    "published": "Tue, 04 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "[증권言言] 한화투자증권 \"현대百, 지누스 회복에 실적 개선 기대\"",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MbnZvQW9MUzZoSTN5c3NUZzVxRDljUHliZVRPOS1CcVBNSDVHaTlPMG0tTUE3blpTOHhac0ZWQVA0aG9uN05GZFdXNG9sWmNtOTR0UTlwU0loMVlES2dmdVRtaHVCSEItbDZR?oc=5",
+   "media": "마일드경제",
+   "published": "Wed, 30 Dec 2026 10:38:00 GMT"
   },
   {
    "title": "[코스피 현미경 분석] 현대백화점, 지누스 본격 턴어라운드로 주가 다시 뛸까",
