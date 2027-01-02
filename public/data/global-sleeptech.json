@@ -659,7 +659,7 @@
         "note": "전망"
       }
     ],
-    "foot": "Global Market Insights 공개 요약을 매월 자동 확인 · 최근 확인 2026-12-03",
+    "foot": "Global Market Insights 공개 요약을 매월 자동 확인 · 최근 확인 2027-01-02",
     "updates": [
       {
         "date": "2026-12-15",
@@ -679,7 +679,7 @@
       }
     ],
     "sourceUrl": "https://www.gminsights.com/industry-analysis/sleep-tech-devices-market",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2027-01-02"
   },
   "sleepLoss": {
     "title": "주요 선진국의 수면 부족으로 인한 경제 손실 규모",
@@ -738,7 +738,7 @@
       }
     ],
     "legendNote": "원의 크기는 손실 금액에 비례합니다(면적 기준).",
-    "source": "2016년 RAND Europe 연구 · 새 연구·통계 기사를 매월 자동 확인(2026-12-03)",
-    "checkedAt": "2026-12-03"
+    "source": "2016년 RAND Europe 연구 · 새 연구·통계 기사를 매월 자동 확인(2027-01-02)",
+    "checkedAt": "2027-01-02"
   }
 }
